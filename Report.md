@@ -96,8 +96,6 @@ model for the final, safety-critical pass.
 **Limitations.** (i) Small dataset — **n = 57**, and **37 consultations have no checklist**, limiting
 coverage statistics. (ii) Patient records are **mock / LLM-extracted**, not a real EHR. (iii) LLM-as-
 judge carries a self-preference risk (mitigated by anonymized pairwise scoring, but not eliminated).
-(iv) Scenario 2's headline figure is **small-n and not persisted** to a results artifact. (v) Scenario 3
-targets are **unvalidated design estimates**; the current pipelines are **CPU batch**, not real-time.
 
 **Improvements.** Domain/medically-tuned and **GPU streaming ASR** to attack the 19% WER (especially
 the patient channel); a **larger gold-labelled** evaluation set for statistically robust extraction
