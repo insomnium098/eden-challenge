@@ -1,0 +1,47 @@
+# Run the scenario_1 pipeline in Docker.
+#
+#   cp .env.example .env   # add your ANTHROPIC_API_KEY
+#   docker compose run --rm all          # full pipeline
+#   docker compose run --rm asr          # stage 1 only (ASR + WER)
+#   docker compose run --rm extract      # stage 2 only
+#   docker compose run --rm eval         # stage 3 only
+#
+# NOTE: on macOS Docker has no GPU passthrough, so Whisper runs CPU-only (int8).
+# For a CUDA host, set S1_ASR__DEVICE=cuda / S1_ASR__COMPUTE_TYPE=float16 in .env
+# and add a `deploy.resources` GPU reservation below.
+
+x-common: &common
+  build: .
+  env_file:
+    - path: .env          # holds ANTHROPIC_API_KEY; needed for stages 2-3
+      required: false     # stage 1 (ASR + WER) runs without it
+  environment:
+    PRIMOCK_ROOT: /data/primock57
+  volumes:
+    - ../../primock57:/data/primock57:ro   # read-only dataset (sibling repo)
+    - ./data:/app/data                     # writable intermediates + reports
+    - whisper-cache:/app/.cache            # persist downloaded model weights
+
+services:
+  all:
+    <<: *common
+    command: ["scripts/run_all.py"]
+
+  asr:
+    <<: *common
+    command: ["scripts/run_asr.py"]
+
+  wer:
+    <<: *common
+    command: ["scripts/run_wer.py"]
+
+  extract:
+    <<: *common
+    command: ["scripts/run_extraction.py"]
+
+  eval:
+    <<: *common
+    command: ["scripts/run_extraction_eval.py"]
+
+volumes:
+  whisper-cache:

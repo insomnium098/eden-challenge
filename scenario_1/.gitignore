@@ -1,0 +1,8 @@
+# Runtime outputs (transcripts, extractions, reports) and model caches
+data/
+*.pyc
+__pycache__/
+.env
+.venv/
+venv/
+.pytest_cache/

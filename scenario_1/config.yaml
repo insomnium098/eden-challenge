@@ -1,0 +1,40 @@
+# scenario_1 configuration.
+# Every value can be overridden with an environment variable of the same name,
+# upper-cased and prefixed with S1_ (e.g. S1_ASR__MODEL=tiny). See src/config.py.
+
+# Root of the read-only PriMock57 dataset.
+# In Docker this is the mount point; locally, point it at ../../primock57.
+primock_root: /data/primock57
+
+# Where all intermediates and reports are written (created if missing).
+output_dir: data
+
+asr:
+  backend: faster-whisper      # faster-whisper (local) | openai (hosted). Override via ASR_BACKEND.
+  model: large-v3              # faster-whisper model; use "tiny"/"base" for fast smoke tests
+  openai_model: whisper-1      # used when backend=openai; whisper-1 gives word timestamps (needed for WER)
+  openai_chunk_seconds: 600    # target chunk length when a channel exceeds the OpenAI size limit
+  openai_max_bytes: 26214400   # 25 MB OpenAI per-request limit; lower it (e.g. 2000000) to force/verify chunking
+  device: cpu                  # cpu | cuda  (faster-whisper only)
+  compute_type: int8           # int8 on CPU, float16 on CUDA  (faster-whisper only)
+  language: en
+  beam_size: 5
+  vad_filter: true             # drop non-speech regions (Silero VAD, bundled with faster-whisper)
+  # Seed decoding toward clinical vocabulary to reduce drug-name / abbreviation errors.
+  initial_prompt: >-
+    Primary care consultation between a doctor and a patient discussing symptoms,
+    medical history, medications, examination findings and a management plan.
+
+llm:
+  # Override from .env with ANTHROPIC_MODEL (e.g. claude-sonnet-4-6, claude-haiku-4-5).
+  model: claude-opus-4-8
+  effort: high                 # low | medium | high | max
+  max_tokens: 8000
+  thinking: adaptive           # adaptive | disabled (use disabled for Haiku 4.5); override via ANTHROPIC_THINKING
+
+extraction:
+  input: asr                   # asr | ground_truth  (ground_truth feeds the TextGrid transcript, for ablation)
+
+eval:
+  use_bertscore: false         # requires the optional bert-score dependency
+  judge_model: claude-opus-4-8

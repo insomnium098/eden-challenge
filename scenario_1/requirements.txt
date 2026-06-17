@@ -1,0 +1,27 @@
+# --- ASR ---
+# Local backend (CTranslate2; no torch needed):
+faster-whisper==1.1.1
+requests==2.32.3   # faster-whisper imports it directly but doesn't pin it
+# Hosted backend (set ASR_BACKEND=openai):
+openai==1.59.6
+
+# --- WER evaluation ---
+jiwer==3.0.4
+
+# --- Structured extraction + LLM-as-judge ---
+# Need >=0.73 for client.messages.parse() (structured outputs helper); 0.69 lacks it.
+anthropic==0.109.1
+pydantic==2.9.2
+
+# --- Extraction evaluation (lexical) ---
+rouge-score==0.1.2
+# bert-score is optional (pulls in torch); enable eval.use_bertscore in config.yaml to use it.
+# bert-score==0.3.13
+
+# --- Dataset I/O ---
+TextGrid==1.5
+
+# --- Plumbing ---
+pyyaml==6.0.2
+pandas==2.2.3
+tqdm==4.67.1
