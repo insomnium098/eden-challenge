@@ -1,0 +1,54 @@
+{
+  "cid": "day2_consultation05",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:14:11.270427+00:00",
+  "note": {
+    "presenting_complaint": "Recurrent episodes of right-sided weakness, pins and needles, and abnormal gait over the last 1\u20132 months",
+    "history_of_presenting_complaint": "32M presenting with ~6\u20138 week history of episodic neurological symptoms. Episodes began with fatigue lasting a couple of days, then progressed to pins and needles in right hand, weakness of right arm and right leg, and abnormal gait noted by a colleague. Each episode lasts 3\u20134 days before fully resolving. Initially occurring approximately once a month but frequency has increased to a couple of times per day. In the last 2/7, patient has noticed difficulty holding a cup of coffee and difficulty drinking (sensation of something in throat), occurring only during episodes. Nausea and generalised fatigue also occur during episodes. No current symptoms at time of consultation. Patient self-referred after finding no explanation via internet searches.",
+    "associated_symptoms": [
+      "Fatigue and generalised weakness during episodes",
+      "Nausea during episodes",
+      "Right arm weakness during episodes",
+      "Right leg weakness during episodes",
+      "Abnormal gait noted by colleague (only during episodes)",
+      "Difficulty holding cup of coffee (last 2/7, only during episodes)",
+      "Difficulty drinking / sensation of something in throat (last 2/7, only during episodes)",
+      "No dysarthria",
+      "No visual disturbance reported"
+    ],
+    "past_medical_history": [
+      "Previously screened for hypercholesterolaemia, hypertension, and diabetes following father's carotid surgery \u2014 all results reported as normal"
+    ],
+    "medications": [
+      "Aspirin 75mg OD (self-prescribed, not GP-recommended; started after father's carotid surgery, not previously disclosed to GP)"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "family_history": [
+      "Father: carotid endarterectomy for stroke risk reduction"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "",
+      "occupation": "Medical doctor \u2014 plastic surgery",
+      "living_situation": "Lives with wife",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "TIA (transient ischaemic attack) \u2014 working diagnosis; recurrent fully resolving focal right-sided neurological deficits in young patient with family history of cerebrovascular disease"
+    ],
+    "management_plan": [
+      "Urgent referral to TIA/mini-stroke clinic \u2014 expected review within 1\u20132 days (Thu/Fri)",
+      "TIA clinic to arrange carotid artery Doppler ultrasound and consider brain imaging",
+      "TIA clinic and PALS contact numbers to be added to consultation notes for patient to chase appointment",
+      "Discussed self-prescribed aspirin 75mg \u2014 patient had not previously disclosed to any GP; requires formal review",
+      "If symptoms recur and persist beyond usual duration \u2192 attend A&E immediately (prolonged episode may represent completed stroke)",
+      "GP available by telephone if symptoms return for guidance and assessment"
+    ],
+    "safety_netting": "If symptoms recur and are prolonged, attend A&E immediately as this would raise concern for completed stroke rather than TIA. Patient to ring TIA clinic this afternoon or tomorrow morning to confirm they are in the system. Contact GP surgery if there is any delay in obtaining TIA clinic appointment.",
+    "narrative_note": "32M plastic surgeon. PC: recurrent episodic R-sided neurological deficit ~6\u20138/52. HPC: episodes of P&N RH, R arm weakness, R leg weakness, abnormal gait (observed by colleague), lasting 3\u20134/7 then fully resolving. Initially ~1/month, now increasing to couple of times/day. Last 2/7: difficulty holding cup and dysphagia (throat sensation) during episodes only. Associated fatigue and nausea during episodes. Fully asymptomatic between episodes and at time of consultation. No dysarthria. No visual sx reported. PMH: nil significant; cholesterol/BP/BM screened post father's carotid surgery \u2014 all normal. DH: aspirin 75mg OD (self-initiated, not GP-prescribed, not previously disclosed). Allergy: penicillin. FH: father \u2014 carotid endarterectomy. SH: plastic surgeon, lives with wife, non-smoker. Imp: TIA \u2014 working dx; focal R-sided fully resolving neurology, increasing frequency, FH of cerebrovascular disease. Plan: urgent referral TIA clinic (expect review within 1\u20132 days); carotid Doppler \u00b1 brain imaging; PALS/TIA clinic numbers in notes; A&E if symptoms recur and persist; aspirin use to be formally reviewed; GP available by phone."
+  }
+}

@@ -1,0 +1,88 @@
+Doctor: Oh, now it is, yes. Hello. Can you hear me? Okay, great. Hello there. Before I go any further,
+Doctor: can I confirm your name and your age, please? Robert. Okay.
+Patient: Hi, yes, so my name is Robert, yep, I'm 48, that's right, right, so I've been having
+Doctor: Okay, great. Excellent. And how can I help you this afternoon, sir?
+Patient: diarrhoea for like, let's say, past three days more or less. Yeah, so it's been a very
+Doctor: Okay.
+Doctor: Okay, right. Sorry to hear that. Can you tell me a bit more about your diarrhea?
+Patient: bad diarrhoea, so it keeps me like, I keep going back and forth to the toilet very often.
+Doctor: Yes.
+Doctor: Right.
+Patient: Yeah, it started like three days ago and so it started with vomiting, so I vomited a couple
+Patient: of times, but then that went away and yeah, it's just diarrhoea now. Yeah, around five
+Doctor: Okay, and you mentioned you've been going to the toilet very often.
+Doctor: How many times are you going a day?
+Patient: to six times a day. Yes, it's definitely watery, loose stools, yeah. No, not that I could see.
+Doctor: Okay, and can you tell me, I know it's not nice to talk about,
+Doctor: but is it quite watery, your stools? Loose? Okay.
+Doctor: Any blood in your stools?
+Doctor: Okay, and with the diarrhoea, have you noticed any other symptoms like tummy pain?
+Patient: No, not really, no, but I feel like I can't really drink too much, so I feel very dehydrated.
+Doctor: Okay.
+Doctor: Okay, when you say you can't drink too much, why is that?
+Patient: Yeah, because really I'm like, I feel like I don't drink enough, like I drink, I'm trying
+Patient: to drink, but then I just go to the loo and I poo everything and I feel dehydrated again.
+Doctor: Okay, all right. Have you managed to eat anything solid?
+Patient: Not much, not much, just a little bit, but I don't feel, I don't really feel like I have
+Doctor: Okay, your appetite has reduced, okay.
+Doctor: With your, the vomiting has now stopped, is that right? You said,
+Patient: an appetite. Yes, yes. So not really, I feel a little bit warm, probably at the beginning
+Doctor: okay, all right. Have you any other symptoms like fever or temperature?
+Patient: I was feeling I had a bit of temperature, but now I feel, I feel kind of fine. I feel
+Doctor: Okay, a little weak, okay, all right. Any headaches or muscle pains?
+Patient: very weak though. Not really. Not that I remember, what was I doing? I was at home, I was working
+Doctor: Okay, all right. And you mentioned three days ago,
+Doctor: what were you doing when the symptoms started? Are you aware of any triggers?
+Patient: on my computer and yeah, I just felt like some nausea and I had to vomit and then I
+Doctor: Yeah, did you have any takeaway food or any dodgy restaurant food?
+Patient: remember, no. Now that I know, now that I know. Yeah, yeah, I remember, yeah. So,
+Doctor: Okay, have you been around anyone unwell with diarrhoea recently, last week or so?
+Doctor: Okay, okay. Right, so moving on, are you otherwise fit and well?
+Doctor: Okay, and do you take any regular medications?
+Patient: I do suffer of asthma, so I do have my nailers that I use infrequently, let's say only when I
+Doctor: Okay, is that the blue inhaler? Is that the blue inhaler? Blue inhaler, okay, all right.
+Doctor: Any other medications that you take? Okay, do you have any allergies to any medications?
+Patient: know of. So my father has high, well, used to have high blood pressure. He actually,
+Doctor: Okay, and any family history of any medical problems?
+Patient: so he actually died of bowel cancer like 10 years ago. Oh yes, so probably it's worth
+Doctor: Okay,
+Doctor: do we know if that's type one or type two?
+Patient: mentioning, she has diabetes. It's type 2. Sorry? Oh, I live alone.
+Doctor: Okay, all right, fine. And just a little bit more about your life in general, sir.
+Doctor: Who's at home with you? Who lives at home with you? Who lives at home with you, sir?
+Doctor: You live alone, okay. Are you currently working at the moment?
+Patient: Well, I haven't been able to work in the past few days, but yes, like in my,
+Doctor: What's your employment? What do you do for work?
+Patient: I'm a software engineer. Yes, yes, I have. These last three days I've been feeling really unwell,
+Doctor: Somewhere in there, okay, all right. Have you taken time off work recently?
+Patient: so I couldn't work. Not really. I drink infrequently, like socially, let's say,
+Doctor: Okay, all right. And just last couple of questions
+Doctor: regarding your smoking and alcohol. Do you do either of those?
+Patient: and I don't smoke. Okay. All right.
+Doctor: Okay, all right, fine. So, Robert, having listened to your story,
+Doctor: I think you're probably suffering from what we call gastroenteritis,
+Doctor: which essentially is just a tummy bug. It's an infection of your tummy, and normally lasts for
+Doctor: three to five days and gets better. The things you can do to really help yourself get better soon
+Doctor: are you can drink plenty of fluids, really try and flush the toxins out of your body.
+Doctor: You can get things from the pharmacy, which are called Dirolyte, which can help replenish any
+Patient: Okay.
+Doctor: minerals and vitamins you may have lost. It's called Dirolyte. It's a type of fluid replacement
+Patient: Sorry, what's the name of that?
+Patient: Okay.
+Doctor: drink. You can take some paracetamol if you're feeling feverish and weak. I would probably
+Doctor: advise you to continue taking time off work for the next day or two until you get better.
+Patient: Okay.
+Doctor: Normally, you have to be diarrhea-free for about 24 to 48 hours before you return back to work.
+Doctor: Let's see how the next few days go, and if you're still not better next week,
+Doctor: I want you to come back and see me, and we can have another look at your symptoms, okay?
+Patient: That sounds good, that sounds good.
+Doctor: Thanks. Do you have any questions for me?
+Patient: Thanks so much.
+Patient: No, I think that's fine.
+Patient: Yeah, I'll try to write and drink plenty of fluid and I hope it goes away.
+Patient: If it doesn't, I'll call back, is that okay?
+Doctor: I really hope you get better soon.
+Patient: Thanks a lot.
+Patient: Thanks so much for your time.
+Doctor: Thank you. Bye-bye.
+Patient: Okay, bye.

@@ -1,0 +1,111 @@
+Doctor: Hello.
+Doctor: Good morning Kim.
+Doctor: How can I help you this morning?
+Patient: So, I'm having some pain in my tummy, like the lower part of my tummy, and I'm just feeling
+Doctor: Okay.
+Patient: quite hot and sweaty.
+Doctor: Right, I'm sorry to hear that. When did your symptoms all start?
+Patient: About two days ago, like below my belly button, it's like quite sore when I press on it, it's
+Doctor: Okay. And where about in the tummy is the pain exactly?
+Doctor: Okay. Did the pain come on quite suddenly or was it more gradual?
+Patient: more gradual and it's just getting a bit worse now.
+Doctor: Okay, okay. And can you describe the pain to me?
+Patient: It's kind of like a, I guess a burning pain, and it's just right there in that spot, like
+Patient: that's mostly where I'm feeling it, it hasn't spread anywhere else.
+Doctor: Okay.
+Doctor: Just below your belly button you mentioned.
+Doctor: Okay. And is the pain constant or does it come and go?
+Patient: It's really constant, it's like getting worse, it's not like I can still move and walk around,
+Patient: I mean I'm still kind of functioning, it's just I'm aware of it all the time.
+Doctor: Okay. And with the pain have you noticed any other symptoms at all?
+Doctor: So for example, let's focus first on your bowels. Are your bowels working okay?
+Patient: Yeah, I had a bit of constipation, but that's better now, that was like since last week.
+Doctor: Okay. So you've got no other symptoms like diarrhoea or loose stools?
+Doctor: Okay. And what about your waterworks? Are you passing urine okay?
+Patient: No, my bowel movements are normal now.
+Patient: Yeah, that's fine, I did notice that I was a little, the urine was a little pink in colour,
+Patient: but I haven't like, it hasn't really been burning specifically or hurting when I pee,
+Patient: and I did notice I was going to the, I was peeing more regularly, but I have been drinking lots of
+Doctor: Okay.
+Patient: wine. I can't say, I mean maybe, but I haven't noticed that it really burns or anything like
+Doctor: Okay. When you mentioned pink urine, was there any blood at all in the urine or is it difficult to say?
+Doctor: Okay. All right. But otherwise it doesn't hurt or sting when you pass urine?
+Patient: that, just that I'm peeing more than often, more regularly.
+Doctor: Okay.
+Doctor: Okay. Okay. And moving up towards other symptoms, have you noticed any vomiting or feeling nauseous at all?
+Patient: Just a little nauseous, but no vomiting.
+Doctor: No vomiting. Any temperatures or fevers?
+Patient: I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.
+Doctor: Okay. Fine. And Kim, just perhaps ask all female patients, this is a question about your cycle if you don't mind me asking.
+Doctor: Are you currently sexually active?
+Patient: Yeah, I've had the same partner, I am, we were last sexually active about four days ago,
+Patient: my last STD screen was normal, which was about six months ago.
+Doctor: Okay. So you've had no other partners since then?
+Patient: No other problems since then.
+Doctor: Okay. And do you use any contraception at all?
+Patient: On the Implanon, I had the Implanon inserted about a year ago.
+Doctor: Okay. Fine. Are you still having periods?
+Doctor: When was your last period?
+Doctor: Okay.
+Patient: Yes, my last period was about three weeks ago, I mean two weeks ago.
+Doctor: Two weeks ago. Okay. So is there any chance you could be pregnant? I know you've got an implement in there.
+Doctor: Is there any chance you could potentially be pregnant? It's something for us to think about.
+Patient: Well, we don't use any other barrier methods, so we just use the, I just have the Implanon
+Patient: and the same partner. Theoretically, if the Implanon hasn't been working,
+Patient: then I could be pregnant, but I don't suspect it.
+Doctor: Okay. Well, it's something for us to think about. Maybe we'll have to do a pregnancy test later on just to confirm that.
+Doctor: Okay. And so just to summarize so far, if you don't mind, it's really for the last couple of days, this tummy pain that's really affected you,
+Doctor: mainly lower down towards your belly button. It's quite burning, you said, it's getting worse.
+Doctor: You notice some pink urine, but no burning or stinging pain when you pass urine.
+Doctor: Your bowels are working okay. You felt a little bit nauseous and feeling hot and sweaty. Have I got that all right?
+Patient: Yeah, that sounds very accurate.
+Doctor: Is there anything else perhaps you feel like you should share with me at this stage which you think might be important?
+Patient: I don't think so, I think we've covered everything, that's really bothering me.
+Doctor: Yeah. Okay. Tell me a bit more about your medical history otherwise. Are you normally fitting well?
+Patient: Yeah, quite well, I haven't had any surgical, I don't have any surgical history,
+Patient: I don't have any previous, I haven't had any operations before,
+Patient: and I'm not on any other medication, I just had the Implanon.
+Doctor: Okay. Have you had anything like this before in the past? Any similar symptoms?
+Patient: I've never had, I've never had these symptoms before.
+Doctor: No. Okay. Fine. Any other family history I should be aware of? Anything relevant family related to bowels, maybe related to gynae history?
+Patient: No, not that, not that I'm aware of.
+Doctor: Okay. All right. And socially, just tell me a bit more about your home situation. Who's at home with you?
+Patient: Uh, I live in a share house and with two other, two other roommates.
+Doctor: Okay. And are you currently working? What do you do for work? Okay. Great. Okay. Do you smoke at all, Tim?
+Patient: Yeah, I currently, I am currently working.
+Patient: I am an accountant.
+Patient: No.
+Doctor: No. And do you drink much in the way of alcohol?
+Patient: Uh, socially I drink, but I don't think more, more than normal.
+Doctor: No. Okay. Okay. Just before I go into examination, I just want to go through just a few screening questions, if that's okay, yes or no.
+Patient: I think I understand.
+Patient: All right.
+Doctor: We've covered the majority of them already, but just want to make sure I'm not missing anything else.
+Doctor: How's your chest? How's your breathing?
+Patient: I don't feel short of breath or I'm not having any problems,
+Patient: or I don't have a cough or anything that's worrying me.
+Doctor: Okay. Any funny heartbeats or rhythms, palpitations? Okay. Any headaches? Any problems with your vision?
+Patient: Not that, no.
+Patient: No.
+Doctor: No. Okay. All right. Fine. Okay. So really just moving on. So based on your story, really, Kim, it's a difficult one.
+Doctor: We know you've got some primary pain. We don't exactly know what's causing it. It could be a few different things that could be causing your pain.
+Doctor: It could just be a urine infection, for example. Could this be something related to your gut? Could this be something related to a pregnancy-related cause?
+Patient: No.
+Doctor: And so it's probably worth doing some tests initially to try and rule out what's going on here, which I can organize for you today.
+Patient: Okay.
+Doctor: And based on those tests, we'll have a better idea in terms of how we should proceed. But certainly, if it's been going on for the last couple of days, it's probably maybe worth empirically treating you for maybe a urine infection.
+Patient: Okay.
+Patient: Yeah, can we do that instead of me going for tests and then seeing how that goes?
+Doctor: Yeah, absolutely. So I think it's certainly worth covering you with some antibiotics today. But I still want you to bear in mind having a pregnancy test done to make sure we're not missing anything else here.
+Doctor: And I want you to really come back and see me in a few days' time if your symptoms are not getting any better or, indeed, if they're getting worse. So things to look out for would be worse than tummy pain, if you're feeling really hot and sweaty, the temperature's not coming down, vomiting, etc. Does that make sense?
+Patient: Okay.
+Patient: Yeah, I think I'm happy with that plan.
+Doctor: Okay. You can try just regular painkillers. Paracetamol will be advisable. Make sure you drink plenty of fluids. You can try some cranberry juice as well, which can sometimes help with your urine symptoms. Take the antibiotics. And give me a call if you are worried about anything else.
+Patient: Okay.
+Patient: Uh, sure, that sounds great.
+Patient: Thank you very much.
+Patient: Should I just collect the script at my pharmacy?
+Doctor: Yeah, I'll send it straight to your pharmacy. Start the antibiotics today. Something called trimethoprine. We'll take one tablet twice a day for three days. Let's hear you get on. Great. All the best. Bye-bye.
+Patient: Okay, okay, that sounds great.
+Patient: Okay, thank you very much.
+Patient: Bye.

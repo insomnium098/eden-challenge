@@ -1,0 +1,87 @@
+Patient: Hi, yes I can, it's Mary Smith, I'm 28 and I live at apartment 405 9C Carcamoile Road.
+Doctor: Hi there, it's Dr Smith from Babylon.
+Doctor: Hi, how are you doing?
+Doctor: I'm good, thank you.
+Doctor: Good, thank you. Can you confirm your name, date of birth and your home address please?
+Doctor: Hello.
+Doctor: Okay, that's fine. Are you in a private place so you can have a consultation today?
+Patient: Yes I am, I keep having a headache, it started yesterday, it's unusual for me to have a headache.
+Doctor: What can I do for you?
+Doctor: Okay, and when did it start?
+Doctor: Okay, can you just tell me whereabouts in your head it is?
+Patient: It's on the left side at the back, sort of here, yes, about mid-morning, just quite intense
+Doctor: Okay, just on the left side.
+Doctor: And when did it start? What time of day did it start yesterday?
+Doctor: And how did it feel when it first started?
+Patient: and kind of quite throbbing, it kind of built up gradually over a short period of time.
+Doctor: Okay, and have you got any other symptoms along with that? Any nausea, vomiting, tingling, numbness, weakness anywhere?
+Patient: No, nothing.
+Doctor: Okay, and any blurred vision or any pain with your eyes?
+Patient: No, no, no, yes, yes, like normal.
+Doctor: Any funny lights or anything like that in your vision area? Any problems when you look into the light?
+Doctor: And have you been eating and drinking okay?
+Doctor: Are you feeling sick or vomiting or anything?
+Patient: No, nothing like that, no, no fever, no shivers, no, not really.
+Doctor: Any high fever? Are you feeling shivery, sweaty?
+Doctor: Any rashes at all?
+Doctor: And in the past have you had any headaches before?
+Doctor: Okay, how bad would you say the headache is from 0 to 10 if 10 is the worst pain that you could have and 0 is nothing?
+Patient: I'd say about 8, I took some Nurofen yesterday, not really.
+Doctor: Okay, and have you taken any painkillers?
+Doctor: Okay, and did that make any difference?
+Doctor: Okay, and last night did you manage to sleep through the night okay?
+Patient: Yes I did, no it hasn't made any difference at the time of the day.
+Doctor: Has it been worse at any particular time of the day?
+Doctor: Any difference if you lie down, stand up, bend over, cough or sneeze or anything like that?
+Doctor: And have you got any other medical problems?
+Patient: No, no I haven't, no I don't, no only the Nurofen I took yesterday, ibuprofen.
+Doctor: Anything you take medication for?
+Doctor: Any over-the-counter medications or allergies?
+Doctor: Okay.
+Doctor: And any stomach problems or asthma at all?
+Patient: No.
+Doctor: Anyone in your family got any medical problems?
+Patient: My mother's had hypertension and she does get migraines.
+Doctor: Okay, and have you had your blood pressure checked?
+Patient: No, not recently.
+Doctor: And who do you live with at home?
+Patient: No, sorry, my partner, I'm a designer, no but I don't feel that I'm finding it really hard to do any of my work or normal things.
+Doctor: Who do you live with at home?
+Doctor: And what's your job day to day?
+Doctor: Have you had to miss any work at all?
+Doctor: Okay, and do you smoke at all normally?
+Patient: No I don't, no, no.
+Doctor: Do you drink any alcohol regularly?
+Doctor: And any other drugs?
+Doctor: No, okay.
+Doctor: I mean the fact that you haven't had headaches before is unusual,
+Doctor: the fact that they've developed.
+Doctor: Is there anything you think has changed?
+Doctor: Any increased stress change in your diet or lifestyle?
+Patient: Not that I can, not that I can think of.
+Doctor: Okay, so what we would suggest is trying a slightly stronger pain relief.
+Doctor: So similar to ibuprofen but taking it instead of ibuprofen,
+Patient: Okay.
+Doctor: not at the same time, and taking that regularly with food.
+Patient: Yes.
+Doctor: Hopefully that will settle it down.
+Doctor: You can take paracetamol along with that.
+Doctor: Try and take rest, have lots of good hydration.
+Doctor: But if the pain's getting worse or you get new symptoms,
+Doctor: fever, rash, vomiting, neck stiffness,
+Doctor: or you keep getting episodes of the same type of thing,
+Doctor: then we need to speak to you and make a plan for what we can do next.
+Patient: Okay, thank you.
+Doctor: Any other questions?
+Patient: How long do you think it will last for?
+Doctor: Well, I should think it should settle down.
+Doctor: If it's getting worse or not settling in the next day or two,
+Doctor: then certainly give us a call back when you've tried the medication
+Doctor: that I've prescribed from the pharmacy.
+Patient: Okay.
+Doctor: Okay?
+Patient: Thank you.
+Doctor: Alright then, thanks a lot. Bye.
+Patient: Thank you.
+Patient: Bye.
+Doctor: Bye.

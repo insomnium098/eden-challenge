@@ -1,0 +1,46 @@
+{
+  "cid": "day2_consultation01",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:11:44.574358+00:00",
+  "note": {
+    "presenting_complaint": "Reduced hearing in left ear",
+    "history_of_presenting_complaint": "6/52 of progressive reduced hearing in left ear, on and off in nature. Triggers include listening to TV or music, which also provoke tinnitus. Previous episode of hearing difficulty ~1 year ago, resolved spontaneously within a couple of days. Current episode significantly longer-lasting. Ringing confined to left ear. Occasional dizziness and nausea \u2014 dizziness described as mild off-balance sensation rather than true rotatory vertigo.",
+    "associated_symptoms": [
+      "Tinnitus left ear \u2014 triggered by sound (TV, music)",
+      "Dizziness \u2014 mild, non-rotatory, off-balance sensation",
+      "Nausea associated with dizziness",
+      "No ear pain",
+      "No ear discharge",
+      "No fever",
+      "No ear itch",
+      "No chest pain",
+      "No palpitations",
+      "Right ear unaffected"
+    ],
+    "past_medical_history": [],
+    "medications": [],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Unilateral left-sided hearing loss with tinnitus and vestibular symptoms \u2014 differentials include wax impaction, M\u00e9ni\u00e8re's disease, inner ear/balance disorder"
+    ],
+    "management_plan": [
+      "Face-to-face GP appointment booked within 4\u20135 days for otoscopy to exclude wax impaction or other physical cause",
+      "If wax impaction identified, treat accordingly",
+      "Tinnitus patient information leaflet link to be pasted in appointment notes for patient to review prior to clinic",
+      "Admin team to be messaged to arrange clinic slot",
+      "Further assessment of inner ear/balance system if ear clear on examination"
+    ],
+    "safety_netting": "If symptoms worsen or new concerns arise before clinic appointment, patient advised to book further telephone/video consultation. Face-to-face appointment expected within 4\u20135 days.",
+    "narrative_note": "Jack Smith, M, 34. Remote video consult via Babylon. PC: 6/52 of progressive L-sided hearing loss, on and off, with tinnitus L ear (triggered by TV/music) and episodic mild non-rotatory dizziness + nausea. No ear pain, discharge, fever, itch. No palpitations or chest pain. Previous self-limiting episode ~1 year ago lasting a couple of days. Does not use cotton buds. Right ear unaffected. No examination possible (remote). Impression: unilateral hearing loss with tinnitus and vestibular Sx \u2014 ?wax impaction, ?M\u00e9ni\u00e8re's/inner ear disorder. Plan: f2f GP appt within 4\u20135 days for otoscopy; exclude wax impaction; tinnitus info leaflet sent via notes. Rebook if symptoms deteriorate before appointment."
+  }
+}

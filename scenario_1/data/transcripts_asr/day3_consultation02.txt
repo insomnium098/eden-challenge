@@ -1,0 +1,108 @@
+Doctor: Hello. Hi, I'm Dr. Jacob and welcome to Babylon.
+Doctor: Hi. So just before we start, is it all right if you could confirm your name for me, please?
+Patient: Hi, John Doe, 21-12-1986 is number one London Street.
+Doctor: OK, and your date of birth?
+Doctor: And your address for me, please?
+Patient: And NW36PQ.
+Doctor: That's correct. And just to confirm that you're in a secure location and we can have a confidential conversation.
+Patient: We are, yes.
+Doctor: OK, so I understand you're having a headache. Is that correct?
+Patient: Yeah, I've had a sort of very sort of bad severe headache for the past four days.
+Patient: And I've been feeling a bit hot as well.
+Patient: I've got a bit of a temperature, I think.
+Patient: I haven't measured it, but I think I've got a fever.
+Doctor: OK, right. And so what started first? Was it the headache or the fever?
+Patient: So headache started first and then sort of fever sort of came along a bit afterwards.
+Doctor: OK, afterwards. Right. And what have you taken so far for your headache?
+Patient: So I've had some paracetamol and some ibuprofen, but it's not really helping at the moment.
+Doctor: OK. So just a few more questions with regards to your headache. So do you find it difficult to look at the light?
+Patient: Yeah.
+Patient: No, it's fine.
+Patient: Light doesn't seem to bother me too much.
+Doctor: OK. And is there any pain when you try to move your neck from side to side, up and down? Is there any pain?
+Patient: I've got sort of general aching muscles, not necessarily sort of in my neck.
+Patient: It's kind of a bit all over, really.
+Doctor: OK. All over. Right. And have you been sick with this headache?
+Patient: No, I haven't been sick.
+Doctor: OK. And do you have a cough?
+Patient: No, no cough.
+Doctor: OK, so there's no cough or cold, yeah?
+Patient: No, no.
+Doctor: OK. And your ears are OK? There's no earaches?
+Patient: No, it seems to be OK.
+Patient: That's fine.
+Doctor: OK. All right. And with this headache, have you experienced any pins and needles in your face, arms and legs?
+Patient: No.
+Patient: No.
+Doctor: No pins and needles. Any muscle weaknesses at all?
+Patient: Just, I suppose, general aching, body aching.
+Doctor: Not any weakness where you couldn't hold a cup or anything like that. That's what I mean.
+Patient: No, I'm sort of, yeah.
+Patient: I don't seem to be so fine with that sort of stuff, but yeah.
+Doctor: OK. And just a few more questions, because I don't have any of your background history. Do you suffer from any medical conditions?
+Patient: No, general medical history is fine.
+Doctor: Fine. And no medical or surgical complaints, yeah?
+Patient: No.
+Patient: I suppose I have been away to Thailand a week or so ago.
+Doctor: No.
+Patient: I've had some like usual mosquito bites from sort of travelling around.
+Patient: A friend of mine has also been a bit unwell, but yeah, that's the only sort of like history per se.
+Doctor: Right. And do you have any kind of shivering at all? Do you have shivering with the fever?
+Patient: I do feel cold quite a lot.
+Patient: You know, no sort of shivering, but definitely like a bit cold.
+Doctor: Hot and cold, yeah? OK. Right. And are you using, you mentioned about the paracetamol I'm briefing now, but are you on any regular, any medication, anything that you're using at all?
+Patient: Yeah.
+Patient: No.
+Doctor: OK. Any allergies at all?
+Patient: No.
+Doctor: All right. OK. And OK, so I believe that it is quite important for us to actually examine you, yeah?
+Patient: No.
+Patient: OK.
+Patient: No.
+Doctor: It's not possible for us to do that online. I think you would need to come into one of our hubs to have a proper examination, and I think you would need one quite urgently.
+Patient: No.
+Patient: No.
+Patient: No.
+Patient: No.
+Patient: No.
+Patient: No.
+Doctor: OK. So the thing that's running in the back of my mind are kind of viral illnesses that one can get with sort of mosquito bites or foreign travel, like malaria.
+Patient: No.
+Patient: OK.
+Patient: OK.
+Doctor: The other common thing around Thailand, it will be like some dengue, but that would have, like you would have some blood spots or bleeding or something, which you don't have at the moment, do you?
+Patient: No, I mean, I've got a bit of a rash, but nothing like, no, no, no, no bleeding.
+Doctor: OK. So where's the rash?
+Patient: It's, rash is kind of all over my body.
+Doctor: How would you describe the rash?
+Patient: Like, it's not, it's not really neutralised.
+Patient: Sort of red and itchy.
+Doctor: Right, an itchy. OK. So if you want to put a glass on top of the rash, does that rash go away? It goes away. OK.
+Patient: Yeah.
+Patient: Yes.
+Doctor: OK. So what we need to do is we need to urgently examine you, and that's sometime today. OK.
+Patient: Yes.
+Patient: OK.
+Doctor: And after our examination, there is a high possibility that sometimes we might need to send you to the hospital, but I'm not sure as yet.
+Doctor: So I'd like you to be seen in one of our hubs as soon as possible. So I'll write night notes in and recommend that you would need to be urgently seen by the doctor, preferably in the next few hours' time.
+Patient: OK.
+Patient: Again.
+Doctor: OK. And in any case, if that's not available, I'd like you to take yourself to A&E.
+Patient: OK.
+Doctor: All right. Any questions at all?
+Patient: No, sound serious.
+Doctor: It's, you know, obviously when I've spoken to you, you didn't tick the box for many theories, but you're in the middle somewhere, let's put it that way.
+Patient: OK.
+Doctor: If, you know, things like we have to rule out is meningitis and all, but then you just have a general muscle ache.
+Doctor: You didn't say that you had things like you had problems looking at light or something.
+Patient: OK.
+Doctor: So those are things when we think of meningitis, but and then it's the, in meningitis you get a non-blanching rash, while in any kind of virus, you know, the rash usually goes away.
+Patient: OK.
+Doctor: Saying that, we don't know whether these are the beginning stages.
+Doctor: So that's why I'd rather, but I would rather you see a GP as soon as possible if we've got a slot available.
+Doctor: But if not, I think you need to be seen and maybe have some blood tests and examinations.
+Doctor: Okay. All right. You take care then. Bye now.
+Patient: OK, cool.
+Patient: Thank you very much.
+Patient: Bye.
+Doctor: Cheers. Bye.

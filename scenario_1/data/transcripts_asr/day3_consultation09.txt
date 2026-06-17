@@ -1,0 +1,204 @@
+Patient: Hi.
+Doctor: Hello, hi, I'm Dr. Jacob and welcome to Babylon. Hello. Hi. So just before we start,
+Patient: Hi.
+Doctor: is it alright if you could confirm your name for me please? And your date of
+Patient: Sure. My name is Mary Smith.
+Doctor: birth? And your email address for me please?
+Patient: My date of birth is August 16, 1976.
+Patient: My email address is mary.smith at gmail.com.
+Doctor: That's correct. And just to confirm that you're in a secure location and we can
+Doctor: have a confidential conversation. Right, so you've mentioned that you have some
+Patient: My question is, how do you deal with the fact that you have a disability?
+Doctor: pain in your jaw, is that correct?
+Patient: Well, I think that's just like the first thing that I typed, but it wasn't really what I, you know, I just typed it and then I clicked submit.
+Patient: So that was a, um, I mean, it's part of the problem, but I would say that more of a problem for me is that I can't quite move my left arm.
+Patient: I mean, I can move it, but it's, it's numb.
+Patient: And then I also feel some like tingling in my fingertips.
+Doctor: Okay, so numbness in the left arm, yeah? How long has it been going on for?
+Patient: Yes.
+Patient: So I've started taking this boxing class.
+Patient: I've been boxing class for a few weeks and I feel like maybe, um, it's probably been, I'd say for at least two weeks and it's kind of gotten worse.
+Patient: Like eating, I just kind of felt a little bit of tingling and then it's gotten, it's gotten worse since then.
+Patient: Then the numbing kind of started.
+Patient: I can feel it both in my, um, you know, a little bit in my elbow and then in my arm as well as in my hand.
+Patient: And now because it hasn't gotten better, I tried to get a massage.
+Patient: It's not better.
+Patient: Or, you know, try to take warm baths.
+Patient: It's not better.
+Patient: So I figured I'd call you and, and just figure out what's going on.
+Doctor: Right, so have you mentioned a massage and a warm bath? Any medications that you've taken
+Doctor: so far?
+Patient: Um, well it's, you know, it's, it's numb and I, I kind of looked stuff online.
+Patient: Um, but you know, I, I do take ibuprofen just because my, my muscles were sore, uh, a little bit and I've taken this boxing class.
+Doctor: Okay.
+Patient: So, you know, I kind of hurt like my knuckles on my right hand.
+Patient: So that's been a little bit painful.
+Patient: So I've just kind of taken ibuprofen for that.
+Patient: But like I said, I mean, I tried massage, I tried some hot baths and that didn't help with this numbness thing.
+Patient: I'm just kind of getting a little worried.
+Doctor: Sure, of course. You've just mentioned that your pain is from elbow
+Doctor: downwards, is that you know the tingling numbness elbow below, not from your
+Doctor: shoulder?
+Patient: Um, well, it's kind of funny, you know, sometimes I will feel it in my shoulder.
+Patient: Like if I try to, if I try to like, you know, move like in boxing and stuff, I will even like, um, maybe feel a little bit of a little bit of pain.
+Patient: Uh, but I would say if I'm just like resting, if I'm sitting like right now, I can feel like it's numb and I actually feel tingling right now.
+Patient: Not in all of my fingers, just in some.
+Doctor: Yeah, so which fingers do you feel numb? Uh-huh, second, third and fourth finger.
+Patient: Okay. So it's my second, third and fourth finger.
+Doctor: And is it your palm side or you know the back of your hand side which is numb or
+Doctor: both? It's the front side. Okay, right. And have you been dropping things at all?
+Patient: No, it's, it's the, it's this side.
+Patient: So the front side.
+Doctor: Like you know when you try to hold on to things like a glass or something, have
+Patient: Yes.
+Doctor: you been dropping it?
+Patient: So not so much with the glass, but I will say, um, well, I play a little bit of a piano.
+Patient: And so I just noticed that it's, it's been kind of harder to get the notes.
+Patient: I can, I can grasp, I can grasp a glass, but because I use my right hand most of the time, you know, I'm not left handed.
+Patient: So it's kind of hard for me to.
+Doctor: So you would say there's a mild weakness, mild. So just to get my facts right, so
+Patient: Yes.
+Doctor: you would say it's definitely weakness rather than because of the pain you can't hold it.
+Patient: Yeah.
+Doctor: There's two different things. So you know sometimes you can't hold it because it's
+Doctor: hurting you. Okay, fine. So you have definitely having some sort, some form of
+Patient: No, no, it's not hurting. It's not hurting. It's like numb. I can feel it. Right.
+Patient: Yeah.
+Doctor: weakness. Okay. Any neck pain at all?
+Patient: Yeah, absolutely.
+Patient: No, not no neck pain.
+Doctor: Okay, right. Okay, so just a bit more of a background because I don't have much
+Doctor: information on the system. Do you have any past medical history that you'd like
+Patient: Well, I guess because of this, you know, I'm not sure if it's boxing.
+Patient: I also had a really bad cold like a month ago.
+Doctor: to share?
+Patient: I mean, I was out, you know, drinking with the friends.
+Patient: Um, one of our coworkers just had his three year anniversary and we kind of went crazy and we were like out partying until, you know, late hours.
+Patient: And I just got uncharacteristically drunk for me.
+Patient: And then after that, I was sick for probably good, like two weeks.
+Patient: I was at home. I think I must've had some kind of like a flu or something.
+Patient: And then I'd say another weird thing that happened to me a few weeks ago is like I all of a sudden just couldn't see from the, uh, from my left eye.
+Patient: Like I lost some, like a little bit of a field of vision.
+Doctor: Okay.
+Patient: Um, and, but that, that just lasted not very long.
+Patient: I mean, that just lasted maybe for, I don't know, 20, 20 minutes.
+Patient: Uh, and I kind of thought, I don't know, maybe it was the cold, you know, and the virus and all that.
+Patient: So I guess that's what I can, you know, that's the last thing I can remember.
+Patient: But in general, I'm, I'm pretty healthy.
+Patient: I mean, I, you know, I work out a lot and I, I don't really have any medical problems.
+Doctor: Yeah, do you have any headaches at all from the in the recent past?
+Patient: Um, sometimes I get headaches, but I think they're just tired headaches.
+Patient: You know, sometimes I'll get kind of tired, but I think that's probably because I work too much or, you know, because like I'll go for a workout and then I'll really just exhaust myself.
+Patient: And then I just kind of feel this fatigue.
+Patient: Uh, or sometimes like this morning, for example, I just felt really fatigued and I couldn't even get myself to the gym.
+Patient: But, you know, since I have this numbness, it's kind of like hard to work out.
+Doctor: Okay, do you wear glasses at all, glasses, contact lenses?
+Doctor: No.
+Patient: No.
+Doctor: So no glasses, right, and you've not had experienced anything like a seizure,
+Doctor: a fit, anything like that?
+Patient: What's a seizure?
+Doctor: Like when you lose consciousness and you start shaking?
+Patient: Oh no, no, no, no, nothing like that.
+Doctor: Okay, no fits, yeah, okay, and your weakness is only in your left arms,
+Doctor: legs, walking and all this normal, yeah?
+Doctor: Yeah, you mentioned for a while you couldn't see, you know,
+Patient: Yeah.
+Patient: Yeah. Walking is normal.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: the outside peripheral vision from your left eye.
+Doctor: How long did that episode last for?
+Patient: You know, I think it was only maybe like 20 minutes or so.
+Patient: It's almost like it happened and I thought, oh my God, it's probably, I'm still like sick from this, you know, virus thing cold.
+Patient: And so I just kind of slept it off.
+Patient: And then when I, um, when I woke up, it was gone.
+Doctor: Okay, so is there any regular medications that you're using?
+Patient: Not really.
+Patient: I just take ibuprofen every once in a while.
+Patient: I take vitamin D.
+Patient: Um, I take some, I, I like my GP, my GP really wants me to take iron supplements, but you know, there are this like huge bill.
+Patient: So I, I'm most of the time I just forget, but vitamin D I take.
+Patient: And then sometimes I take melatonin to help me sleep.
+Doctor: Okay, okay, all right, and any family history you'd like to share, any significant family history?
+Patient: I know that my dad has, I don't know if it's hypo, I think it's hypothyroidism.
+Patient: Um, and then my, like, he's got some autoimmune stuff going on like that much.
+Doctor: Yeah,
+Patient: I know.
+Patient: And then my mom, my mom, she's, she's actually not in a great shape.
+Doctor: mm-hmm.
+Patient: She's got diabetes type two.
+Patient: She's got hypertension.
+Patient: Um, she's got, gosh, what is it?
+Patient: Oh yeah.
+Patient: She's got high cholesterol.
+Patient: Um, and I think that's it for her.
+Doctor: Yeah, right, any neurological conditions in the family?
+Doctor: No.
+Doctor: No, related conditions.
+Doctor: No, okay, that's fine.
+Doctor: Okay, so, right, so after, you know, speaking and examining, you know, yourself on there,
+Patient: Okay.
+Doctor: I think it's quite important that we do investigate it a bit further.
+Doctor: I'm just wondering whether there's something a bit more than just the boxing here, okay?
+Doctor: A few things that made me think other than just like a boxing injury is,
+Patient: Okay.
+Doctor: for instance, you know, when you said you can't, your vision went,
+Patient: Okay.
+Doctor: the peripheral vision was not there for about 20.
+Doctor: So, and that with the weakness of the arms make me think,
+Doctor: is there something else going on rather than just an injury?
+Patient: What do you think may be going on?
+Doctor: Sometimes, you know, you do get things like MS, multiple sclerosis,
+Doctor: so people with multiple sclerosis can have visual problems, like what you've experienced,
+Doctor: and sometimes, you know, the odd numbness, tingling sensations going on, okay?
+Patient: Oh.
+Patient: Oh my God.
+Patient: Will I be in wheelchair?
+Doctor: If we catch it a bit early, there are treatments for it, okay?
+Doctor: I'm not, obviously, I'm not suggesting that you do have it,
+Doctor: but it is quite important to find out that whether you have it or not.
+Doctor: That's the most serious kind of thing that needs to be dealt with here, yeah?
+Doctor: So, what we can do is, I'm going to do an urgent, very urgent neurology referral, yeah?
+Patient: Okay.
+Patient: Okay.
+Doctor: What that might entail is the brain scan and things like that.
+Patient: I see.
+Doctor: Hello?
+Patient: Yeah, yeah, yeah.
+Patient: Yeah, I'm here.
+Patient: I'm here.
+Doctor: I know this might sound a bit of a shock to you,
+Doctor: but I think it is important that we investigate this a bit more seriously.
+Patient: Yeah.
+Patient: All right.
+Patient: Yeah.
+Patient: That makes sense.
+Doctor: Okay, any questions at all?
+Patient: Well, what's okay.
+Patient: So you're going to do the referral.
+Patient: Um, should I be taking any drugs or, uh,
+Doctor: No, that's something we can't do, the treatment for it is actually some steroids and things like
+Doctor: that when you have an acute, you know, acute reaction or things like that,
+Doctor: but saying that first we need to adopt a firm diagnosis, yeah?
+Patient: Okay.
+Doctor: If while you're waiting for this to be done, if there's any weakness, you know,
+Doctor: if the weakness progresses to your legs or there's any kind of headaches, vomiting,
+Patient: Yes.
+Doctor: fits and your visual symptoms are getting worse and not getting better, then that would be an A&E.
+Patient: Okay.
+Patient: Got it.
+Doctor: Okay, all right.
+Patient: Sounds good.
+Patient: Okay.
+Patient: Thank you, Doctor.
+Doctor: Yeah, I'm sorry, I do appreciate you are a bit worried, but you know, it's good
+Doctor: that we know that you've come and spoken to us today
+Doctor: and hopefully we'll get things sorted and the ball rolling, okay?
+Patient: Thank you, Doctor.
+Patient: Appreciate your time.
+Doctor: That's okay, you take care.
+Patient: Thank you.
+Patient: Bye-bye.
+Doctor: Bye.
+Doctor: Bye, now.

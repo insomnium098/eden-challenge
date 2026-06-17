@@ -1,0 +1,52 @@
+{
+  "cid": "day1_consultation12",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:09:26.250993+00:00",
+  "note": {
+    "presenting_complaint": "Diarrhoea for 3 days",
+    "history_of_presenting_complaint": "48-year-old male presenting with 3/7 history of diarrhoea. Onset at home while working; initially developed nausea and vomited a couple of times, vomiting has since resolved. Now experiencing watery, loose stools 5\u20136 times/day. Possible dietary trigger suggested (patient appeared to confirm when asked about takeaway/restaurant food). Feels dehydrated \u2014 drinking fluids but losing them rapidly via ongoing diarrhoea. Reduced appetite, managing only small amounts of solid food. Initially felt feverish but temperature now settled. Feeling very weak throughout. No contact with anyone similarly unwell identified.",
+    "associated_symptoms": [
+      "No blood in stool",
+      "No abdominal pain",
+      "Vomiting at onset \u2014 now resolved",
+      "Dehydration",
+      "Reduced appetite",
+      "Low-grade fever initially \u2014 now resolved",
+      "Marked weakness",
+      "No headache",
+      "No myalgia"
+    ],
+    "past_medical_history": [
+      "Asthma"
+    ],
+    "medications": [
+      "Salbutamol inhaler (blue) \u2014 used infrequently/PRN"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Father: hypertension; died of bowel cancer ~10 years ago",
+      "Family member (unspecified): type 2 diabetes"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Drinks socially/infrequently",
+      "occupation": "Software engineer \u2014 off work for past 3 days due to illness",
+      "living_situation": "Lives alone",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Gastroenteritis"
+    ],
+    "management_plan": [
+      "Encourage high fluid intake to maintain hydration",
+      "Dioralyte (oral rehydration solution) \u2014 available OTC from pharmacy",
+      "Paracetamol PRN for fever and weakness",
+      "Continue sick leave; advise return to work only when diarrhoea-free for 24\u201348 hours",
+      "Review if not improving within 1 week \u2014 return to GP"
+    ],
+    "safety_netting": "Advised to return if symptoms not resolving by next week. To remain off work until diarrhoea-free for 24\u201348 hours. Patient aware to call back if worsening.",
+    "narrative_note": "48M. PC: 3/7 watery diarrhoea 5\u20136x/day. HPC: Onset at home; started with N&V (vomited x2), vomiting now settled. Stools watery/loose, no PR bleeding. Possible food trigger. Dehydrated \u2014 drinking but losing fluids via ongoing diarrhoea. Reduced appetite. Initially feverish, now apyrexial. Marked weakness. No abdo pain, no headache, no myalgia. No contacts with similar illness. PMH: Asthma. DH: Salbutamol inhaler PRN. Allergies: none known. FH: Father \u2014 hypertension, bowel Ca (d. ~10yr ago); family member T2DM. SH: Lives alone. Software engineer (off work x3/7). Non-smoker. Occasional alcohol. O/E: Nil (remote consultation). Impression: Gastroenteritis. Plan: High fluid intake; Dioralyte OTC; paracetamol PRN; continue off work until diarrhoea-free 24\u201348h. Safety net: Review if not improved within 1 week."
+  }
+}

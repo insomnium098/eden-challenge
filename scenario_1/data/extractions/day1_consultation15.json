@@ -1,0 +1,48 @@
+{
+  "cid": "day1_consultation15",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:11:23.585106+00:00",
+  "note": {
+    "presenting_complaint": "Sore, cracked skin on hands/fingers \u2014 painful enough to prevent work.",
+    "history_of_presenting_complaint": "45F housekeeper presenting with 3\u20134/12 history of dry, cracked, sore skin affecting mainly the palms. Symptoms began around the time she changed to her current job at a hotel ~4/12 ago, where she cleans bedrooms, bathrooms, and corridors. Does not consistently wear gloves \u2014 uses them for bathrooms but not routinely for bedrooms or corridors. Symptoms have progressively worsened to the point where she has been unable to work for the past 3/7. Notes mild pre-existing generalised dryness of legs but describes this as longstanding and not severe. Tried E45 and OTC antihistamines without improvement.",
+    "associated_symptoms": [
+      "Itching of palms \u2014 present, intermittent",
+      "Bleeding from skin when scratched \u2014 occasional",
+      "Mild dry skin on legs \u2014 longstanding, not severe",
+      "No fever",
+      "No nausea or vomiting",
+      "No bowel problems",
+      "No urinary symptoms"
+    ],
+    "past_medical_history": [
+      "Diabetes (type unspecified)",
+      "No known eczema or dermatitis"
+    ],
+    "medications": [],
+    "allergies": [],
+    "family_history": [
+      "Diabetes"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "A couple of pints per week \u2014 minimal",
+      "occupation": "Housekeeper at a hotel (bedrooms, bathrooms, corridors); changed jobs ~4/12 ago; inconsistent glove use",
+      "living_situation": "",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Irritant contact dermatitis \u2014 likely occupational, secondary to exposure to cleaning products without adequate glove use"
+    ],
+    "management_plan": [
+      "Avoid trigger: advised to wear gloves at all times when cleaning, not just for bathrooms",
+      "Prescribe topical steroid cream for inflammation",
+      "Prescribe stronger emollient \u2014 apply 3\u20134 times daily",
+      "Prescription to be sent electronically to patient's pharmacy",
+      "Review in 10\u201314 days if not improving"
+    ],
+    "safety_netting": "Return sooner if symptoms worsen, spread, or dryness deteriorates. If no improvement after 1\u20132 weeks, to be reviewed and further management considered.",
+    "narrative_note": "45F hotel housekeeper. 3\u20134/12 Hx dry, cracked, painful palmar skin bilaterally. Onset correlates with job change ~4/12 ago. Does not consistently wear gloves when cleaning bedrooms/corridors. Itchy palms, occasional bleeding when scratched. Mild longstanding dry skin on legs \u2014 not severe. Off work x3/7. Tried E45 and OTC antihistamines \u2014 no benefit. No fever, N+V, bowel or urinary Sx. PMH: diabetes (type unspecified). No regular meds. NKDA. FH: diabetes. Non-smoker. EtOH: ~2 pints/week. No exam (remote consultation). Impression: irritant contact dermatitis \u2014 occupational chemical exposure without PPE. Plan: wear gloves at all times; Rx topical steroid + stronger emollient 3\u20134x/day; eRx to pharmacy. RTC 1\u20132/52 if not settling or sooner if worsening."
+  }
+}

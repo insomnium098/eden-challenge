@@ -1,0 +1,47 @@
+{
+  "cid": "day3_consultation05",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:20:01.941562+00:00",
+  "note": {
+    "presenting_complaint": "Dizziness with room spinning, ear buzzing and unsteady gait, ongoing for ~2 hours",
+    "history_of_presenting_complaint": "44yo female (DOB 1980) presenting with acute onset vertigo starting ~2 hours ago whilst making breakfast. Describes room spinning continuously since onset with associated unsteadiness (unable to walk straight). Also noting buzzing in both ears. Had a similar episode ~1 month ago lasting only 5\u201310 minutes which resolved spontaneously and was not investigated. No preceding viral illness, no recent URTI.",
+    "associated_symptoms": [
+      "Nausea (no vomiting)",
+      "Tinnitus \u2014 bilateral ear buzzing",
+      "Unsteady gait \u2014 attributed to vertigo rather than limb weakness",
+      "No ear pain",
+      "No ear discharge",
+      "No hearing loss or muffling",
+      "No fever",
+      "No weakness of arms or legs",
+      "No recent cold or cough"
+    ],
+    "past_medical_history": [
+      "Premature ovarian failure"
+    ],
+    "medications": [
+      "HRT (for premature ovarian failure)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "Lives with husband",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Labyrinthitis"
+    ],
+    "management_plan": [
+      "Vestibular sedative prescribed: 'Chemital' [likely Stemetil/prochlorperazine per ASR \u2014 to confirm] 1 tablet TDS for 10 days \u2014 prescription sent electronically to Lloyds Pharmacy",
+      "Arrange in-person GP appointment for: ear examination, BP measurement, gait assessment",
+      "Safety net advice given: attend A&E if develops limb weakness, sudden severe headache, or violent vomiting"
+    ],
+    "safety_netting": "Advised to attend A&E if develops any weakness of arms or legs, sudden severe headache, or violent vomiting. Otherwise await in-person GP appointment for further assessment. To contact support to book appointment.",
+    "narrative_note": "44F (DOB 1980) c/o acute vertigo x2h, onset whilst making breakfast. Room spinning continuously; unsteady gait. Tinnitus bilaterally. Nausea, no vomiting. Similar self-limiting episode ~1/12 ago lasting 5\u201310 mins. No weakness, no hearing loss, no ear pain/discharge, no fever, no recent URTI. PMH: premature ovarian failure. DH: HRT. Allergies: nil. Remote consultation \u2014 no examination. Impression: labyrinthitis. Plan: vestibular sedative (Chemital [?Stemetil] 1 tab TDS x10/7) \u2014 Rx to Lloyds Pharmacy. F/U in-person apt for ear exam, BP, gait assessment. Safety net: \u2192 A&E if limb weakness, sudden \u2191 headache, or violent vomiting."
+  }
+}

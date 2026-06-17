@@ -1,0 +1,230 @@
+{
+  "consultation_id": "day1_consultation10",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Amanda Jackson, 19F. University student (English, recently started, enjoying it). Lives in student halls w/ flatmate; family outside London. Identity confirmed (name + age).\n\nPC: Dysuria + urinary frequency, ~just under 1 week.\n\nHPC:\n- Burning/stinging on passing urine, ~just under 1 week (initially \"few days\", revised to just under a week). Not happened before.\n- Urinary frequency - constantly seeking toilet, unable to attend uni properly.\n- Pink urine noted today; no frank red blood otherwise.\n- Lower abdominal pain - achy (not crampy, not period-like), worse on going to toilet. No radiation to back or sides.\n- No nausea, no vomiting, no fever.\n- Bowels: long-standing irritable bowel syndrome (variable, sometimes softer/harder) - no change from usual, no new bowel symptoms.\n- Sexually active, long-term boyfriend. No vaginal discharge.\n- Contraception: combined oral contraceptive pill. No barrier contraception. Last unprotected sexual intercourse ~1 week ago.\n- Last menstrual period 2 weeks ago. Pregnancy considered (on combined OCP) - to bear in mind if not improving.\n- Eating and drinking normally.\n- Smoked cannabis once ~1.5 weeks ago (first time, at a party); worried it may be related. Reassured likely coincidental; advised against regular use.\n\nPMH: Irritable bowel syndrome; nil else.\nDH: Combined oral contraceptive pill; mebeverine (for IBS cramps).\nAllergy: Clindamycin (antibiotic - previous adverse reaction).\nFH: No bladder or kidney problems.\nSH: Lives in halls w/ flatmate, family outside London; non-smoker; occasional social alcohol; one-off cannabis use at a party (as above).\n\nImpression: Uncomplicated lower urinary tract infection / cystitis. No red-flag features (no fever, loin/back pain or vomiting).\n\nPlan:\n- Empirical antibiotics - trimethoprim or nitrofurantoin, 3-day course.\n- Midstream urine sample to lab (arrange drop-off; results via app).\n- Encourage fluids / good hydration.\n- Paracetamol as required for pain.\n- Safety net: return/call if fever, back pain, vomiting, or symptoms not improving by next week.",
+  "critical_coverage": [
+    {
+      "item": "Hurts to pass urine",
+      "covered": true,
+      "evidence": "Dysuria + urinary frequency"
+    },
+    {
+      "item": "*few days",
+      "covered": true,
+      "evidence": "initially \"few days\", revised to just under a week"
+    },
+    {
+      "item": "**just under 1 week",
+      "covered": true,
+      "evidence": "Burning/stinging on passing urine, ~just under 1 week"
+    },
+    {
+      "item": "*not happened before",
+      "covered": true,
+      "evidence": "Not happened before."
+    },
+    {
+      "item": "*burning & stinging",
+      "covered": true,
+      "evidence": "Burning/stinging on passing urine"
+    },
+    {
+      "item": "Urinary frequency",
+      "covered": true,
+      "evidence": "Urinary frequency - constantly seeking toilet, unable to attend uni properly"
+    },
+    {
+      "item": "Pink urine today",
+      "covered": true,
+      "evidence": "Pink urine noted today"
+    },
+    {
+      "item": "*no red blood noticed",
+      "covered": true,
+      "evidence": "no frank red blood otherwise"
+    },
+    {
+      "item": "Pain at bottom of tummy",
+      "covered": true,
+      "evidence": "Lower abdominal pain"
+    },
+    {
+      "item": "*mainly on going to toilet",
+      "covered": true,
+      "evidence": "worse on going to toilet"
+    },
+    {
+      "item": "*not like period pain",
+      "covered": true,
+      "evidence": "not period-like"
+    },
+    {
+      "item": "*not crampy",
+      "covered": true,
+      "evidence": "not crampy"
+    },
+    {
+      "item": "*achey",
+      "covered": true,
+      "evidence": "achy"
+    },
+    {
+      "item": "*not moving to back",
+      "covered": true,
+      "evidence": "No radiation to back or sides"
+    },
+    {
+      "item": "**or sides",
+      "covered": true,
+      "evidence": "No radiation to back or sides"
+    },
+    {
+      "item": "No nausea",
+      "covered": true,
+      "evidence": "No nausea"
+    },
+    {
+      "item": "No vomiting",
+      "covered": true,
+      "evidence": "no vomiting"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "no fever"
+    },
+    {
+      "item": "Bowels not changed",
+      "covered": true,
+      "evidence": "no change from usual, no new bowel symptoms"
+    },
+    {
+      "item": "Sexually active",
+      "covered": true,
+      "evidence": "Sexually active, long-term boyfriend"
+    },
+    {
+      "item": "No vaginal discharge",
+      "covered": true,
+      "evidence": "No vaginal discharge"
+    },
+    {
+      "item": "On the contraceptive pill",
+      "covered": true,
+      "evidence": "Contraception: combined oral contraceptive pill"
+    },
+    {
+      "item": "*combined pill",
+      "covered": true,
+      "evidence": "combined oral contraceptive pill"
+    },
+    {
+      "item": "Last UPSI",
+      "covered": true,
+      "evidence": "Last unprotected sexual intercourse ~1 week ago"
+    },
+    {
+      "item": "*without condoms",
+      "covered": true,
+      "evidence": "No barrier contraception"
+    },
+    {
+      "item": "*1 week ago",
+      "covered": true,
+      "evidence": "Last unprotected sexual intercourse ~1 week ago"
+    },
+    {
+      "item": "Last period",
+      "covered": true,
+      "evidence": "Last menstrual period 2 weeks ago"
+    },
+    {
+      "item": "* 2 weeks ago",
+      "covered": true,
+      "evidence": "Last menstrual period 2 weeks ago"
+    },
+    {
+      "item": "E+D ok",
+      "covered": true,
+      "evidence": "Eating and drinking normally"
+    },
+    {
+      "item": "IBS",
+      "covered": true,
+      "evidence": "PMH: Irritable bowel syndrome"
+    },
+    {
+      "item": "*nil else",
+      "covered": true,
+      "evidence": "nil else"
+    },
+    {
+      "item": "cocp",
+      "covered": true,
+      "evidence": "DH: Combined oral contraceptive pill"
+    },
+    {
+      "item": "mebeverine",
+      "covered": true,
+      "evidence": "mebeverine (for IBS cramps)"
+    },
+    {
+      "item": "Clindamycin allergy",
+      "covered": true,
+      "evidence": "Allergy: Clindamycin (antibiotic - previous adverse reaction)"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Documented clindamycin allergy: proposed antibiotics (trimethoprim/nitrofurantoin) are unrelated to clindamycin (lincosamide) - no cross-reactivity concern, choice appropriate. Await MSU sensitivities to confirm.",
+    "No interaction concern between proposed antibiotics and current medications (COCP, mebeverine)."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "IBS",
+      "standard": "irritable bowel syndrome"
+    },
+    {
+      "term": "LMP",
+      "standard": "last menstrual period"
+    },
+    {
+      "term": "UPSI",
+      "standard": "unprotected sexual intercourse"
+    },
+    {
+      "term": "UTI",
+      "standard": "urinary tract infection"
+    },
+    {
+      "term": "MSU",
+      "standard": "midstream urine"
+    },
+    {
+      "term": "abx",
+      "standard": "antibiotics"
+    },
+    {
+      "term": "3/7",
+      "standard": "3-day course"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "OCP/COCP",
+      "standard": "combined oral contraceptive pill"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 34 critical items are supported by the transcript and covered in the note, with no genuine gaps. The patient record confirmed the \"begins with M\" medication as mebeverine and corroborated IBS, COCP and the clindamycin allergy; cross-referencing the plan showed the proposed antibiotics are unrelated to clindamycin and safe alongside current medications.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

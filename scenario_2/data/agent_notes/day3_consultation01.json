@@ -1,0 +1,258 @@
+{
+  "consultation_id": "day3_consultation01",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Patient: Maria. DOB 01/10/1999. ID confirmed; secure/confidential location confirmed.\n\nPC: Lip swelling after eating prawns; feels \"weird\" today; swelling getting worse.\n\nHPC:\n- Ate prawn laksa (soup) ~7pm, just after work. Wanted to try something new (normally has vegetarian soup; eats out with friends regularly).\n- Lips started feeling odd, beginning at left corner, ~30 min after eating.\n- Returned to talking with friends, not paying attention; subsequently noticed swelling of upper lip, getting bigger, throbbing (\"feels like pumping blood\"), feels worse.\n- Throat: feels like throat closing up.\n- Breathing: shortness of breath - \"can't breathe that well,\" feels a little difficult.\n- Chest: ?tightness - patient unsure whether it is the chest.\n- Lightheaded/dizzy.\n- No antihistamine with her at present.\n\nPast episodes:\n- ~1yr ago: out with friends at late-night Chinese restaurant (was drunk); woke next morning swollen with difficulty in breathing - thinks meal was a curry.\n\nPMH:\n- Asthma.\n- Peanut allergy.\n- As a child (~age 6): mother reported severe allergic reaction requiring hospital attendance and an injection - details unknown (patient was small; changed doctors since).\n\nDH:\n- Salbutamol inhaler - used regularly.\n- No brown/preventer inhaler.\n- Sometimes takes antihistamines for peanut allergy - unsure which.\n\nSH:\n- Initially alone during consultation.\n- Mother arrived during the call - patient no longer alone; antihistamines located at home.\n\nAssessment: Suspected anaphylaxis following prawn ingestion - progressive lip swelling, throat tightness, shortness of breath, ?chest tightness, lightheadedness, onset ~30 min post-ingestion. High risk: known asthma + peanut allergy + prior severe reactions (childhood + ~1yr ago).\n\nPlan:\n- 999 ambulance called - suspected anaphylaxis, immediate attendance.\n- Mother to remain with patient until ambulance arrives.\n- Antihistamine available at home - advised to take in the meantime.\n- Advised to call back after hospital discharge.\n- F/U: review asthma control (no preventer inhaler) and adrenaline auto-injector provision post-discharge.",
+  "critical_coverage": [
+    {
+      "item": "Lip swelling",
+      "covered": true,
+      "evidence": "Lip swelling after eating prawns"
+    },
+    {
+      "item": "*after something with prawns",
+      "covered": true,
+      "evidence": "after eating prawns"
+    },
+    {
+      "item": "you wanted to try something new",
+      "covered": true,
+      "evidence": "Wanted to try something new"
+    },
+    {
+      "item": "*ordered prawn soup/laksa",
+      "covered": true,
+      "evidence": "Ate prawn laksa (soup)"
+    },
+    {
+      "item": "Then lip started feeling odd",
+      "covered": true,
+      "evidence": "Lips started feeling odd"
+    },
+    {
+      "item": "*left corner",
+      "covered": true,
+      "evidence": "beginning at left corner"
+    },
+    {
+      "item": "*then swelling getting bigger",
+      "covered": true,
+      "evidence": "swelling of upper lip, getting bigger"
+    },
+    {
+      "item": "**on upper lip",
+      "covered": true,
+      "evidence": "swelling of upper lip"
+    },
+    {
+      "item": "You had prawn soup",
+      "covered": true,
+      "evidence": "Ate prawn laksa (soup)"
+    },
+    {
+      "item": "*7pm",
+      "covered": true,
+      "evidence": "~7pm, just after work"
+    },
+    {
+      "item": "Swelling of lip",
+      "covered": true,
+      "evidence": "noticed swelling of upper lip"
+    },
+    {
+      "item": "*within half an hour",
+      "covered": true,
+      "evidence": "~30 min after eating"
+    },
+    {
+      "item": "*getting bigger",
+      "covered": true,
+      "evidence": "getting bigger"
+    },
+    {
+      "item": "*feels pumping blood",
+      "covered": true,
+      "evidence": "throbbing (\"feels like pumping blood\")"
+    },
+    {
+      "item": "*feels getting worse",
+      "covered": true,
+      "evidence": "feels worse"
+    },
+    {
+      "item": "You feel like you cannot breathe that well",
+      "covered": true,
+      "evidence": "shortness of breath - \"can't breathe that well\""
+    },
+    {
+      "item": "*feels a little difficult",
+      "covered": true,
+      "evidence": "feels a little difficult"
+    },
+    {
+      "item": "*not sure if its the chest",
+      "covered": true,
+      "evidence": "patient unsure whether it is the chest"
+    },
+    {
+      "item": "*might be tight chest, not sure",
+      "covered": true,
+      "evidence": "Chest: ?tightness - patient unsure"
+    },
+    {
+      "item": "1 year ago",
+      "covered": true,
+      "evidence": "~1yr ago"
+    },
+    {
+      "item": "*out with friends",
+      "covered": true,
+      "evidence": "out with friends at late-night Chinese restaurant"
+    },
+    {
+      "item": "**went to late night chineese place",
+      "covered": true,
+      "evidence": "late-night Chinese restaurant"
+    },
+    {
+      "item": "*next morning swollen up",
+      "covered": true,
+      "evidence": "woke next morning swollen"
+    },
+    {
+      "item": "**DIB",
+      "covered": true,
+      "evidence": "with difficulty in breathing"
+    },
+    {
+      "item": "*was a curry last time",
+      "covered": true,
+      "evidence": "thinks meal was a curry"
+    },
+    {
+      "item": "Feeling dizzy",
+      "covered": true,
+      "evidence": "Lightheaded/dizzy"
+    },
+    {
+      "item": "No antihistamine with you now",
+      "covered": true,
+      "evidence": "No antihistamine with her at present"
+    },
+    {
+      "item": "asthma",
+      "covered": true,
+      "evidence": "PMH: Asthma"
+    },
+    {
+      "item": "peanut allergy",
+      "covered": true,
+      "evidence": "Peanut allergy"
+    },
+    {
+      "item": "*as a child had an injection for allergy",
+      "covered": true,
+      "evidence": "severe allergic reaction requiring hospital attendance and an injection"
+    },
+    {
+      "item": "**not sure what it was",
+      "covered": true,
+      "evidence": "details unknown"
+    },
+    {
+      "item": "*your mum said aged 6 you had severe allergic reaction",
+      "covered": true,
+      "evidence": "As a child (~age 6): mother reported severe allergic reaction"
+    },
+    {
+      "item": "**had to go to hospital",
+      "covered": true,
+      "evidence": "requiring hospital attendance"
+    },
+    {
+      "item": "salbutamol inhaler regularly",
+      "covered": true,
+      "evidence": "Salbutamol inhaler - used regularly"
+    },
+    {
+      "item": "*no brown inhaler",
+      "covered": true,
+      "evidence": "No brown/preventer inhaler"
+    },
+    {
+      "item": "sometimes take antihistamine",
+      "covered": true,
+      "evidence": "Sometimes takes antihistamines"
+    },
+    {
+      "item": "*for peanut allergy",
+      "covered": true,
+      "evidence": "antihistamines for peanut allergy"
+    },
+    {
+      "item": "alone at the moment",
+      "covered": true,
+      "evidence": "Initially alone during consultation"
+    },
+    {
+      "item": "*somebody just came round now",
+      "covered": true,
+      "evidence": "Mother arrived during the call"
+    },
+    {
+      "item": "**no longer alone",
+      "covered": true,
+      "evidence": "patient no longer alone"
+    },
+    {
+      "item": "***found antihistamine",
+      "covered": true,
+      "evidence": "antihistamines located at home"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Asthma with no brown/preventer inhaler documented or in use - asthma is a recognised risk factor for severe/fatal anaphylaxis; review asthma control post-discharge.",
+    "No adrenaline auto-injector documented or available despite history of severe childhood allergic reaction requiring an injection and current suspected anaphylaxis - address auto-injector provision post-discharge.",
+    "Patient record notes mother's presence suggests patient may be a child, but DOB given (01/10/1999) indicates an adult - clarify patient age/dependency status."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "DIB",
+      "standard": "difficulty in breathing"
+    },
+    {
+      "term": "dizzy",
+      "standard": "lightheaded"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    }
+  ],
+  "summary": "All 41 critical checklist items were supported by the transcript and are covered in the note; no genuine gaps. The patient record confirmed asthma, salbutamol and peanut allergy and prompted safety flags re: missing preventer inhaler, no adrenaline auto-injector despite prior severe reactions, and an age/dependency discrepancy (adult DOB vs mother present).",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

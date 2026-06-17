@@ -1,0 +1,60 @@
+{
+  "cid": "day1_consultation03",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:04:24.346231+00:00",
+  "note": {
+    "presenting_complaint": "Severe left-sided headache since midday, associated with visual symptoms and nausea/vomiting",
+    "history_of_presenting_complaint": "Throbbing left-sided headache onset midday (several hours prior to consultation). Preceded by visual aura \u2014 zigzag lines in vision a few minutes before headache started. Bilateral blurred vision and photophobia (wearing sunglasses, light hurting eyes). Nausea and vomiting x2. Headache worse on movement (leaning forward, moving head/neck). Similar episode approximately 4 weeks ago lasting ~2 days, requiring analgesia and bed rest with days off work. No previous formal migraine diagnosis. Significant concern re: brain tumour \u2014 friend's mother recently died of brain tumour, patient had been Googling symptoms.",
+    "associated_symptoms": [
+      "Visual aura \u2014 zigzag lines prior to headache onset",
+      "Bilateral blurred vision",
+      "Photophobia",
+      "Nausea",
+      "Vomiting x2",
+      "Headache worse on movement",
+      "No fever",
+      "No skin rash",
+      "No speech difficulty",
+      "No arm or leg weakness or numbness",
+      "No balance or coordination problems",
+      "No recent head injury or fall"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Microgynon (combined oral contraceptive pill) \u2014 for contraception, prescribed 3-monthly, on for 3 months"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Mother: migraines",
+      "Mother: hypothyroidism",
+      "No family history of brain tumour/brain cancer"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Non-drinker",
+      "occupation": "Works in fashion industry \u2014 describes role as highly stressful, under pressure from managers",
+      "living_situation": "Lives alone",
+      "other": [
+        "Feels stressed but not low in mood",
+        "No exercise or stress-relief strategies currently"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Migraine with aura \u2014 classical presentation: unilateral throbbing headache, visual aura (zigzag lines), nausea, vomiting, photophobia",
+      "Second episode in approximately 4 weeks",
+      "Meningitis and intracranial malignancy considered and felt unlikely given absence of fever, rash, focal neurology, speech or motor deficits"
+    ],
+    "management_plan": [
+      "Analgesia: paracetamol or co-codamol plus NSAIDs (ibuprofen or naproxen)",
+      "Advise rest",
+      "Headache diary to identify triggers",
+      "Discuss Microgynon (COCP) use in context of new migraine with aura diagnosis \u2014 raised by doctor as requiring further discussion",
+      "Consider prophylactic medication if headaches become more frequent/persistent \u2014 to discuss at next appointment",
+      "Follow-up appointment in 1 week"
+    ],
+    "safety_netting": "Advised to return urgently if headache not improving within 2\u20133 days, worsening despite analgesia, neck pain worsening, or any new/worsening symptoms develop.",
+    "narrative_note": "Pt presenting with severe L-sided throbbing headache onset midday, preceded by visual aura (zigzag lines). Bilateral blurred vision, photophobia (wearing sunglasses), N&V x2. Worse on movement. Similar episode ~4/52 ago lasting 2/7, requiring analgesia and bed rest. Significant health anxiety re: brain tumour (friend's mother recently died of brain tumour). No fever, rash, focal neurology (speech, motor, sensory, balance all intact), no head injury. PMH: nil. DH: Microgynon COCP x3/12 for contraception. FH: mother \u2014 migraines, hypothyroidism. SH: fashion industry (stressful), lives alone, non-smoker, non-drinker, no exercise. Impression: migraine with aura \u2014 classical presentation; intracranial pathology/meningitis unlikely. Plan: paracetamol \u00b1 co-codamol + NSAID (ibuprofen/naproxen); headache diary; discuss COCP appropriateness in migraine with aura; consider prophylaxis if recurrent; f/u 1/52. Safety net: return if no improvement 2\u20133/7 or deterioration."
+  }
+}

@@ -1,0 +1,137 @@
+Patient: Hello, hi, yeah I can hear you, hi, sure, I'm Amanda Jackson and I'm 19 years old.
+Doctor: Hello, can you hear me okay?
+Doctor: Right, excellent. Before I go any further, can I confirm your name and your age please?
+Doctor: 19 years old, okay. Amanda, how can I help you this afternoon?
+Patient: So it's been going on for a few days now, it's not happened before and I'm a bit worried,
+Patient: it kind of hurts when I kind of pee and yeah it's like I'm going to the toilet a lot more
+Patient: and it's really like I can't like go to uni properly, I'm just like constantly looking
+Patient: for the toilet and it kind of hurts sometimes when I'm like at the bottom of my tummy as well.
+Doctor: I'm sorry to hear there's a lot going on there and I can see why it's affecting you.
+Doctor: So you mentioned it's been going on for the last three days, mainly the burning pain when you pass urine.
+Doctor: Do you go to the toilet more often as well?
+Patient: Yeah it's been going on for a little bit longer than three days I think actually,
+Patient: maybe just under a week, sorry no I didn't explain it properly before, yeah no it's been going on
+Doctor: Oh, on the wig, sorry.
+Patient: for about just under a week and yeah I do notice sort of burning, stinging when I go to the toilet.
+Doctor: Have you noticed anything new in your urine, for example any blood or discolouration of urine?
+Patient: Yeah I think well today I noticed it was like a bit pink the urine, yeah I think just today.
+Patient: I think it was mixed in probably, I don't know it was pink so.
+Doctor: Okay, fine, we'll have to definitely explore that in a little bit more detail later on.
+Doctor: You also mentioned some tummy pain as well, can you tell me a bit more about that pain?
+Patient: Yeah it's kind of at the bottom of my tummy, mainly when I go to the loo,
+Patient: I think that's when it's worse.
+Doctor: Okay, can you describe it as a crampy pain, is it more of a burning pain?
+Patient: I wouldn't describe it as crampy, I don't think it's like a period pain,
+Patient: it's a bit different, it's hard to say, an achy pain I suppose.
+Doctor: Okay, does the pain move anywhere else, does it move towards your back, towards your sides?
+Patient: No, no.
+Doctor: Okay, alright. Any other symptoms as well, like for example nausea, vomiting?
+Patient: No, no nausea, vomiting.
+Doctor: Okay, any temperatures or fevers?
+Patient: No, no, not that I've noticed.
+Doctor: Okay, alright. And how are your bowels at the moment, are your bowels working okay?
+Patient: I usually have a bit of problems with my bowels anyway,
+Patient: so I don't think it's any different from what it usually is.
+Doctor: Okay, and when you say you have problems, what kind of problems do you normally have?
+Patient: I think I have IBS, so it's a bit of a pain,
+Patient: I just kind of pass my bowels like quite a lot and sometimes it's quite variable,
+Patient: like sometimes it's a bit softer, sometimes it's a bit, sorry this is a bit disgusting,
+Patient: but like sometimes it's a bit harder and it's kind of hard to predict.
+Doctor: No, no, no new symptoms in your bowels.
+Patient: No, no, not that I've noticed anyway.
+Doctor: Okay, alright. And Amanda, sometimes we have to ask quite sensitive questions as you can imagine.
+Doctor: Can I ask, are you currently sexually active at the moment?
+Patient: Yeah, I have a long-term boyfriend.
+Doctor: Okay, and have you noticed any other discharge from down below, so from the front passage?
+Patient: No, no, I don't think so, nothing unusual.
+Doctor: No.
+Doctor: Okay, do you use any form of contraception?
+Patient: Yeah, I'm on the pill, a combined pill.
+Doctor: What kind of pill is it, is it a combined pill or the mini pill?
+Doctor: Okay, fine. When was the last time you had unprotected sex, if you don't mind me asking?
+Patient: I mean, I'm protected, there's like no condoms or anything.
+Patient: I guess because I don't really use condoms with my boyfriend,
+Doctor: Yeah, exactly.
+Patient: it was like, I don't know, we've just kind of agreed.
+Patient: So I guess a week ago, two weeks ago, something quite recent.
+Doctor: Okay, alright. What I'm trying to get at is whether there's any chance you could be pregnant at all.
+Doctor: I know you're on the pill, but nonetheless we do have to ask. When was your last period?
+Patient: Yeah,
+Patient: two weeks ago.
+Doctor: Two weeks ago. Okay, alright. Just something for us to bear in mind if your symptoms don't get any better, okay?
+Doctor: Fine. In terms of your general health otherwise at the moment, are you eating and drinking okay?
+Patient: Yeah, yeah, eating, drinking, okay.
+Patient: I did have one kind of concern, I don't know.
+Patient: So I smoked, this is quite bad, but I smoked weed for the first time
+Patient: like a week and a half ago.
+Patient: I just wonder whether it's related at all, probably not,
+Patient: but I just thought I'd get some advice from you.
+Doctor: Sure, well thanks for sharing with me. So I don't think it is related to your symptoms, I think it's probably just pure coincidence.
+Doctor: But I do strongly advise you to make it a regular habit if you can, just for your general health moving forwards, okay?
+Patient: Okay.
+Doctor: Fine. Moving on, in terms of your health otherwise, do you have any other medical conditions?
+Doctor: Apart from the IBS, is there anything else I should be aware of?
+Doctor: No? Okay, great. And were there any medications that you take on a regular basis apart from the combined pill?
+Patient: No, no.
+Patient: Apart from the pill, I take something for the IBS as well.
+Patient: It begins with an M, it's really hard to pronounce,
+Doctor: No? Okay. And then after the cramps, the crampy pain?
+Patient: like maybe something, maybe.
+Patient: Yeah, yeah, that's it, yeah, yeah, that's right.
+Patient: Yeah, yeah.
+Doctor: And do you have any allergies to any medications?
+Patient: Yeah, I think there was an antibiotic called clindamycin,
+Doctor: Writing, okay, okay. Writing, okay, sure. I'll make a note of that.
+Patient: that I took like a couple of years ago or something,
+Patient: and yeah, that didn't go too well with me.
+Patient: Yeah, yeah.
+Doctor: In terms of family history, any history of problems with the bladder or the kidneys?
+Patient: No, no.
+Doctor: Nope, nothing else. And socially, tell me a bit more about your home situation. Who's at home with you?
+Patient: So I am living in halls at the moment, uni,
+Patient: so I'm just living with a flatmate, I suppose.
+Patient: But my family live kind of outside of London, not too far away.
+Patient: So yeah, my family are fine, and I see them now and then.
+Doctor: Very good.
+Patient: Yeah, things are okay, generally.
+Doctor: Great. And what are you studying at university?
+Patient: I'm studying English.
+Doctor: English. Okay, good. And how are you enjoying your course?
+Patient: Yeah, yeah, it's going well, thanks.
+Patient: Just kind of started a few months ago.
+Patient: Yeah, I really enjoy it.
+Doctor: Very good, very good. Good. In terms of smoking and alcohol, do you participate in either?
+Patient: Yeah, yeah, it's really fun.
+Patient: Yeah, as I admitted before, I tried weed for the first time,
+Patient: but I don't smoke, I drink occasionally,
+Patient: kind of socially with friends.
+Doctor: Very good. Okay, and what made you have your first joint last week?
+Patient: I was just a party, there were a lot of people doing it.
+Doctor: What's that?
+Patient: I kind of was a little bit tipsy,
+Patient: so probably wasn't thinking quite straight.
+Patient: But yeah, I completely agree,
+Patient: it's not something I want to get into on a regular basis.
+Doctor: Sure. And obviously, as your doctor, somebody has to look after you, so I would strongly recommend you, you know, to avoid if you can.
+Patient: Sure.
+Doctor: Okay, great. Fine. So, as I said, I wouldn't normally examine you, but I think based on your story, I think, you know, I'm reassured by the fact, I think it's probably just a simple, what we say, UTI or a cystitis, bladder infection.
+Patient: Okay.
+Doctor: You know, you haven't got any other symptoms that suggest to me that there's anything to worry about, so things like fevers and back pain would be more worrying for me to hear.
+Doctor: Okay. So, something we can treat quite readily with antibiotics. So, we've got a choice of two antibiotics, something called trimethoprine or nitrofurantoin, which is a three-day course. Normally, they're usually quite effective for your symptoms.
+Patient: Mm-hmm.
+Doctor: It's probably worth giving us a urine sample as well, if you can, so we can send it off to the lab and see exactly what's going on there.
+Patient: Okay.
+Doctor: Start the antibiotics, make sure you're well hydrated, drink plenty of fluids. If you are having some pain, simple paracetamol would probably be advisable. We'll see what the urine sample shows, and if it is indeed positive, we'll know which antibiotics are the right ones.
+Patient: Yep.
+Patient: Okay.
+Doctor: But if things are still not getting any better next week, come back and see me, and we can have another look again.
+Patient: Okay, okay, great.
+Patient: With the urine sample, how do I go about doing that?
+Doctor: So, the first thing I'll give you, yeah, no, well, that's a good question. So, I will give you, I will organise for you to come in and drop off a sample at one of our practices, which we can test there and then with a urine test and send it off to the lab, and we can always get back in touch with you with the results.
+Patient: Do you know, is it through the app?
+Patient: Okay, okay, perfect, great.
+Doctor: Okay, do bear in mind those symptoms I mentioned about the fever and the back pain and vomiting, if you have any of those, give me a call, okay?
+Patient: Eva, background, great, okay, yeah, I'll chat with those.
+Doctor: Okay, have a good day. Thank you.
+Patient: Okay, great, thank you, you too, have a good day, bye-bye.
+Patient: Bye-bye.

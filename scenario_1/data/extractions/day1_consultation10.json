@@ -1,0 +1,52 @@
+{
+  "cid": "day1_consultation10",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:08:25.094164+00:00",
+  "note": {
+    "presenting_complaint": "Burning pain on urination and increased urinary frequency for just under a week",
+    "history_of_presenting_complaint": "19F presenting with approximately 1/52 of dysuria (burning/stinging on micturition), increased urinary frequency, and suprapubic aching discomfort worst on voiding. Haematuria noted today (pink urine). No prior episodes. Symptoms affecting ability to attend university. Pain described as achy rather than crampy, located suprapubically, with no radiation to back or flanks.",
+    "associated_symptoms": [
+      "Haematuria - pink urine noted today",
+      "Suprapubic aching pain, worse on micturition",
+      "Urinary frequency",
+      "No nausea or vomiting",
+      "No fever",
+      "No loin or back pain",
+      "No unusual vaginal discharge",
+      "Bowels unchanged from IBS baseline"
+    ],
+    "past_medical_history": [
+      "IBS"
+    ],
+    "medications": [
+      "Combined oral contraceptive pill",
+      "Mebeverine (for IBS)"
+    ],
+    "allergies": [
+      "Clindamycin (adverse reaction)"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker; tried cannabis once at a party approximately 1.5/52 ago",
+      "alcohol": "Occasional social drinker",
+      "occupation": "University student studying English (started a few months ago)",
+      "living_situation": "Living in university halls with one flatmate; family live outside London",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Uncomplicated lower UTI / cystitis"
+    ],
+    "management_plan": [
+      "Prescribe trimethoprim or nitrofurantoin 3-day course",
+      "MSU - drop sample at practice for dipstick and send to lab for culture and sensitivity",
+      "Encourage adequate fluid intake",
+      "Analgesia: paracetamol PRN for pain",
+      "Await urine culture results; review antibiotic choice if needed",
+      "Pregnancy to be borne in mind if symptoms do not resolve (COCP, last UPSI ~1-2/52, LMP 2/52 ago)"
+    ],
+    "safety_netting": "Return if no improvement within 1/52. Seek urgent help if develops fever, loin/back pain, or vomiting \u2014 features suggesting upper urinary tract infection.",
+    "narrative_note": "19F. HPC: ~1/52 dysuria, urinary frequency, suprapubic aching discomfort (worse on micturition). Haematuria (pink urine) noted today. No prior episodes. Affecting uni attendance. No fever, no loin pain, no N&V. No unusual vaginal discharge. Sexually active with LT partner, on COCP, no condoms; last UPSI ~1-2/52 ago; LMP 2/52 ago. Pregnancy raised but not investigated at this stage. PMH: IBS. DH: COCP, mebeverine. Allergy: clindamycin. SH: non-smoker, occasional social EtOH, tried cannabis once ~1.5/52 ago; uni student, lives in halls. O/E: remote consult, not examined. Impression: uncomplicated UTI/cystitis. Plan: trimethoprim or nitrofurantoin 3/7; MSU sent; encourage fluids; PRN paracetamol. Safety net: return if no improvement in 1/52 or sooner if fever/loin pain/vomiting develop."
+  }
+}

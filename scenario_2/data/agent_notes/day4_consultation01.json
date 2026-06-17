@@ -1,0 +1,224 @@
+{
+  "consultation_id": "day4_consultation01",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Pt: Joe Bloggs, date of birth 07/06/1974 (male, ~53y). Telephone consultation (Dr Gohil, Babylon). Confirmed in quiet/private space; name/DOB/age confirmed.\n\nPresenting complaint: Central chest discomfort, ongoing ~2 hours.\n\nHistory of presenting complaint:\n- Sudden onset while relaxing/sitting in the garden (watching TV).\n- Central chest, pressure \"like someone sitting on my chest\" - pressure rather than pain.\n- Severity 7/10 at onset (described as quite manageable), unchanged / still same now.\n- Before onset was relaxing, then out in garden.\n- Associated shortness of breath (remained same), lightheadedness, nausea (no vomiting; still nauseated now).\n- Radiates to left shoulder now; no radiation to head, right arm or back.\n- Recent shortness of breath on exertion / difficulty in breathing - difficulty climbing stairs and walking uphill, no pain with it, but often calf pain +/- leg swelling with it.\n- No swallowing/drinking difficulty. No urinary or bowel problems.\n- Nothing to eat or drink this morning.\n- Normally able to garden without problem; normally fit & well prior to recent exertional symptoms.\n\nPMH: Hypertension; high cholesterol. (Per record: longer-term reduced ADLs due to SOBOE; previously able to climb stairs/hills without chest discomfort.)\n\nDrug history: None - states not yet started prescribed medication for hypertension/cholesterol.\n\nAllergies: ASPIRIN allergy (per patient record). NB: patient verbally denied allergies on call, but record confirms aspirin allergy - must be communicated to paramedics/ED; avoid aspirin in ACS workup.\n\nSocial history: Lives at home with wife. Gardens fortnightly. Limits daily activities due to breathing problems (on climbing stairs / going uphill).\n\nImpression: Acute central chest pressure + shortness of breath + nausea + lightheadedness + left-shoulder radiation, on background of hypertension and high cholesterol (untreated). High concern for cardiac cause / ?ACS.\n\nPlan:\n- Emergency ambulance called - to hospital ASAP.\n- Stayed on phone to relay information to paramedics.\n- Flag aspirin allergy to paramedics/ED.\n- Advised: stay calm, water if needed, do NOT take any medications.\n- Wife to gather belongings.\n- Paramedics will assess cardiac + respiratory; ED consultant review on arrival, will feed back. Follow-up appointment to be booked post-discharge.",
+  "critical_coverage": [
+    {
+      "item": "chest discomfort",
+      "covered": true,
+      "evidence": "Central chest discomfort, ongoing ~2 hours"
+    },
+    {
+      "item": "*couple of hours",
+      "covered": true,
+      "evidence": "Central chest discomfort, ongoing ~2 hours"
+    },
+    {
+      "item": "*sudden onset",
+      "covered": true,
+      "evidence": "Sudden onset while relaxing/sitting in the garden"
+    },
+    {
+      "item": "*was digging in the garden",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "*middle of chest",
+      "covered": true,
+      "evidence": "Central chest, pressure 'like someone sitting on my chest'"
+    },
+    {
+      "item": "*pressure discomfort",
+      "covered": true,
+      "evidence": "pressure 'like someone sitting on my chest' - pressure rather than pain"
+    },
+    {
+      "item": "**rather than pain",
+      "covered": true,
+      "evidence": "pressure rather than pain"
+    },
+    {
+      "item": "*like somebody sitting on chest",
+      "covered": true,
+      "evidence": "pressure 'like someone sitting on my chest'"
+    },
+    {
+      "item": "*at start 7/10",
+      "covered": true,
+      "evidence": "Severity 7/10 at onset"
+    },
+    {
+      "item": "**quite manageable pain",
+      "covered": true,
+      "evidence": "Severity 7/10 at onset (described as quite manageable)"
+    },
+    {
+      "item": "*now still same",
+      "covered": true,
+      "evidence": "unchanged / still same now"
+    },
+    {
+      "item": "*before it started was relaxing",
+      "covered": true,
+      "evidence": "Before onset was relaxing, then out in garden"
+    },
+    {
+      "item": "**then went out to garden",
+      "covered": true,
+      "evidence": "Before onset was relaxing, then out in garden"
+    },
+    {
+      "item": "*normally able to garden no problem",
+      "covered": true,
+      "evidence": "Normally able to garden without problem"
+    },
+    {
+      "item": "**normally fit & well",
+      "covered": true,
+      "evidence": "normally fit & well prior to recent exertional symptoms"
+    },
+    {
+      "item": "SOB",
+      "covered": true,
+      "evidence": "Associated shortness of breath"
+    },
+    {
+      "item": "*remained the same",
+      "covered": true,
+      "evidence": "shortness of breath (remained same)"
+    },
+    {
+      "item": "Light headed",
+      "covered": true,
+      "evidence": "lightheadedness"
+    },
+    {
+      "item": "Nausea",
+      "covered": true,
+      "evidence": "nausea (no vomiting; still nauseated now)"
+    },
+    {
+      "item": "*no vomiting",
+      "covered": true,
+      "evidence": "nausea (no vomiting; still nauseated now)"
+    },
+    {
+      "item": "Pressure not radiating to head",
+      "covered": true,
+      "evidence": "no radiation to head, right arm or back"
+    },
+    {
+      "item": "*radiating to left shoulder now",
+      "covered": true,
+      "evidence": "Radiates to left shoulder now"
+    },
+    {
+      "item": "*not to back or left arm",
+      "covered": true,
+      "evidence": "no radiation to head, right arm or back"
+    },
+    {
+      "item": "No problem swallowing",
+      "covered": true,
+      "evidence": "No swallowing/drinking difficulty"
+    },
+    {
+      "item": "Recently dib",
+      "covered": true,
+      "evidence": "Recent shortness of breath on exertion / difficulty in breathing"
+    },
+    {
+      "item": "*on going upstairs/uphill",
+      "covered": true,
+      "evidence": "difficulty climbing stairs and walking uphill"
+    },
+    {
+      "item": "*no pain with it",
+      "covered": true,
+      "evidence": "no pain with it"
+    },
+    {
+      "item": "*often calf pain with it",
+      "covered": true,
+      "evidence": "often calf pain +/- leg swelling with it"
+    },
+    {
+      "item": "**leg can swell too",
+      "covered": true,
+      "evidence": "often calf pain +/- leg swelling with it"
+    },
+    {
+      "item": "hypertension",
+      "covered": true,
+      "evidence": "PMH: Hypertension; high cholesterol"
+    },
+    {
+      "item": "high cholesterol",
+      "covered": true,
+      "evidence": "PMH: Hypertension; high cholesterol"
+    },
+    {
+      "item": "nil",
+      "covered": true,
+      "evidence": "Drug history: None - states not yet started prescribed medication"
+    },
+    {
+      "item": "aspirin allergy",
+      "covered": true,
+      "evidence": "Allergies: ASPIRIN allergy (per patient record)"
+    },
+    {
+      "item": "you limit your daily activities",
+      "covered": true,
+      "evidence": "Limits daily activities due to breathing problems"
+    },
+    {
+      "item": "*due to breathing problems",
+      "covered": true,
+      "evidence": "Limits daily activities due to breathing problems (on climbing stairs / going uphill)"
+    }
+  ],
+  "gaps": [
+    "*was digging in the garden - transcript states the patient was relaxing/sitting in the garden at symptom onset (gardens fortnightly in general); active digging at onset is not supported by the transcript."
+  ],
+  "safety_flags": [
+    "ASPIRIN ALLERGY (per patient record) with suspected ACS - aspirin is standard first-line emergency treatment for cardiac chest pain; must be flagged to paramedics/ED to avoid administration. Note patient verbally denied allergies on call, contradicting the record."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "DIB",
+      "standard": "difficulty in breathing"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    }
+  ],
+  "summary": "Checklist validation confirmed 34/35 critical items are supported and woven into the note; the only unsupported critical item (\"was digging in the garden\") was flagged as a gap since the patient was relaxing/sitting, not digging, at onset. The patient record surfaced a critical aspirin allergy that contradicts the patient's verbal denial on the call - flagged as a key safety concern for paramedics/ED given suspected ACS.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

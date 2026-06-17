@@ -1,0 +1,272 @@
+{
+  "consultation_id": "day4_consultation02",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Pt: Patrick Smith, 35M. Lawyer, works in London law firm (50/50 meetings vs computer). Recently changed jobs (same role \u2014 lawyer in previous job too).\n\nPresenting complaint: Feeling hot, intermittent severe headaches, reduced appetite, tingling in both hands, palpitations, shortness of breath \u2014 onset roughly when changed jobs. Symptoms come and go, occur at different times, one thing at a time, randomly. Affecting work.\n\nHistory of presenting complaint:\n- Headaches: severe, come and go; normally when working (in meetings / on laptop), no headache on commute. Frontal, non-radiating, no warning/trigger. Some nausea with it. Didn't used to get them.\n- Appetite/weight: loses appetite; unintentional weight loss ~5 lb. Clothes not looser; no comments from others.\n- Tingling: prickly, both hands, not in legs. First time noticed.\n- Palpitations: heart beating fast ~once a day or more; especially when going into elevator in the morning.\n- Shortness of breath: when sitting at desk; not when exercising.\n- Loss of libido: since moving jobs (same duration).\n- Stress: 7-8/10; reports normal as always pressure in law firm.\n\nPMH: Hypothyroidism (confirmed on prior record).\n\nDH: Thyroxine \u2014 taking regularly. Allergies: nil (no known drug allergies).\n\nSH: Alcohol \u2014 couple of glasses of wine once/week. Non-smoker. No recreational drugs.\n\nImpression: Multiple symptoms (headache, palpitations, shortness of breath, tingling, unintentional weight loss, reduced libido) on background of treated hypothyroidism and new high-stress job. ?thyroid dysfunction ?anxiety \u2014 requires in-person assessment.\n\nPlan:\n- Face-to-face appointment for examination (cardiovascular + respiratory).\n- Bloods including thyroid function tests.\n- No new medications until reviewed in person.\n- Pt to book via app; colleague to be briefed so history need not be repeated.\n- NB: verify exact DOB at booking \u2014 stated \"October 7th, 1950s\" inconsistent with stated age 35.",
+  "critical_coverage": [
+    {
+      "item": "Feeling hot",
+      "covered": true,
+      "evidence": "Feeling hot, intermittent severe headaches..."
+    },
+    {
+      "item": "Severe headaches",
+      "covered": true,
+      "evidence": "Headaches: severe, come and go"
+    },
+    {
+      "item": "*comes and goes",
+      "covered": true,
+      "evidence": "Symptoms come and go"
+    },
+    {
+      "item": "Affecting work",
+      "covered": true,
+      "evidence": "Affecting work"
+    },
+    {
+      "item": "Loses appetite",
+      "covered": true,
+      "evidence": "loses appetite"
+    },
+    {
+      "item": "Lost weight",
+      "covered": true,
+      "evidence": "unintentional weight loss ~5 lb"
+    },
+    {
+      "item": "*5lbs",
+      "covered": true,
+      "evidence": "weight loss ~5 lb"
+    },
+    {
+      "item": "*unintentional",
+      "covered": true,
+      "evidence": "unintentional weight loss ~5 lb"
+    },
+    {
+      "item": "Tingling in arms",
+      "covered": true,
+      "evidence": "Tingling: prickly, both hands"
+    },
+    {
+      "item": "*prickly",
+      "covered": true,
+      "evidence": "Tingling: prickly"
+    },
+    {
+      "item": "*both hands",
+      "covered": true,
+      "evidence": "both hands"
+    },
+    {
+      "item": "*not in the legs",
+      "covered": true,
+      "evidence": "not in legs"
+    },
+    {
+      "item": "*first time noticed it",
+      "covered": true,
+      "evidence": "First time noticed"
+    },
+    {
+      "item": "*especially when going into elevator",
+      "covered": true,
+      "evidence": "especially when going into elevator"
+    },
+    {
+      "item": "**in morning",
+      "covered": true,
+      "evidence": "into elevator in the morning"
+    },
+    {
+      "item": "*with heart beating fast",
+      "covered": true,
+      "evidence": "heart beating fast ~once a day"
+    },
+    {
+      "item": "**maybe once a day",
+      "covered": true,
+      "evidence": "~once a day or more"
+    },
+    {
+      "item": "All happen at different times",
+      "covered": true,
+      "evidence": "occur at different times"
+    },
+    {
+      "item": "*one thing at a time - random",
+      "covered": true,
+      "evidence": "one thing at a time, randomly"
+    },
+    {
+      "item": "Headaches",
+      "covered": true,
+      "evidence": "Headaches: severe, come and go"
+    },
+    {
+      "item": "*normally when working",
+      "covered": true,
+      "evidence": "normally when working"
+    },
+    {
+      "item": "**in meeting",
+      "covered": true,
+      "evidence": "in meetings / on laptop"
+    },
+    {
+      "item": "**or on laptop",
+      "covered": true,
+      "evidence": "in meetings / on laptop"
+    },
+    {
+      "item": "*front of head",
+      "covered": true,
+      "evidence": "Frontal"
+    },
+    {
+      "item": "**not radiating anywhere",
+      "covered": true,
+      "evidence": "non-radiating"
+    },
+    {
+      "item": "*some nausea with it",
+      "covered": true,
+      "evidence": "Some nausea with it"
+    },
+    {
+      "item": "*didnt used to get them",
+      "covered": true,
+      "evidence": "Didn't used to get them"
+    },
+    {
+      "item": "Started when changed job",
+      "covered": true,
+      "evidence": "onset roughly when changed jobs"
+    },
+    {
+      "item": "Lawyer",
+      "covered": true,
+      "evidence": "Lawyer, works in London law firm"
+    },
+    {
+      "item": "*7-8/10 stress",
+      "covered": true,
+      "evidence": "Stress: 7-8/10"
+    },
+    {
+      "item": "**normal as always pressure",
+      "covered": true,
+      "evidence": "normal as always pressure in law firm"
+    },
+    {
+      "item": "No headache on commute to work",
+      "covered": true,
+      "evidence": "no headache on commute"
+    },
+    {
+      "item": "Happens at work",
+      "covered": true,
+      "evidence": "normally when working"
+    },
+    {
+      "item": "sob",
+      "covered": true,
+      "evidence": "shortness of breath"
+    },
+    {
+      "item": "*sitting at desk",
+      "covered": true,
+      "evidence": "when sitting at desk"
+    },
+    {
+      "item": "*not when exercising",
+      "covered": true,
+      "evidence": "not when exercising"
+    },
+    {
+      "item": "Loss of libido",
+      "covered": true,
+      "evidence": "Loss of libido"
+    },
+    {
+      "item": "*since moving jobs",
+      "covered": true,
+      "evidence": "since moving jobs (same duration)"
+    },
+    {
+      "item": "hypothyroidism",
+      "covered": true,
+      "evidence": "PMH: Hypothyroidism"
+    },
+    {
+      "item": "thyroxine",
+      "covered": true,
+      "evidence": "DH: Thyroxine"
+    },
+    {
+      "item": "*taking regularly",
+      "covered": true,
+      "evidence": "Thyroxine \u2014 taking regularly"
+    },
+    {
+      "item": "Nil allergies",
+      "covered": true,
+      "evidence": "Allergies: nil (no known drug allergies)"
+    },
+    {
+      "item": "non smoker",
+      "covered": true,
+      "evidence": "Non-smoker"
+    },
+    {
+      "item": "alcohol drinking",
+      "covered": true,
+      "evidence": "Alcohol \u2014 couple of glasses of wine once/week"
+    },
+    {
+      "item": "*couple of glasses",
+      "covered": true,
+      "evidence": "couple of glasses of wine"
+    },
+    {
+      "item": "**once/wk",
+      "covered": true,
+      "evidence": "once/week"
+    },
+    {
+      "item": "no recreational drugs",
+      "covered": true,
+      "evidence": "No recreational drugs"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "ETOH",
+      "standard": "alcohol"
+    },
+    {
+      "term": "wt",
+      "standard": "weight"
+    },
+    {
+      "term": "TFTs",
+      "standard": "thyroid function tests"
+    }
+  ],
+  "summary": "All 47 critical checklist items are supported by the transcript and covered in the note; no genuine gaps. Patient record (hypothyroidism, thyroxine, no allergies, lawyer) was consistent and confirmed prior context. No safety flags \u2014 plan defers all new prescribing to in-person review and TFTs appropriately address possible thyroxine dosing issues. Flagged DOB/age inconsistency for verification at booking.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "consultation_id": "day1_consultation11",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Dan Chowdhury, 27M. Works in office (govt), central London. Lives with mother + sister.\n\nPresenting complaint: Watery diarrhoea ~3 days\n\nHistory of presenting complaint:\n- Watery diarrhoea ~3 days, opening bowels almost every hour when awake, very loose/watery\n- No blood in stool\n- Central, crampy abdominal pain, comes & goes, ~6-7/10, precedes need to defecate\n- Nausea + vomiting (vomiting less prominent than diarrhoea); vomits esp. after milk\n- Subjective fever, feels hot - NOT measured\n- Passing urine but less frequently than usual\n- Fluids feel like they \"pass straight through\"; ate lunch today but stool loose\n- Symptoms not improving\n\nTriggers/contacts: Brother had similar illness x5 days, ?improving. No specific food trigger identified.\n\nPast medical history: Fit & well, no chronic conditions (prior record: nil documented)\nDrug history: No regular meds. Taking paracetamol as required. No known drug allergies (confirmed in record)\nFamily history: Father - colon cancer, stage 3\nSocial history: Lives with mother + sister. Office/govt work, central London; reluctant to take time off. Smoking - social only (occ. Friday). Alcohol - few beers on weekdays, heavier binge 1-2x/month.\n\nImpression: Likely viral gastroenteritis (sick contact - brother). Risk of mild dehydration. Remote/audio consult - no examination performed (no measured temp, BP/HR, hydration status).\n\nPlan:\n- Oral rehydration: plenty of fluids + oral rehydration salts (Dioralyte), available over the counter\n- Clear fluids, gradual soft diet (soup, mash) as tolerated\n- Paracetamol as required for fever/pain\n- Avoid alcohol\n- Safety-net: call back / review if not settling within 48h or developing signs of dehydration -> further investigations. Given strong FH (father colon cancer stage 3), any persistent change in bowel habit, blood in stool, or weight loss beyond this acute episode warrants earlier review.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "ix",
+      "standard": "investigations"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; note built directly from the transcript. The patient record was available and consistent with the transcript (NKDA, social smoking/alcohol, FH father colon cancer), and confirmed no prior conditions or regular meds - so no allergy/interaction concerns with the planned paracetamol or Dioralyte. Noted that this was a remote consult with no examination, and highlighted the FH colon cancer red-flag within the safety-net.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

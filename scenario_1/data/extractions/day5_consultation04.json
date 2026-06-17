@@ -1,0 +1,54 @@
+{
+  "cid": "day5_consultation04",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:31:33.431688+00:00",
+  "note": {
+    "presenting_complaint": "Lower abdominal pain",
+    "history_of_presenting_complaint": "23-year-old female presenting with lower central abdominal pain, below umbilicus, onset a few days ago. Pain is constant and progressively worsening. Describes it as very bad at times. Functionally active \u2014 working as teacher and carrying out normal daily activities. Sexually active; last intercourse 4 days ago. On Implanon contraceptive implant for 1 year; periods irregular on implant. Last period 2\u20133 weeks ago, described as normal. Noting light pink vaginal bleeding since period finished, different in character from normal period. Constipated for approximately 1 week last week, bowels now back to normal. Last pregnancy test approximately 1 month ago. Has not done pregnancy test since onset of current symptoms.",
+    "associated_symptoms": [
+      "Nausea without vomiting",
+      "Light pink intermenstrual vaginal bleeding \u2014 no abnormal discharge otherwise",
+      "Constipation last week \u2014 now resolved, stool currently normal",
+      "Reduced urinary frequency noted (drinking well)",
+      "No dysuria, no urinary urgency, no offensive smell in urine",
+      "No fever or feverishness",
+      "No shoulder tip pain",
+      "No difficulty breathing",
+      "No dizziness or pre-syncope on standing",
+      "No weight loss",
+      "No blood in stool",
+      "No haematuria"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Implanon (etonogestrel subdermal implant) \u2014 in situ 1 year"
+    ],
+    "allergies": [
+      "Amoxicillin"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "No alcohol",
+      "occupation": "Teacher",
+      "living_situation": "Lives with husband and husband's family",
+      "other": [
+        "Travel abroad approximately 1 year ago \u2014 no recent travel"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Lower abdominal pain in young sexually active female on Implanon \u2014 ectopic pregnancy must be excluded",
+      "Pelvic inflammatory disease",
+      "Ovarian pathology (e.g. cyst, torsion)"
+    ],
+    "management_plan": [
+      "Urgent urine pregnancy test to be performed today \u2014 if positive, patient to call back immediately for urgent review",
+      "Arrange face-to-face appointment for abdominal and pelvic examination to guide further management",
+      "If symptoms significantly worsen or patient unable to tolerate fluids, seek urgent review prior to scheduled appointment"
+    ],
+    "safety_netting": "If pregnancy test positive, call back immediately for urgent review. If pain markedly worsens or unable to hold down fluids, seek urgent care before arranged appointment.",
+    "narrative_note": "23F c/o lower central abdominal pain below umbilicus, onset few days ago, constant and worsening. Sexually active; last intercourse 4/7 ago. On Implanon x 1yr \u2014 irregular periods; LMP ~2-3/52 ago, normal. Light pink IMB noted since, no other vaginal discharge. Constipated last week, now resolved. Nausea, no vomiting. Eating and drinking OK. No fever, no shoulder tip pain, no dyspnoea, no pre-syncope. Reduced urinary frequency; no dysuria/haematuria. No weight loss, no PR bleeding. Pregnancy test ~1/12 ago \u2014 not repeated since onset symptoms. PMH: nil. Allergy: amoxicillin. DH: Implanon. SH: teacher, lives with husband and family, non-smoker, no alcohol, travel abroad ~1yr ago. Impression: lower abdominal pain in young woman \u2014 must exclude ectopic pregnancy; also ?PID, ?ovarian pathology. Plan: urgent urine pregnancy test today \u2014 if positive call back immediately. Arrange F2F for abdominal/pelvic examination. Safety net: attend urgently if pain worsens significantly, unable to tolerate fluids, or pregnancy test positive."
+  }
+}

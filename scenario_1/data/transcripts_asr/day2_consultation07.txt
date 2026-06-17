@@ -1,0 +1,110 @@
+Doctor: Hi there, good morning. I'm Dr. Dean Meza from GP at Hand, nice to see you.
+Patient: Hi, good morning. Nice to see you.
+Doctor: Okay great, so before we start your appointment, could you please confirm
+Doctor: your full name and date of birth?
+Patient: Yeah, sure. My name is Tim Gowers and I was born in 1958 on the 8th of August.
+Doctor: That's great, thank you so much for that. You look a lot younger, so that would
+Doctor: make you roughly about 50 years old, 51 years old, is that correct?
+Patient: Yeah, yeah, around that. Yeah, that's 60. Yeah.
+Doctor: Okay perfect, all right, so nice to see you this morning. Are you in a private
+Patient: Yeah. Yes, I am. Yeah.
+Doctor: place where you're okay to speak freely? Okay fantastic, so how can I help you
+Doctor: today?
+Patient: Yeah, I was, I was having a bit of chest discomfort, so I was doing some gardening a couple of hours ago and I felt not exactly a pain, but like a pressure on my chest.
+Patient: It feels like someone's sitting on my chest and I've noticed a bit of nausea, not, no vomiting, but I'm pretty sweaty, short of breath and it kind of feels like someone's sitting on my chest.
+Doctor: Right, okay, now do you have these symptoms right now or have they gone off now?
+Patient: No, they're still present.
+Doctor: Okay, so you've still got the chest discomfort right now? Okay, we're probably
+Patient: Yes.
+Doctor: going to have to call an ambulance for you, okay, so what I'm going to do is I'm
+Patient: Okay.
+Doctor: going to task my colleague next to me to sort that out. While we do that, I'm
+Doctor: going to ask you a few more questions, okay, a little bit more information to
+Patient: Sure.
+Doctor: the ambulance team when they arrive, okay. So just to double
+Patient: Sure.
+Doctor: check, where exactly in the chest is the pain?
+Patient: It's in the middle of my chest over, yeah, my, my pecs. So, yeah, but not, not necessarily to one side and it's quite a diffuse pain.
+Doctor: Okay, right, is it spreading anywhere else, like down to your arm, up to the jaw and
+Doctor: the neck, anything like that? Right, okay, do you remember what you were doing at the
+Patient: Yeah, it's, it's mainly in my left arm. It's feeling a little bit painful and in my shoulder as well.
+Doctor: time? Okay, and how much activity do you do normally? Do you walk a lot or do you
+Patient: Yeah, so it started just when I was gardening, so nothing that was too strenuous. I was just kneeling down and yeah, it wasn't running or anything. It wasn't doing any physical exercise.
+Patient: No, I don't, I generally don't do much activity at all. Yeah. No, this is the first time actually. Yeah.
+Doctor: Right, okay, are you aware of any palpitations, like your heart beating
+Doctor: faster or more prominently than normal?
+Patient: Yeah, it's, it's beating a bit faster now. I think that's because I'm a little bit stressed about the situation, but I haven't noticed it beating faster than usual today.
+Doctor: So I know you're stressed, we've got an ambulance coming on the way, okay, so
+Patient: Yeah.
+Doctor: we'll take care of everything, so don't worry. Is the doctor in the house with you at the
+Patient: Okay. Thank you.
+Patient: No, no one's in the house at the moment.
+Doctor: moment? Okay, and is your front door open? Okay, so maybe we'll speak maybe in the
+Patient: Yes, it's open.
+Doctor: hallway to the front door, have the front door open so that in case people need
+Doctor: access, they can access you. Alright, so are you a smoker at all?
+Patient: Yeah, yeah.
+Patient: Yeah, I smoke a fair bit. So I smoke about 10 cigarettes a day. Yeah.
+Doctor: How long have we been smoking for? 15 years, okay. Do you have high blood
+Patient: For the past 15 years.
+Patient: Yeah.
+Doctor: pressure or high cholesterol, diabetes or anything? Okay, have you ever had your
+Patient: Yeah, I have high blood pressure, but not diabetes.
+Doctor: cholesterol checked? Okay, alright, now in your wider family, in your family, sorry, in your
+Patient: No.
+Doctor: parents, did either of them have any heart problems or heart attacks or anything like that?
+Patient: Yes.
+Patient: Yes, so my father died of a heart attack. And my mother had some heart problems.
+Doctor: Okay, I'm sorry to hear about your father, can you remember what age roughly he was
+Doctor: when he had the heart attack? Right, so just under 6, around 16. Okay, alright, do you drink
+Patient: He was about my age.
+Patient: Yes, around 60. Yes.
+Doctor: much alcohol? Okay, is that a beer you're talking about? Okay, I can't tell from the
+Patient: Yeah, I drink per week, probably about seven or eight pints a week.
+Patient: Oh, yeah. Yes.
+Doctor: video, are you overweight? Right, okay, alright. Now, do you normally live alone?
+Patient: Yes, I'm overweight. Yeah.
+Patient: Yeah.
+Patient: Yeah, I live alone at the moment. Yeah, it's just me in the house.
+Doctor: Sure, okay, and are you working at the moment? What do you work as?
+Patient: Yeah, yeah, I work. Yeah.
+Patient: I work as a restaurant owner. So I own a sushi shop.
+Doctor: Right, okay, alright. So, the symptoms that you've described to me, they indicate the
+Patient: Yeah.
+Doctor: possibility of a heart attack, okay. So, I'm not saying you definitely have a heart attack,
+Patient: Okay.
+Doctor: but it's our number one priority to exclude that, okay. So, the ambulance team will be
+Patient: Okay, yeah.
+Doctor: with you very shortly, I'm going to stay on the line with you until they come, okay. When they
+Patient: Okay, yeah, thank you.
+Doctor: come, what they'll do is they're going to put some stickers on your chest and do an ECG and
+Patient: Okay.
+Doctor: then decide where to take you after that, okay. Can I just double check, do you have any allergies
+Patient: Okay.
+Doctor: to any medication? Right, okay, sure. What's the nature of that allergy to aspirin? Does it cause
+Patient: Yes, actually, I have an allergy to aspirin.
+Patient: Yeah, and no other allergies.
+Doctor: you heartburn or is it like an allergic reaction? Okay, alright. It's very important that you
+Patient: Yeah, it's an allergic reaction, so I swallow a bit, but nothing life-threatening.
+Patient: I sometimes even have it, and it's a mild reaction to it.
+Patient: Yeah.
+Doctor: communicate that to the hospital, the detail you've just told me, because we may need to consider
+Patient: Okay.
+Patient: Okay.
+Doctor: aspirin, despite your allergy, okay. Alright, now in terms of what happens from here, the team
+Patient: Oh, okay.
+Patient: Uh-huh.
+Doctor: will assess you and then they may take you in to one hospital or another based on how bad,
+Doctor: what the ECG looks like and what kind of treatment you might need, okay. What I'm going to do is
+Patient: Okay.
+Doctor: we'll stay on the line for the time being until they come and then once they come, then I'll hand
+Patient: Okay.
+Doctor: over to them and I'll explain what's going on, alright? Okay, we'll end the conversation now for
+Patient: Okay.
+Patient: Okay, sure.
+Patient: Yeah, thank you.
+Doctor: the purposes, is that okay? Okay, thanks, bye.
+Patient: Yeah, that's okay.
+Patient: Okay, thank you very much.
+Patient: Thank you.
+Patient: Bye.

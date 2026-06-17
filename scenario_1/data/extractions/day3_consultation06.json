@@ -1,0 +1,50 @@
+{
+  "cid": "day3_consultation06",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:20:21.728177+00:00",
+  "note": {
+    "presenting_complaint": "Breathing difficulties following wasp sting ~15 minutes ago",
+    "history_of_presenting_complaint": "43-year-old male stung by wasp whilst gardening approximately 15 minutes prior to call. Ran inside and began noticing symptoms shortly after. Complaining of shallow breathing, chest tightness, lip tingling/sensation, and blotchy skin rash. No previous similar reaction.",
+    "associated_symptoms": [
+      "Shallow breathing",
+      "Chest tightness",
+      "Lip tingling / sensation (no throat swelling)",
+      "No wheeze",
+      "Urticarial blotching on skin",
+      "No prior treatment taken"
+    ],
+    "past_medical_history": [
+      "Eczema",
+      "Aerosinusitis"
+    ],
+    "medications": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "Lives with wife at home",
+      "other": [
+        "Was gardening at time of sting",
+        "Has antihistamines at home (uses for flying/aerosinusitis)"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Possible anaphylaxis following wasp sting",
+      "Urticarial reaction \u2014 cannot exclude anaphylaxis given respiratory symptoms"
+    ],
+    "management_plan": [
+      "Wife to call 999 for ambulance immediately given respiratory compromise",
+      "Administer antihistamine from home supply whilst awaiting ambulance",
+      "Attend A&E urgently",
+      "Patient and wife advised breathing difficulties may deteriorate rapidly"
+    ],
+    "safety_netting": "Ambulance called during consultation. Advised symptoms can worsen quickly and immediate hospital assessment essential. Wife present and acting on advice.",
+    "narrative_note": "43M (DOB 6/12/80). Called via Babylon ~15 mins after wasp sting whilst gardening. Now with shallow breathing, chest tightness, lip tingling, and urticarial blotching. No throat swelling or wheeze. No prior anaphylactic reaction. PMH: eczema, aerosinusitis. DH: nil regular. Allergy: penicillin. SH: wife at home. No treatment taken yet; has antihistamines at home. Impression: possible anaphylaxis post-wasp sting (at minimum urticarial reaction with respiratory sx). Plan: 999 called by wife during consultation; antihistamine to be given immediately whilst awaiting ambulance; to go to A&E urgently."
+  }
+}

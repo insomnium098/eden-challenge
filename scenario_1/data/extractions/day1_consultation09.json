@@ -1,0 +1,53 @@
+{
+  "cid": "day1_consultation09",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:07:49.177050+00:00",
+  "note": {
+    "presenting_complaint": "Dysuria (stinging pain on urination) for a few days",
+    "history_of_presenting_complaint": "19F presenting with ~3/7 hx of stinging pain on urination and lower abdominal cramping pain (described as different from period pain). Haematuria noted earlier today. Urine has an unusual/offensive smell. No increase in urinary frequency. Pain does not radiate to back or flanks. Tried OTC sodium bicarbonate a couple of days ago with no improvement. Sexually active with boyfriend of ~2 months, using condoms; no vaginal discharge noted. LMP ~2/52 ago; does not think she is pregnant. No prior STI screen.",
+    "associated_symptoms": [
+      "Haematuria (noted earlier today)",
+      "Offensive-smelling urine",
+      "Lower abdominal cramping pain",
+      "No increased urinary frequency",
+      "No back or flank pain",
+      "No nausea or vomiting",
+      "No fever",
+      "No diarrhoea or change in bowels",
+      "No vaginal discharge"
+    ],
+    "past_medical_history": [
+      "IBS"
+    ],
+    "medications": [
+      "OTC sodium bicarbonate (taken a couple of days ago, no benefit \u2014 now stopped)"
+    ],
+    "allergies": [
+      "Clindamycin \u2014 swelling (severe)"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Drinks socially at weekends",
+      "occupation": "Student (biology)",
+      "living_situation": "Lives in a flat near college with friends",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Simple lower urinary tract infection (UTI)"
+    ],
+    "management_plan": [
+      "Prescribe nitrofurantoin or trimethoprim \u2014 3-day course, one tablet BD",
+      "Increase fluid intake to help flush infection",
+      "Cranberry juice advised",
+      "Advised to avoid sexual intercourse until symptoms resolve",
+      "Advise home pregnancy test if symptoms not improving, to exclude pregnancy",
+      "Return or call if no improvement by end of this week",
+      "Urgent review if develops high temperature, back pain, or generally more unwell \u2014 to exclude ascending infection / pyelonephritis"
+    ],
+    "safety_netting": "Return or call by end of week if no improvement. Seek urgent review if high fever, back/flank pain, or generally more unwell \u2014 concern for ascending infection to kidneys (pyelonephritis).",
+    "narrative_note": "Jessica Smith, 19F. HPC: 3/7 hx dysuria (stinging), lower abdominal cramping (not like dysmenorrhoea). Frank haematuria noted earlier today. Offensive smelling urine. No increased frequency. No back/flank pain. No N&V, no fever, bowels NAD. Sexually active with boyfriend ~2/12, barrier contraception (condoms). No vaginal discharge. No prior STI screen. LMP ~2/52, does not think pregnant. Tried OTC sodium bicarb \u2014 no benefit. PMH: IBS. Allergy: clindamycin (swelling \u2014 severe). SH: student (biology), lives with flatmates near college, non-smoker, social drinker weekends. O/E: not examined (remote consultation). Impression: simple UTI. Plan: nitrofurantoin or trimethoprim 3/7 BD; increase fluids; cranberry juice; avoid intercourse until resolved; urine pregnancy test if not improving. Safety net: call/return by end of week if no improvement; urgent review if fever, back pain or generally more unwell \u2014 risk ascending infection/pyelonephritis."
+  }
+}

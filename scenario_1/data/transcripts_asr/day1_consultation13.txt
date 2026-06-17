@@ -1,0 +1,145 @@
+Patient: Hi! Hi there.
+Doctor: Hello. Hello there. Thanks for being here. Before I go any further, can I confirm your
+Doctor: name and your age please? Okay. Adriana, how can I help you this afternoon? Oh dear. Okay.
+Patient: Yes, it's Adriana Katrangieva and I'm 26 years old.
+Patient: Well, I have this like really crazy headache that's been going on for a few days and it really annoys me.
+Doctor: When did it exactly start, this headache? Three days ago. Okay. And whereabouts in your
+Patient: Around three days ago, maybe.
+Doctor: head is this pain? Okay. And is the headache there all the time or does it come and go?
+Patient: It's basically like, it kind of feels all over my head, but like mainly around my right eye.
+Patient: It kind of comes and goes, but I mean, it is there all the time, but like sometimes it's stronger.
+Doctor: Okay. So it comes and goes. Okay. And if I was to ask you on a scale of 1 to 10, 10 being the
+Doctor: worst type of pain you've ever had, how would you rate this headache? Okay. And if I was to ask you
+Patient: It's probably an eight.
+Doctor: to describe the headache to me in terms of the nature of the pain, is it sharp? Is it dull? Is
+Doctor: it crampy? Is it throbbing? Mhm. Mhm.
+Patient: It's kind of, it's dull, but sometimes it gets a bit sharper.
+Patient: So basically it like, it developed gradually, I guess.
+Patient: It's like the first day it just started when I was at work and by the end of the day it was like pretty, pretty, like it was a lot basically.
+Patient: And then I was thinking, okay, maybe I'll just go to sleep.
+Patient: And then I woke up the next morning, like it was even, even worse basically.
+Doctor: So you think the headache is getting worse over the last three days? Okay. Have you tried anything
+Patient: So, yeah.
+Doctor: which has made the headache better? Does that help? Okay. All right. And except the headaches,
+Patient: So I tried ibuprofen.
+Patient: So I took like a few for the last two days, basically, but it doesn't really help.
+Patient: No, in the past it did help me, which is why I decided to try it.
+Doctor: any other symptoms at all? So, for example, any problems with your eyesight or your vision?
+Patient: Not really, but just when it started, I got this like weird shooting lights and like now like light is quite annoying my eyes.
+Doctor: So when you say annoying, does it hurt to look at bright lights? Okay. And have you had any loss
+Patient: Yeah, yeah, it hurts.
+Doctor: of vision or blurry vision? Any nausea or any vomiting? When you say sick, you mean you feel
+Patient: Not loss of vision, I wouldn't say.
+Patient: It's just like some lights from shooting lights basically.
+Patient: Um, one, like basically I'm sick with the headache, but I, no vomiting.
+Doctor: sick? Okay. Yeah. No vomiting. Okay. Any neck pain or neck stiffness? Okay. And any difficulty
+Patient: No.
+Doctor: with speaking or speech? Any difficulty with weakness in your arms and legs? No, really? Okay.
+Patient: No.
+Patient: No, it's hard to focus though.
+Patient: So I had to take a couple of days off work actually.
+Doctor: No problem. Well, I'll ask you a bit more about your work later on. Any recent head injuries at
+Doctor: all? Okay. And have you had anything like this before in the past? Or similar to this kind of
+Patient: No.
+Patient: Yeah, headaches, you mean.
+Doctor: taking it? Okay. All right. Any temperatures or fevers? Any rashes at all on your skin? Okay. And
+Patient: Yeah, I mean, I had, but usually after I take ibuprofen, it's kind of goes away.
+Patient: So, but this time it's just not.
+Patient: No, not that I've noticed.
+Doctor: just moving forward, are you otherwise fit and well, Adriana? Are you fit and well? Do you have
+Patient: Am I what?
+Patient: Sorry.
+Doctor: any other medical history? Any history of migraines at all? Okay. Fine. I'll ask you a
+Patient: I think so.
+Patient: It's just the headache.
+Patient: Not myself.
+Patient: I've never had a migraine, but my sister and my mom have them quite frequently.
+Doctor: bit more about that in just a second. Before I go any further, can I ask, do you take any regular
+Doctor: medication? Are you on the pill? Okay. Do you have any allergies to any medications? Okay. So
+Patient: No.
+Patient: No.
+Patient: Not that I know of.
+Doctor: you mentioned your mother and sister both have migraines. Is that normally well-controlled or
+Patient: Yeah.
+Doctor: are they having difficulty controlling the symptoms? Okay. Fine. Socially, tell me a bit
+Patient: Yeah.
+Patient: Um, so my sister's like better.
+Patient: Like it's kind of, it's very rare, but my mom's is like quite bad.
+Patient: Um, usually when there's like a season changing and stuff like that, it's yeah.
+Patient: It takes her out for a few days basically.
+Doctor: more about your life outside of work. So who lives at home with you? Excellent. And are you
+Patient: Yeah.
+Patient: I live with housemates.
+Patient: So three of them.
+Patient: So we're a four basically.
+Patient: Yeah.
+Patient: So I work, well, I work in IT, so I work with computers a lot.
+Patient: So it kind of is difficult to focus.
+Patient: I had to like reduce the brightness of my screen.
+Patient: Yes, I do.
+Doctor: at work recently? Have you had any recent eye check done, eye test? Okay. So bear in mind if
+Patient: No, I've been wearing them since I was five years old.
+Patient: So it's quite a long time.
+Doctor: you feel like your eyes are straining, I would always recommend having a repeat eye test done.
+Doctor: Okay. Have you been more stressed or anxious at work recently? Okay. All right. Great. Regarding
+Patient: Well, it's been a bit stressful kicking off a new project, but, um, yeah,
+Patient: nothing out of the ordinary really.
+Doctor: smoking or alcohol, do you drink or smoke at all? Only socially. Okay. Right. Now, Adriana,
+Patient: I socially smoke and I drink not only socially.
+Doctor: do you have any ideas as to what could be causing your symptoms? Have you read anything online or
+Doctor: spoken to people?
+Patient: Um, not really.
+Patient: Um, I, at first I thought it's stress or maybe I didn't drink enough water
+Patient: because sometimes when I don't drink enough water, I, I, I get headaches.
+Patient: Um, but I don't think that's it.
+Patient: And I'm like worried.
+Patient: It's, I don't want it to be a migraine because I know what it's like from my
+Patient: mom and my sister.
+Patient: And it's really annoying.
+Patient: So I really don't want to have that.
+Patient: And I know it's genetic.
+Patient: So I've researched that.
+Patient: Um, but I don't know if that is the case.
+Patient: So, yeah.
+Doctor: Okay. Is there anything in particular you were hoping I could do for you today? Okay. How many
+Patient: Yeah.
+Patient: Maybe just kind of, if you have any recommendations,
+Patient: I can take something stronger because apparently ibuprofen doesn't help me.
+Patient: Um, usually it gets resolved if I have headache and like,
+Patient: after like one or two days, but currently it didn't help me.
+Doctor: did you take of ibuprofen? Three a day. Okay. All right. So Adriana, really what I think is
+Patient: Uh, three at eight.
+Doctor: going on here, unfortunately, I do think this could be a headache very similar to a migraine.
+Doctor: The reason I say that is because the history is very suggestive of it, given your mum and
+Doctor: sister also have migraines. I think it's something for us to think about. Now, I'm not
+Doctor: saying it's going to keep happening, but it may just be a one-off, but it's certainly worth treating
+Doctor: it today with some stronger analgesia or painkillers. Now, moving forward, we have some
+Doctor: options which we can discuss. You tried the ibuprofen. Now, my only worry is I'm not sure
+Doctor: whether you're taking the correct dose. You can take up to two tablets three times a day.
+Patient: Oh, right.
+Doctor: So there's definitely room for improvement there. Or I can prescribe you something stronger like
+Doctor: naproxen, which is another anti-inflammatory, which can be helpful. We can also add in other
+Doctor: painkillers like paracetamol or codeine, which might be helpful as well. Okay. I think it's
+Patient: Yeah.
+Patient: Yeah.
+Patient: I think routine is what my mom takes for when she has, um, um,
+Patient: migraines.
+Doctor: certainly worth looking at, as I can give you a prescription for that today. With regards to the
+Doctor: next few days, it may be worth keeping a headache diary so we can try and work out if there's any
+Doctor: triggers which could be causing your headaches to become worse. I'd like you to come back and see
+Patient: Okay.
+Doctor: me in about a week's time, a week to two weeks' time. If you are having more frequent episodes
+Doctor: of these type of headaches, we can think about giving you medications as prophylactic,
+Doctor: which basically means medications to stop you from having these headaches on a regular basis.
+Doctor: But we can have that discussion next time. Okay. In the meantime, if your headaches aren't getting
+Patient: Okay.
+Doctor: any better or they're getting worse, I want you to give me a call or come back and see me sooner.
+Patient: Okay.
+Doctor: Okay. So if you have any problems with your vision or weakness in your arms and legs,
+Doctor: or you're just not feeling very well, just give me a call and come back and see me.
+Patient: Okay.
+Doctor: All right. Great. Well, have a good day.
+Patient: Great.
+Patient: Thank you.
+Patient: You too.
+Patient: Bye.

@@ -1,0 +1,63 @@
+{
+  "cid": "day5_consultation07",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:33:17.242244+00:00",
+  "note": {
+    "presenting_complaint": "Cough and runny nose for 5 days",
+    "history_of_presenting_complaint": "5/7 history of dry cough (occurring approx every 20\u201330 min) and constant nasal streaming. Nasal discharge green. Feeling hot/feverish with episodic chills; temperature not formally measured. Associated myalgia. Loose stool at symptom onset, now resolved. Has been taking Lemsip 2\u20133/day with some relief. No prior similar episodes recently.",
+    "associated_symptoms": [
+      "Dry cough \u2014 no phlegm",
+      "No haemoptysis",
+      "No chest pain",
+      "No SOB or pleuritic pain",
+      "Green nasal discharge \u2014 no epistaxis",
+      "No sinus pain",
+      "Feverish sensation with chills \u2014 temperature not checked",
+      "Myalgia",
+      "Diarrhoea at onset \u2014 now resolved",
+      "No vomiting",
+      "No rash",
+      "No headache",
+      "No visual disturbance",
+      "No sore throat or otalgia documented",
+      "No increased urinary frequency or thirst",
+      "Weight stable"
+    ],
+    "past_medical_history": [
+      "Type 2 diabetes mellitus \u2014 blood test approx 3 weeks ago reported as normal",
+      "Hypertension"
+    ],
+    "medications": [
+      "Metformin",
+      "Lisinopril (patient reports dose as '200' \u2014 likely transcription error, dose unclear)",
+      "Lemsip 2\u20133 times daily (OTC, self-initiated)"
+    ],
+    "allergies": [
+      "Hay fever (seasonal \u2014 not drug allergy)",
+      "No known drug allergies"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Occasional alcohol \u2014 odd sherry",
+      "occupation": "Office manager",
+      "living_situation": "Lives with partner and dog",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Viral upper respiratory tract infection with possible chest involvement",
+      "Higher risk of secondary bacterial infection given background T2DM"
+    ],
+    "management_plan": [
+      "Obtain thermometer from pharmacy and monitor temperature",
+      "Continue Lemsip as currently \u2014 advised not to take any additional paracetamol-containing products concurrently",
+      "Cough suppressant at night only if unable to sleep \u2014 not recommended in daytime",
+      "Return for review / consider antibiotics if: temperature persistently >37.5\u201338\u00b0C, cough worsening, purulent or blood-stained sputum, epistaxis, SOB, or chest pain",
+      "Ensure regular diabetes and blood pressure check-ups with GP are maintained"
+    ],
+    "safety_netting": "Advised to seek further review if temperature >37.5\u201338\u00b0C ongoing or rising, cough worsening, coughing up blood or heavy purulent phlegm, epistaxis, new SOB or chest pain. Counselled that as a diabetic she is at higher risk of bacterial superinfection and antibiotics may be needed if symptoms do not settle. Infection typically viral and may take 1\u20132 weeks to resolve; cough may persist longer.",
+    "narrative_note": "Sandra Burke, 20/02/1958. Remote consultation. HPC: 5/7 dry cough (q20\u201330 min) + constant green nasal streaming. Subjective fever with chills, temp not measured. Myalgia. Loose stool at onset \u2014 now resolved. No phlegm, no haemoptysis, no chest pain, no SOB, no pleuritic pain, no epistaxis, no sinus pain, no otalgia, no rash, no headache. Eating/drinking/urine OK. PMH: T2DM (bloods normal ~3/52 ago), hypertension. DH: Metformin, Lisinopril (dose unclear \u2014 pt states '200'), Lemsip 2\u20133/day OTC \u2014 helping. Hay fever; NKDA. SH: Non-smoker; occasional sherry; office manager; lives with partner + dog. O/E: nil (remote). Impression: viral URTI \u00b1 chest infection; higher risk bacterial superinfection given DM. Plan: purchase thermometer; continue Lemsip \u2014 no additional paracetamol; cough suppressant nocte only if needed; return if temp >37.5\u201338\u00b0C persisting, worsening cough, purulent/blood-stained sputum, epistaxis, SOB, chest pain \u2014 would then consider abx. Ensure routine DM/BP reviews with GP."
+  }
+}

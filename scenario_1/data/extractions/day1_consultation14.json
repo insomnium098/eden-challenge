@@ -1,0 +1,58 @@
+{
+  "cid": "day1_consultation14",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:10:50.822108+00:00",
+  "note": {
+    "presenting_complaint": "Cough and runny nose for ~5-6 days",
+    "history_of_presenting_complaint": "50F presenting with 5-6/7 history of persistent dry cough and runny nose. Cough is continuous throughout the day and nocturnal, significantly disrupting sleep. Associated chills/rigors \u2014 was shivering in bed despite extra layers while partner remained comfortable; temperature not formally measured but likely febrile. Generalised myalgia (arms, legs) causing lethargy; unable to continue Pilates. Loose stools at onset, now resolved. Throat irritated secondary to coughing but no pain on swallowing. Took one day off work then returned; continues to go in despite symptoms.",
+    "associated_symptoms": [
+      "Runny nose",
+      "Throat irritation from coughing \u2014 no pain on swallowing",
+      "Chills/rigors (temperature not measured)",
+      "Generalised myalgia \u2014 arms and legs",
+      "Lethargy",
+      "Diarrhoea at onset \u2014 resolved",
+      "No nausea or vomiting",
+      "No breathlessness at rest",
+      "No chest pain",
+      "No ear pain, discharge or blockage",
+      "No skin rash",
+      "No urinary symptoms",
+      "Maintaining adequate fluid intake"
+    ],
+    "past_medical_history": [
+      "Type 2 diabetes mellitus",
+      "Hypertension"
+    ],
+    "medications": [
+      "Metformin",
+      "Lisinopril"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Father: type 2 diabetes mellitus"
+    ],
+    "social_history": {
+      "smoking": "Ex-smoker; stopped approximately 6 months ago",
+      "alcohol": "Wine; approximately 2-3 glasses on ~3 evenings per week. Just under recommended weekly limit. Advised to cut down given HTN and T2DM \u2014 plan to reduce to 2 glasses/week initially, then 1, then aim to stop altogether.",
+      "occupation": "IT developer (desk-based, not physically active role)",
+      "living_situation": "Lives with partner; partner currently asymptomatic and well",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Viral upper respiratory tract infection"
+    ],
+    "management_plan": [
+      "Rest and good hydration",
+      "Regular paracetamol for symptomatic relief",
+      "Advised to take 1-2 days off work to recover; consider returning early next week",
+      "Review in 2-3 days if not improving \u2014 if still febrile with persistent cough, consider course of antibiotics for possible chest infection",
+      "Return sooner if breathlessness worsens",
+      "Advised to reduce alcohol intake in context of hypertension and type 2 diabetes"
+    ],
+    "safety_netting": "Return in 2-3 days if no improvement; if still febrile with persistent/worsening cough, antibiotics for chest will be considered. Return sooner if breathing deteriorates.",
+    "narrative_note": "April, 50F. HPC: 5-6/7 dry persistent cough + runny nose. Cough nocturnal, disrupting sleep. Throat irritated from coughing \u2014 no odynophagia. Chills/rigors (temp not taken). Generalised myalgia, marked lethargy. Loose stools at onset, now resolved. No SOB at rest, no chest pain, no ear sx, no N&V, no urinary sx, no rash. PMH: T2DM, hypertension. DH: metformin, lisinopril. Allergies: nil. FH: father T2DM. SH: ex-smoker (stopped 6/12), alcohol ~wine 2-3 glasses ~3x/week, IT developer, lives with partner (well). Imp: viral URTI. Plan: rest, fluids, regular paracetamol, 1-2/7 off work. Review 2-3/7 \u2014 if still febrile with persistent cough, start ABx for chest infection. Return sooner if SOB worsens. Alcohol reduction counselling given re HTN + T2DM \u2014 advised to reduce to 2 glasses/week initially then step down further."
+  }
+}

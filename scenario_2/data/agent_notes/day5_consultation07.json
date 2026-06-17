@@ -1,0 +1,68 @@
+{
+  "consultation_id": "day5_consultation07",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "TELEPHONE CONSULTATION \u2014 Dr Smith (Babylon)\nPatient: Sandra Burke, date of birth 20/02/1958. ID confirmed. In private location.\n\nPRESENTING COMPLAINT: Cough + nasal symptoms, 5 days.\n\nHISTORY OF PRESENTING COMPLAINT:\n- Cough: quite bad, dry, ~every 20-30 mins. No phlegm. No haemoptysis.\n- No chest pain, no shortness of breath, no pleuritic pain.\n- Nasal streaming, constant, green discharge. No epistaxis. No sinus pain.\n- Subjective fever - feels hot to touch, alternating rigors/chills. Temperature NOT measured.\n- Diarrhoea around onset, now resolved. Eating/drinking normally, tolerating fluids, passing urine normally. No vomiting.\n- No rash. No headache/visual change. Myalgia present. No sore ears/throat.\n\nPAST MEDICAL HISTORY: Type 2 diabetes mellitus; hypertension. No chronic chest problems/recurrent chest infections.\n\nDRUG HISTORY (per record + transcript): Metformin; Lisinopril.\n- Pt stated lisinopril dose \"200\" - implausible (above max licensed dose); likely confusion - VERIFY actual dose against prescribing record.\n- Diabetes blood test ~3 weeks ago, reported normal. Blood pressure last checked \"a while ago\", stability unknown.\n- No polyuria/polydipsia, weight stable.\n\nALLERGIES: No known drug allergies (record confirms none). Mild hay fever.\n\nSOCIAL HISTORY: Non-smoker. Occasional sherry. Lives with partner + dog. Office manager.\n\nEXAMINATION: N/A (telephone). Ht 5'5\", Wt 65 kg.\n\nSELF-CARE: Lemsip 2-3/day, helping soothe throat.\n\nIMPRESSION: Likely viral upper respiratory tract infection / chest infection. Higher risk of bacterial infection given diabetes.\n\nPLAN:\n- Buy thermometer; monitor temperature.\n- Reassurance: mostly viral, self-limiting; cough may persist 1-2 weeks+.\n- SAFETY NET - return if: temperature persistently >37.5-38C / spiking, cough worsening, purulent phlegm, haemoptysis, epistaxis, shortness of breath or chest pain. Antibiotics considered if not settling - lower threshold given diabetes.\n- Continue Lemsip; AVOID additional paracetamol-containing products (Lemsip contains paracetamol).\n- Cough syrup not advised daytime; small amount at night if sleep disturbed.\n- Attend regular GP diabetes + blood pressure check-ups.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Lisinopril dose stated as '200' is implausible (exceeds max licensed dose) - likely patient confusion; verify actual dose against prescribing record.",
+    "Paracetamol duplication risk - Lemsip contains paracetamol; counselled to avoid additional paracetamol-containing products.",
+    "Lisinopril (ACE inhibitor) can itself cause a dry cough; bear in mind as differential though acute infective context fits presentation."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "5/7",
+      "standard": "5 days"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "3/52",
+      "standard": "3 weeks"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "URTI",
+      "standard": "upper respiratory tract infection"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage was not validated; the note reflects clinician judgement of the transcript. The patient record confirmed PMH, medications and absence of drug allergies, and prompted flags around an implausible lisinopril dose, paracetamol duplication risk with Lemsip, and ACE-inhibitor cough as a differential.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

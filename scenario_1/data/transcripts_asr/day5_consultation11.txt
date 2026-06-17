@@ -1,0 +1,123 @@
+Patient: Hi.
+Doctor: Hi there, it's Dr. Smith from Babylon. Hi, can you confirm your name, date of
+Patient: Hi, Dr.
+Doctor: birth and your home address please?
+Patient: Yes, my name is Mary Jo.
+Patient: The date of birth is January 1st, 1980, and my address is 60 Sloan Avenue, London.
+Doctor: Okay, are you in a private place where you can have a consultation today? What
+Patient: Absolutely.
+Patient: So, a couple of things.
+Patient: I think I may have overdone my workouts, and now my knees are hurting and they're clicking a lot, and it's starting to worry me.
+Patient: I can't run very far anymore without just feeling pain in my knees.
+Patient: And then sometimes I also get this weird tingling in my toes.
+Patient: So, yeah, that's it.
+Patient: I'm just concerned, and I figured, you know, I'd call and see if you can help me figure out what's going on.
+Doctor: Okay, that's fine. So when do you think it started?
+Patient: So, probably it's been about two weeks.
+Doctor: Okay, and any joint problems before that?
+Patient: You know, not really.
+Patient: I mean, I play a lot of sports, and I had, like, I play some ice hockey, and I had this injury a few months ago.
+Patient: You know, I just, like, fell on the ice and, you know, had a huge bruise, but I think that's about it.
+Doctor: Okay, so at the moment, just tell me about the exercise that you're doing normally.
+Patient: So, I'm training.
+Patient: Well, I'm currently training for a marathon that's going to happen in June.
+Patient: And so, I'm trying to run, like, I mean, right now I'm actually not even doing such long runs, maybe, like, seven or eight miles.
+Patient: And so, I started about maybe a month ago.
+Patient: I'm, like, you know, four or five miles, and I've just done, like, a couple of seven-mile runs.
+Patient: And then, you know, I go to the gym, like, three times a week and kind of do my usual routine.
+Patient: But, yeah, I think the only thing that's really different have been the runs, the longer runs.
+Doctor: Okay, and have you had any times when the knee feels like it's giving way underneath
+Doctor: you?
+Patient: Well, what do you mean by that? I'm not sure what it means.
+Doctor: So it means if you're there and you just feel it sort of jolt, like give way, feel unstable
+Doctor: underneath you?
+Patient: Not that. I mean, it just kind of starts hurting, you know.
+Doctor: And does it hurt? How far into the run does it generally hurt?
+Patient: You know, I would say it probably starts, like, after maybe 20 minutes or so, which is probably, I don't know, like, somewhere around mile three, maybe, two-and-a-half or three miles.
+Doctor: Okay, oh, you're fast. And do you have to stop running or can you run through the pain?
+Patient: Or maybe not. Maybe I'm switching my kilometers and miles. I'm not sure. Sorry.
+Patient: Yeah, that is a good question.
+Patient: So, you know, the last few times, the last time I actually stopped, I mean, I ran a little bit longer, but then I stopped because it was, I feel like it's getting worse.
+Patient: And when I started doing my abs, that, you know, when I do my abs, it kind of required me to move my, you know, to kind of go from the flex position of my knees and straighten my legs.
+Patient: Then I hear all this clicking, and I think that also freaked me out, and I just figured, you know, something's wrong here.
+Doctor: Right, and you said before it's both knees?
+Patient: So it's more, it's actually my right knee that hurts.
+Doctor: Any problems with your left one?
+Patient: No.
+Doctor: Okay, can you just describe in the knee or show me whereabouts the pain is happening
+Doctor: mainly?
+Patient: So, you know, I feel it. It's kind of weird. I feel it in the middle, but I almost feel like maybe it kind of moves to the right, to the right of my knee a little bit.
+Doctor: Okay, have you noticed any tenderness when you press over any areas in the knee?
+Patient: So, yes. Well, it's, I have probably some fluid. I Googled it, and, you know, it says that sometimes fluid accumulates.
+Doctor: Okay, does it look swollen to you? Does the knee look swollen?
+Patient: Sorry.
+Patient: Well, it did, like, the first time I ran, it was a little bit swollen, but then I just put some, like, ice on it, and it went away.
+Doctor: Okay, and if you're sitting still for a while, do you have any problems with that?
+Patient: But right now, right now, it's not swollen, and right now, it doesn't hurt, you know, but it just kind of comes on when, or, you know, right now, when I flex and extend my leg, there's no clicking, but I'll notice it in the gym, and then, you know, when I run, it will start hurting.
+Doctor: Any problems when you stand up, any locking up of the knee? Can't straighten it? Any problems
+Patient: Nope.
+Doctor: going up and down stairs? Any problems just walking normally? And in terms of range of
+Patient: No.
+Patient: No, no, I don't.
+Doctor: movement, are you able to fully straighten the leg? And what about fully flex it? Okay,
+Patient: Yes.
+Patient: Yes.
+Doctor: are you taking any medication for the knee?
+Patient: Well, since you're asking, yes, I take ibuprofen, and I'll just kind of use it sometime, like, like, sometimes I have some joint issues, but, you know, that kind of is not very frequent, so I'll take ibuprofen for that, but, you know, it's nothing, like, major, maybe, like, 400 milligrams max, something like that.
+Patient: I also sometimes will, you know, smoke a joint, and, yeah, other than that, that's it.
+Doctor: Okay, and any other joint problems that you're getting? Any back pain, small swelling of
+Patient: Nope.
+Doctor: your hands, feet, elbows, wrists, any pain?
+Patient: Uh, well, I have sometimes, you know how sometimes, like, if you stand for a long time, your feet will kind of, or your legs will swell up, like, I notice it because of my socks, I'll just kind of notice this indentation, and then, another weird thing, I felt this just once, but there was this tingling in my toes, like, after the run, there was tingling in my toes, like, on my, you know, my right toes, so, but, yes.
+Doctor: Okay, on your right side, any change in colour or temperature of your lower legs? Any swelling
+Doctor: which stays if you push in and then you release it, that it stays there? Okay. Yeah, any pain
+Patient: Nope.
+Doctor: in the back of the calf or anything like that? And with your foot, has that gone back
+Patient: Nope.
+Patient: Oh, nothing like that, no.
+Doctor: to normal now? Do you feel any altered sensation, tingling, numbness, anything like that? Okay,
+Patient: No, it was just, it was that time, but it was just really weird, because it kind of went on for a while.
+Doctor: and any pain in the joints of your foot or on the underside in the arch? Any problems
+Patient: Nope.
+Patient: Nope.
+Doctor: walking around on hard floors? Okay, have you had any other medical problems before?
+Patient: Nope.
+Patient: Uh, well, I had, you know, just kind of your garden variety stuff, right, colds, and, I mean, I do have, I'm farsighted, and so I had Lasik surgery, and then, once I had this really bad UTI, they thought it was kidney stones, and so they had me actually at ER, and if my GP didn't call them, tell them that, you know, they don't need to give me morphine,
+Patient: that was kind of an awful experience, but, other than that, you know, I'm pretty good.
+Doctor: Okay, do you take any other medications apart from the ones you told me about?
+Patient: Well, I'll take, I take vitamin D, I take melatonin, sometimes, you know, just for cramps, I'll take, like, ibuprofen, or actually, acetamin, I'll take, what am I taking, Aleve, whatever Aleve is, I think that's maybe acetaminophen, or I can't remember what class of drugs, you know, occasionally, if I'm really having hard times, like, I'll, sleeping, I'll take Xanax,
+Patient: but I prefer melatonin, it's just sometimes melatonin doesn't work.
+Doctor: Okay, and any problems with your stomach or asthma, indigestion, acid reflux? What
+Patient: No, no, no problems.
+Doctor: I would suggest is definitely carrying on with the ice therapy that you've been using,
+Doctor: so as much as you can, because that really does make a difference to injuries. It brings
+Doctor: the healing blood into the area and it gives it the best chance of getting better. So as
+Doctor: much as you can, use the ice. Obviously, you're trying to stick to a marathon program, but I would
+Doctor: try and ease up on the running if you can. And if it's painful enough that you're having to stop
+Doctor: running, then it's not a good idea to do that. It's fine to take the ibuprofen. I can prescribe
+Patient: Hmm.
+Doctor: you a slightly stronger anti-inflammatory that you can take regularly instead of the ibuprofen,
+Doctor: but not with the ibuprofen, but make sure you do that with food. Ultimately, we probably need to
+Patient: I see.
+Doctor: examine the knee. So the best thing I would suggest getting an appointment with the
+Doctor: physiotherapist first. You can do like a long assessment and examination of the knee, and then
+Patient: Okay.
+Doctor: make an assessment as to whether we need to do any imagery to have a look inside the knee and
+Doctor: see if there's any problem with the cartilage. It's not really possible to diagnose that over
+Patient: Well, you know, I read, I read some stuff online that, that maybe, like, my ligaments, there's, I think it's, like, ACL, or, or something like that, right, and so, if that's, I mean, I'm kind of, like, freaked out that that may break, so, do you think it's that, or,
+Doctor: the video, so we definitely would need to see you. A physio is the best point of call,
+Doctor: because they'll probably be the most likely initial treatment. But if the appointment
+Patient: Okay.
+Doctor: time's too long to wait, then we can see you as well. Yeah, we can do a referral for that.
+Patient: Can you, sorry, are you going to send referral for that?
+Patient: Okay, great.
+Doctor: If in the meantime, you develop persistent swelling, heat, redness of the knee, or high
+Doctor: temperature, feel unwell, or it completely locks up and you can't bend and stretch it,
+Doctor: then you'd need to see a doctor urgently. So call us back in that case. Okay,
+Patient: Good, thank you, yeah, please, sure, I mean, give me the stronger meds, and I'll give that a try.
+Doctor: I'll send it through to your pharmacy for you. Okay, thank you. Bye.
+Patient: Okay.
+Patient: Sweet.
+Patient: Thanks so much.
+Patient: Bye.
+Patient: Bye.

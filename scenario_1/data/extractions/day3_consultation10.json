@@ -1,0 +1,53 @@
+{
+  "cid": "day3_consultation10",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:22:47.180561+00:00",
+  "note": {
+    "presenting_complaint": "Bad diarrhoea for 3 days",
+    "history_of_presenting_complaint": "3/7 history of diarrhoea, 4\u20135x/day, consistency varying between loose and watery depending on time of day. Patient initially expected it to self-resolve as he has had similar episodes with certain foods or travel in the past; however, no unusual dietary intake and no recent travel on this occasion. Associated mild abdominal pain and a single episode of vomiting. Mild low-grade fever noted but not felt to be particularly worrying by patient. Reduced appetite. Still able to eat and drink; maintaining fluid intake. No treatment taken to date for either diarrhoea or abdominal pain.",
+    "associated_symptoms": [
+      "Mild abdominal pain",
+      "Single episode of vomiting",
+      "Mild low-grade fever",
+      "Reduced appetite",
+      "No blood PR",
+      "No mucus in stool"
+    ],
+    "past_medical_history": [
+      "Asthma (uncertain if still active)"
+    ],
+    "medications": [
+      "Yellow inhaler for asthma (patient reports name as 'Lexapro' \u2014 identity unclear on consultation; doctor queried salbutamol but uncertain)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Father: hypertension",
+      "Father: died of bowel cancer 10 years ago, aged 62"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": [
+        "No recent foreign travel",
+        "No unusual dietary intake prior to onset"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Acute viral/infective gastroenteritis"
+    ],
+    "management_plan": [
+      "Maintain adequate fluid intake \u2014 drinking plenty given ongoing fluid losses",
+      "Soft bland diet: crackers, toast, jam; avoid dairy, meat, fish, eggs whilst symptomatic",
+      "Gradual dietary reintroduction: boiled vegetables and mash once tolerating, for at least 48h before reintroducing meat/fish/eggs",
+      "Yogurt encouraged as probiotic to help restore normal gut flora",
+      "OTC Dioralyte to replenish electrolytes lost through diarrhoea",
+      "All advice to be available in patient's Babylon app notes"
+    ],
+    "safety_netting": "Return if diarrhoea increases to >6\u20138x/day (dehydration risk \u2014 may require hospital admission), if blood PR develops, or if no improvement after 1 week (stool sample required, may need antibiotics). Patient advised to re-contact Babylon if any of the above occur.",
+    "narrative_note": "Michael Johnson, DOB 09/09/83. Remote consult via Babylon. PC: Diarrhoea x3/7. HPC: 4\u20135x/day, loose\u2013watery. No recent travel, no dietary indiscretion. Mild colicky abdominal pain. Single episode of vomiting. Mild low-grade fever. Reduced appetite but maintaining fluid intake. No blood PR, no mucus PR. No treatment taken. PMH: Asthma (uncertain if current). DH: Yellow inhaler (patient names as 'Lexapro' \u2014 identity unclear; not salbutamol per patient). Allergies: nil. FH: Father \u2014 hypertension; Father \u2014 bowel Ca, died aged 62. SH: No recent travel, no unusual diet. Impression: Acute viral/infective gastroenteritis. Plan: Soft bland diet, avoid dairy/meat/fish/eggs; gradual reintroduction once settled x48h. Yogurt (probiotic). OTC Dioralyte. Maintain fluids. Safety net: re-contact if >6\u20138 stools/day (dehydration/admission), blood PR, or no resolution by 1/52 (stool MC&S \u00b1 abx)."
+  }
+}

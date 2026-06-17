@@ -1,0 +1,68 @@
+{
+  "consultation_id": "day4_consultation07",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Vincent (male). DOB stated as 09/05/2016 \u2014 likely transcription/recording error (inconsistent with employment/sick note); verify DOB. Remote (video/telephone) consultation. Identity and safe/confidential setting confirmed; consent to proceed obtained.\n\nPresenting complaint: Sore throat 1 week, followed ~1-2 days later by dry cough. Off work 3-4 days.\n\nHistory of presenting complaint:\n- Sore throat first, then dry, non-productive cough. Cough throughout the day, not worse at night.\n- Shortness of breath, onset 3-4 days ago; on exertion only, not at rest. Not limiting usual activity/exercise but unusual for patient and a source of worry.\n- Reports wheeze and some chest pain.\n- Fever now resolved. Intermittent headache, currently none.\n- Reduced appetite recently (normally eats well); no weight loss.\n- No haemoptysis. No sinus congestion (symptoms confined to throat). No rash. No palpable neck lumps.\n- Course variable (\"up and down\").\n\nIdeas, concerns & expectations: Self-Googled; worried about cold/flu and more serious illness, specifically lung cancer. Wants reassurance, possible prescription/advice, and a sick note.\n\nPast medical history: No asthma; no other conditions. No deep vein thrombosis/pulmonary embolism personally. Non-smoker; no asbestos exposure. (Reported very occasional cannabis exposure in Amsterdam \u2014 minimal.)\nFamily history: Mother \u2014 lung cancer (nil else).\nSocial history: Born in US, moved to UK ~12 years ago. Recent travel within Europe only; no exotic travel.\nMedications: None.\nAllergies: Peanuts.\n\nExamination: Remote; unable to examine throat/chest. No vital signs (resp rate, oxygen saturations, temperature) or auscultation possible \u2014 documented as a limitation. No palpable neck lumps reported by patient.\n\nAssessment: Most likely self-limiting viral upper respiratory tract infection. Reassurance provided re lung cancer / tuberculosis concerns. NB: exertional breathlessness + wheeze + chest pain + reduced appetite + family history of lung cancer in combination warrant a low threshold for in-person review/examination and observations; rationale for remote management documented.\n\nPlan:\n- Paracetamol, increase fluids, rest.\n- Sick note issued for additional days off work.\n- Safety-net: seek medical attention if significantly worse, increasing or sudden breathlessness; arrange in-person general practitioner review if not improving within 4-5 days, or for persistent red-flag symptoms (appetite loss, breathlessness, chest pain).",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "1/52",
+      "standard": "1 week"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "4/7",
+      "standard": "4 days"
+    },
+    {
+      "term": "ICE",
+      "standard": "ideas, concerns and expectations"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "PE",
+      "standard": "pulmonary embolism"
+    },
+    {
+      "term": "DVT",
+      "standard": "deep vein thrombosis"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "URTI",
+      "standard": "upper respiratory tract infection"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "TB",
+      "standard": "tuberculosis"
+    }
+  ],
+  "summary": "No critical-item checklist was available (tool returned available:false), so formal critical-item coverage could not be validated; note produced from transcript only. Patient record confirmed prior context (no PMH/asthma, non-smoker, no asbestos, mother lung cancer, peanut allergy) and was consistent with the transcript. No safety flags: plan is paracetamol only with no medication interactions and no peanut-allergy concern. DOB anomaly and the absence of examination/observations given exertional breathlessness + chest pain + family history flagged within the note.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

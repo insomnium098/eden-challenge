@@ -1,0 +1,55 @@
+{
+  "cid": "day2_consultation03",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:12:47.210047+00:00",
+  "note": {
+    "presenting_complaint": "Reduced hearing and facial numbness on the left side",
+    "history_of_presenting_complaint": "40F presenting via video consultation with ~3/52 history of left-sided reduced (muffled) hearing and left-sided facial numbness around the left ear and along the jawline. Numbness present constantly. Also reports intermittent tinnitus in the left ear and occasional dizziness associated with the tinnitus episodes. Symptoms are beginning to impact her work as a jockey, necessitating reduced training. Patient concerned about serious underlying cause after searching online.",
+    "associated_symptoms": [
+      "Intermittent tinnitus left ear",
+      "Occasional dizziness associated with tinnitus",
+      "No ear discharge",
+      "No otalgia",
+      "No ear pruritus",
+      "No fever",
+      "No dysphagia",
+      "No dysarthria",
+      "No visual disturbance",
+      "No weakness or numbness elsewhere in the body"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Nasal spray (prescription, name unknown)",
+      "Rennie's (OTC)"
+    ],
+    "allergies": [
+      "Latex"
+    ],
+    "family_history": [
+      "Brother: neurofibromatosis"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "Jockey \u2014 reduced training due to current symptoms",
+      "living_situation": "Lives with partner",
+      "other": [
+        "No pets"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Possible Bell's palsy \u2014 to be confirmed on face-to-face examination",
+      "Neurological examination required to exclude other causes; family history of neurofibromatosis noted as clinically relevant"
+    ],
+    "management_plan": [
+      "Urgent face-to-face appointment arranged today at central London clinic",
+      "Full neurological examination to be performed",
+      "Otoscopic examination of left ear",
+      "Admin team notified to book appointment \u2014 patient advised to call support team number after 5 minutes to confirm slot"
+    ],
+    "safety_netting": "Patient advised appointment must be completed today. Support team number left in notes for patient to ring within 5 minutes to book convenient slot. Reassured that presentation is unlikely to be life-threatening but definitive reassurance requires physical examination.",
+    "narrative_note": "Mary Richards, 40F. Video consult. HPC: 3/52 L-sided reduced hearing, constant L facial numbness (periauricular + jawline), intermittent L tinnitus, occasional dizziness with tinnitus. Symptoms impacting work (jockey). No ear discharge, otalgia, pruritus. No fever, dysphagia, dysarthria, visual Sx, or peripheral neurological deficit. No cotton bud use. DH: prescribed nasal spray (name unknown), OTC Rennie's. Allergy: latex. FH: brother \u2014 neurofibromatosis. SH: jockey, lives with partner, no pets. No examination (remote). Impression: ? Bell's palsy \u2014 NB FH neurofibromatosis, unilateral SNHL/facial numbness/tinnitus warrants F2F assessment. Plan: urgent F2F today \u2014 neurological exam + otoscopy. Admin notified; pt to call support team in 5 mins to book. Advised Sx unlikely life-threatening but needs examination for definitive diagnosis."
+  }
+}

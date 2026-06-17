@@ -1,0 +1,43 @@
+{
+  "consultation_id": "day3_consultation10",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "S: Michael Johnson, date of birth 09/09/83. Dr Jacob - Babylon video consultation. Pt in secure/confidential location; identity confirmed.\n\nPresenting complaint: Diarrhoea x3/7.\n\nHistory of presenting complaint: Diarrhoea 3 days, gradual onset, not self-resolving. Opening bowels 4-5x/day. Stool variable - loose to watery, depends on time of day. No blood, no mucus. Mild abdo pain. Vomited once. ?Mild fever, not significant to pt. Mild appetite loss. Still eating and drinking, drinking plenty. No recent travel, no unusual/dodgy food. Previous similar episodes after certain foods/travel. Nothing taken yet for diarrhoea or abdo pain.\n\nPast medical history: Asthma.\nFHx: Father - hypertension; died of bowel cancer aged 62 (~10 yrs ago).\nMeds: Inhaler - name uncertain ('Laxitro/Lexapro/Lapriso', yellow) - to verify on EHR/with pt. No regular over-the-counter meds.\nAllergies: No known drug allergies.\n\nO: Video - appears well, not clinically dehydrated.\n\nA: Acute diarrhoea and vomiting - likely viral gastroenteritis. No current red flags (no blood, maintaining oral intake, not dehydrated). Note FHx bowel cancer - lower threshold for review if persistent change in bowel habit or PR bleeding.\n\nP:\n- Maintain hydration - plenty of fluids.\n- Soft/bland diet (crackers, toast, jam); avoid dairy/milk, fish, meat, eggs while symptomatic. Yoghurt OK (probiotic). Reintroduce normal diet after 48h symptom-free.\n- Over-the-counter Dioralyte for fluid/salt replacement.\n- Safety-net: stool sample if not resolved within 1 week or if blood in stool (?bacterial - may need antibiotics). If opening bowels 6-8+ x/day -> dehydration risk, may require hospital; advised to re-contact service.\n- Advice documented in app for pt to review.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Inhaler name uncertain in both transcript and EHR ('Laxitro/Lexapro/Lapriso', yellow) - verify exact agent before any prescribing decisions.",
+    "Family history of bowel cancer (father, age 62) - maintain lower threshold for review/referral if persistent change in bowel habit or rectal bleeding, beyond the standard gastroenteritis safety-net."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    }
+  ],
+  "summary": "No checklist was available for this consultation, so critical-item coverage could not be validated; no items were fabricated. The patient record confirmed asthma, family history of bowel cancer/hypertension, and an uncertain inhaler name, which was flagged for verification along with a note to keep a low threshold for review given the bowel cancer family history.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

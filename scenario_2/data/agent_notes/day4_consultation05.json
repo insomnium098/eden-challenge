@@ -1,0 +1,72 @@
+{
+  "consultation_id": "day4_consultation05",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Roberto Mendoza | DOB 01/01/1990 | 48M\nRemote consultation (Dr Gohil)\nAllergies: NKDA (per record)\n\nPresenting complaint: Diarrhoea 3 days, with abdominal pain + vomiting\n\nHistory of presenting complaint:\n- Diarrhoea 3 days, persistent (not better, not worse). Frequent stools with tenesmus, opening bowels ~q10min; unable to attend work\n- Abdominal pain: central/periumbilical, crampy, non-radiating, relieved by passing stool/flatus\n- Vomiting: last episode this AM after eating; not vomited since stopping food. No haematemesis (red material was strawberries, not blood)\n- No blood per rectum\n- Reduced oral intake (avoiding food); ?inadequate fluid intake\n- No fever (patient uncertain)\n- No shortness of breath (breathing at baseline for asthma), no chest pain, mobilising and talking normally\n- Queries new inhaler brand as cause (clinically unlikely)\n- ?dietary trigger 3 days ago - unsure\n\nPast medical history: Asthma - inhaler as required (also used for anxiety)\nFamily history: Father - stomach cancer, died ~10y ago; patient anxious re this\nMedications: None recorded beyond asthma inhaler\n\nOn examination (remote): Mild tenderness on self-palpation of abdomen\n\nImpression: Acute gastroenteritis - likely infective/dietary\n\nPlan:\n1. Increase oral fluids (ongoing losses)\n2. Safety-net: monitor for fever; paracetamol if febrile\n3. Stay home until improving\n4. Antibiotics not indicated (may worsen)\n5. If worsening / not improving -> book in-person GP review for abdominal exam\n6. Reassurance re family history - symptoms more consistent with infective cause",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "O/E",
+      "standard": "on examination"
+    },
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "Imp",
+      "standard": "impression"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "PR",
+      "standard": "per rectum"
+    },
+    {
+      "term": "PO",
+      "standard": "oral"
+    },
+    {
+      "term": "Abx",
+      "standard": "antibiotics"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; gaps and critical_coverage are left empty per protocol. The patient record confirmed NKDA, no regular medications beyond the asthma inhaler, and clarified the father's history as stomach cancer; no allergy or drug-interaction concern with the advised paracetamol, so no safety flags raised.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

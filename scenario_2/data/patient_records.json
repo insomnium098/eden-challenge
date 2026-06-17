@@ -1,0 +1,907 @@
+[
+  {
+    "consultation_id": "day1_consultation01",
+    "age": "",
+    "sex": "",
+    "occupation": "accountant",
+    "living_situation": "lives with wife and children",
+    "prior_conditions": [
+      "Asthma"
+    ],
+    "medications": [
+      "Inhalers"
+    ],
+    "allergies": [],
+    "context_notes": "No smoking or alcohol history. Wife and children also unwell with vomiting (no diarrhoea); ate Chinese takeaway 4 days ago.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation02",
+    "age": "",
+    "sex": "",
+    "occupation": "pharmaceutical manager",
+    "living_situation": "lives with flatmates",
+    "prior_conditions": [
+      "Eczema",
+      "Asthma"
+    ],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "Non-smoker, social alcohol use.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation03",
+    "age": "",
+    "sex": "female",
+    "occupation": "works in fashion industry",
+    "living_situation": "lives alone",
+    "prior_conditions": [],
+    "medications": [
+      "Microgynon (COCP)"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. FH: mother has migraine. Feeling stressed ++, nil mood symptoms. No smoking/alcohol history. Similar headache episode 2 weeks ago which resolved with analgesia. Sex inferred from use of COCP (Microgynon).",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation04",
+    "age": "",
+    "sex": "",
+    "occupation": "Accountant",
+    "living_situation": "Lives alone",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "NKDA. FH: grandmother has type 2 diabetes. Occasional smoker and occasional alcohol. Finding work slightly stressful; no mood symptoms.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation05",
+    "age": "",
+    "sex": "female",
+    "occupation": "accountant",
+    "living_situation": "roomshare with 2 flatmates",
+    "prior_conditions": [],
+    "medications": [
+      "Implanon"
+    ],
+    "allergies": [],
+    "context_notes": "No smoking; social alcohol. Sexually active with regular partner, last STD check 6/12 ago, unprotected SI 2 days ago. LMP 2 weeks ago. No past surgical history. No family history.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation06",
+    "age": "",
+    "sex": "",
+    "occupation": "Part-time lorry driver",
+    "living_situation": "Lives alone with 2 cats",
+    "prior_conditions": [
+      "Heart failure",
+      "?unstable angina"
+    ],
+    "medications": [
+      "furosemide",
+      "aspirin",
+      "bisoprolol",
+      "simvastatin"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Ex-smoker - a pack/day for 25 years. No alcohol. FH: father died of MI in early 60s, mother has osteoporosis.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation07",
+    "age": "",
+    "sex": "",
+    "occupation": "works in factory/manufacturing",
+    "living_situation": "lives with wife",
+    "prior_conditions": [
+      "obesity",
+      "type 2 diabetes",
+      "hypertension"
+    ],
+    "medications": [
+      "metformin",
+      "lisinopril",
+      "aspirin"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA (no known drug allergies). Smokes socially. Alcohol >14 units/week.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation08",
+    "age": "",
+    "sex": "",
+    "occupation": "Primary school teacher",
+    "living_situation": "Lives alone",
+    "prior_conditions": [
+      "Lactose intolerance"
+    ],
+    "medications": [
+      "Microgynon"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Non-smoker, no alcohol, no recreational drugs. Recent stress ++. FH: father - asthma, mother - hayfever.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation09",
+    "age": "",
+    "sex": "female",
+    "occupation": "Student in Biology",
+    "living_situation": "Lives in a flat with friends",
+    "prior_conditions": [
+      "IBS"
+    ],
+    "medications": [],
+    "allergies": [
+      "Clindamycin"
+    ],
+    "context_notes": "Non-smoker; social alcohol at weekends. Sexually active with regular partner for 2 months; no previous STD screen. LMP 2 weeks ago. No relevant family history.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation10",
+    "age": "",
+    "sex": "female",
+    "occupation": "student",
+    "living_situation": "lives in student halls",
+    "prior_conditions": [
+      "IBS"
+    ],
+    "medications": [
+      "COCP",
+      "mebeverine"
+    ],
+    "allergies": [
+      "clindamycin"
+    ],
+    "context_notes": "Non-smoker; social alcohol use. Currently sexually active with long-term partner. LMP 2 weeks ago. FH: nil.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation11",
+    "age": "",
+    "sex": "",
+    "occupation": "Works in an office",
+    "living_situation": "Lives with sister and mum",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "NKDA. Smokes socially, alcohol socially. Family history: father - colon cancer.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation12",
+    "age": "",
+    "sex": "",
+    "occupation": "software engineer",
+    "living_situation": "lives alone",
+    "prior_conditions": [
+      "asthma"
+    ],
+    "medications": [
+      "salbutamol PRN"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Nil smoking, social alcohol. FH: father - hypertension, died of bowel cancer; mother - type 2 diabetes.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation13",
+    "age": "",
+    "sex": "",
+    "occupation": "Works in IT",
+    "living_situation": "Lives with housemates",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "Wears glasses. Socially smokes and drinks alcohol. Family history: mother and sister have migraines. NKDA.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation14",
+    "age": "",
+    "sex": "",
+    "occupation": "Works in IT",
+    "living_situation": "Lives with partner",
+    "prior_conditions": [
+      "Type 2 diabetes",
+      "Hypertension"
+    ],
+    "medications": [
+      "Metformin",
+      "Lisinopril"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Father has type 2 diabetes. Ex-smoker - stopped 6 months ago. Social alcohol <14 units/week. Denies stress.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day1_consultation15",
+    "age": "",
+    "sex": "",
+    "occupation": "Cleaner / housekeeper in a hotel (recently changed jobs 4 months ago)",
+    "living_situation": "",
+    "prior_conditions": [
+      "Type 2 diabetes"
+    ],
+    "medications": [
+      "Metformin"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Family history of type 2 diabetes. Non-smoker. Minimal alcohol. Has tried E45 cream and antihistamines with minimal relief.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation01",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "One previous similar episode of left ear hearing difficulty in the past, which resolved spontaneously. Does not use cotton wool buds.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation02",
+    "age": "",
+    "sex": "male",
+    "occupation": "desk job",
+    "living_situation": "",
+    "prior_conditions": [
+      "Possible osteoarthritis (patient reports being told he has OA previously - unconfirmed)"
+    ],
+    "medications": [],
+    "allergies": [
+      "Peanuts"
+    ],
+    "context_notes": "Exercises regularly, active. No family history of rheumatological disease. PMH otherwise nil of note.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation03",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "labyrinthitis",
+      "heart burn",
+      "nasal polyps"
+    ],
+    "medications": [
+      "Rennies PRN OTC",
+      "nasal spray PRN (name unknown)"
+    ],
+    "allergies": [
+      "latex"
+    ],
+    "context_notes": "No family history of note.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation04",
+    "age": "",
+    "sex": "",
+    "occupation": "works in an office",
+    "living_situation": "lives alone, has a cat",
+    "prior_conditions": [
+      "SLE"
+    ],
+    "medications": [
+      "methotrexate"
+    ],
+    "allergies": [],
+    "context_notes": "No FH or PMHx of DVT/PEs. No recent long haul flights.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation05",
+    "age": "",
+    "sex": "male",
+    "occupation": "medical doctor, plastic surgeon",
+    "living_situation": "lives with wife",
+    "prior_conditions": [],
+    "medications": [
+      "Aspirin daily (taking on his own accord due to family history)"
+    ],
+    "allergies": [],
+    "context_notes": "Non smoker. Normal blood tests for diabetes/cholesterol when checked a few years ago. No PMH of CVA/TIA. Father had CVA - appears to have had carotid endarterectomy.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation06",
+    "age": "",
+    "sex": "",
+    "occupation": "software engineer",
+    "living_situation": "has cat at home",
+    "prior_conditions": [
+      "Anxiety"
+    ],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "No PMHx of anaphylaxis, no use of epipen in past. No family history of note.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation07",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "lives alone",
+    "prior_conditions": [
+      "Hypertension"
+    ],
+    "medications": [],
+    "allergies": [
+      "Aspirin (mild)"
+    ],
+    "context_notes": "Chronic smoker; family history of ischaemic heart disease (IHD); overweight; moderate alcohol intake. Regular medications not clarified at time of consultation (LAS to clarify).",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation08",
+    "age": "",
+    "sex": "",
+    "occupation": "Nurse",
+    "living_situation": "",
+    "prior_conditions": [
+      "Back pain - under physiotherapy, working diagnosis ?muscular/postural",
+      "Hayfever"
+    ],
+    "medications": [
+      "Cerazette"
+    ],
+    "allergies": [],
+    "context_notes": "Recent foreign travel - returned from Vietnam (present a few weeks, rural and urban tourism, trekking and cycling); took daily malaria prevention (medication name not remembered). Up to date with Hep B vaccination. Non-smoker, moderate alcohol intake, moderate physical exercise. Family history: father had MI at age 68.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation09",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "lives alone",
+    "prior_conditions": [
+      "Type 2 diabetes mellitus",
+      "Hypertension"
+    ],
+    "medications": [
+      "metformin",
+      "losartan",
+      "amlodipine"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "context_notes": "Ex-smoker; mild-moderate alcohol intake. Family history: father has 'heart disease'.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day2_consultation10",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "lives with partner",
+    "prior_conditions": [
+      "Anxiety (for 2 years)",
+      "History of headaches (less severe, frontal, in the past)"
+    ],
+    "medications": [
+      "Sertraline"
+    ],
+    "allergies": [],
+    "context_notes": "Work is stressful with late nights ongoing for a few months. Mood stable, no thoughts of self harm. Non smoker. Good exercise, reasonable diet. Has a cat. BP not previously checked. FH: mother has anxiety; no FH of migraines.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation01",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Asthma"
+    ],
+    "medications": [
+      "Salbutamol inhalers"
+    ],
+    "allergies": [
+      "Peanut allergy"
+    ],
+    "context_notes": "Had an injection as a child for a peanut allergy. Mother present during consultation, suggesting the patient may be a child.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation02",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "Recently returned from Thailand a week ago; a friend is also unwell; reports mosquito bites.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation03",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Underactive thyroid (hypothyroidism)"
+    ],
+    "medications": [
+      "Thyroxine (prescribed for hypothyroidism, but not currently taking - has not used for a while since changing practice)"
+    ],
+    "allergies": [],
+    "context_notes": "Patient recently changed practice; not been taking thyroxine for a while and does not remember when last blood tests were done.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation04",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Asthma (since childhood)",
+      "Eczema"
+    ],
+    "medications": [
+      "Salbutamol (blue) inhaler PRN (normally as required)",
+      "Clenil (brown/beclometasone) inhaler 2 puffs twice daily",
+      "Hydrocortisone (for eczema)",
+      "Cetraben (for eczema)"
+    ],
+    "allergies": [],
+    "context_notes": "Last asthma attack 3 years ago; never needed antibiotics or steroids for asthma; never hospitalised for asthma; normal peak flow 380.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation05",
+    "age": "",
+    "sex": "female",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Premature ovarian failure"
+    ],
+    "medications": [
+      "HRT"
+    ],
+    "allergies": [],
+    "context_notes": "",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation06",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Eczema"
+    ],
+    "medications": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "context_notes": "",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation07",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "asthma",
+      "eczema"
+    ],
+    "medications": [
+      "diprobase",
+      "dermol",
+      "hydrocortisone",
+      "salbutamol"
+    ],
+    "allergies": [],
+    "context_notes": "Family history of hypothyroidism. Had been using hydrocortisone and cetirizine for the rash with no improvement.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation08",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Diabetes (5-6 years)",
+      "Hypertension (5-6 years)"
+    ],
+    "medications": [
+      "metformin",
+      "lisinopril"
+    ],
+    "allergies": [],
+    "context_notes": "",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation09",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [
+      "ibuprofen",
+      "Vitamin D",
+      "iron tablets",
+      "melatonin"
+    ],
+    "allergies": [],
+    "context_notes": "Recently started boxing lessons. Family history: father has hypothyroidism; mother has diabetes, high cholesterol and high blood pressure.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day3_consultation10",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Asthma"
+    ],
+    "medications": [
+      "Lapriso (uncertain)"
+    ],
+    "allergies": [],
+    "context_notes": "Family history: father died of bowel cancer 10 years ago; family history of hypertension (HTN).",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation01",
+    "age": "",
+    "sex": "male",
+    "occupation": "",
+    "living_situation": "lives with wife at home",
+    "prior_conditions": [
+      "High cholesterol",
+      "High blood pressure (hypertension)"
+    ],
+    "medications": [],
+    "allergies": [
+      "Aspirin"
+    ],
+    "context_notes": "Longer-term history of reduced ADLs due to shortness of breath on exertion (SOBOE); previously able to walk up stairs/hills without chest discomfort.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation02",
+    "age": "",
+    "sex": "",
+    "occupation": "Lawyer",
+    "living_situation": "",
+    "prior_conditions": [
+      "Hypothyroidism"
+    ],
+    "medications": [
+      "Thyroxine"
+    ],
+    "allergies": [],
+    "context_notes": "Stressful job; recently started a new high-stress job as a lawyer working at a computer.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation03",
+    "age": "",
+    "sex": "female",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [
+      "ibuprofen"
+    ],
+    "context_notes": "C-section 2-3 weeks ago, no complications, baby well. Not on blood thinners. Family history: mother had clots in legs (history of DVT/clots).",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation04",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Childhood asthma",
+      "Hayfever"
+    ],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation05",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "NKDA documented. Father has history of stomach cancer. Patient is employed (currently unable to attend work due to symptoms).",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation06",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Renal stones"
+    ],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "No known drug allergies (NKDA). Family history: mother has migraines and hypothyroidism. Unlikely to be pregnant.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation07",
+    "age": "",
+    "sex": "male",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "No significant past medical history; no asthma. Non-smoker. No asbestos exposure. Family history: mother had lung cancer, nil else. No significant travel history.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation08",
+    "age": "",
+    "sex": "male",
+    "occupation": "started a new job 2 months ago",
+    "living_situation": "married",
+    "prior_conditions": [
+      "Hypothyroidism"
+    ],
+    "medications": [
+      "Thyroxine"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Family history: father died by suicide; mother well. No siblings.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation09",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "Asthma",
+      "Hayfever",
+      "Dust allergy",
+      "Previous asthma exacerbation aged 16"
+    ],
+    "medications": [
+      "Ventolin (salbutamol)",
+      "Clenil Modulite"
+    ],
+    "allergies": [],
+    "context_notes": "NKDA. Family history: mother has eczema, father has asthma. Had a slight cold last week with persistent cold symptoms and cough.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day4_consultation10",
+    "age": "",
+    "sex": "female",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [
+      "Amoxicillin"
+    ],
+    "context_notes": "Non-smoker. Sexually active with regular boyfriend, contraceptive implant. LMP 3.5 weeks ago. Family history: brother has Type 1 diabetes.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation01",
+    "age": "",
+    "sex": "female",
+    "occupation": "",
+    "living_situation": "lives with flatmates",
+    "prior_conditions": [],
+    "medications": [
+      "Microgynon"
+    ],
+    "allergies": [],
+    "context_notes": "No history of headaches. FH: mother has hypertension and migraines. Alcohol - few glasses of wine at weekends, non-smoker. Some stress at work recently.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation02",
+    "age": "",
+    "sex": "",
+    "occupation": "support worker",
+    "living_situation": "lives with friends",
+    "prior_conditions": [
+      "IBS"
+    ],
+    "medications": [
+      "Mebeverine 200mg TDS"
+    ],
+    "allergies": [],
+    "context_notes": "Non smoker. Drinks 1 unit/week. NKDA. No prior history of urine infections. Family history: nil.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation03",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "Lives with parents, supportive",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "No past psychiatric history/significant anxiety. Family history: mother has had depression. Drinks Fri/Sat, amount unsure but sometimes overdoes it. Smokes occasionally, no illicit drugs. Recently started a new job in a different industry.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation04",
+    "age": "",
+    "sex": "female",
+    "occupation": "Teacher",
+    "living_situation": "Lives with parents",
+    "prior_conditions": [],
+    "medications": [
+      "Implanon (contraceptive implant, inserted 1 year ago)"
+    ],
+    "allergies": [
+      "Amoxicillin"
+    ],
+    "context_notes": "Non-smoker, no alcohol, no drugs. Last foreign travel 1 year ago. LMP 2 weeks ago.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation05",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "Lives with parents",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [
+      "Amoxicillin"
+    ],
+    "context_notes": "Non smoker. No recreational drugs. Drinks 1 beer x4/week. Family history: mother had breast cancer, now in remission.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation06",
+    "age": "",
+    "sex": "female",
+    "occupation": "graphic designer",
+    "living_situation": "lives with brother and mother",
+    "prior_conditions": [],
+    "medications": [
+      "Vitamins"
+    ],
+    "allergies": [],
+    "context_notes": "Non-smoker. Drinks 1 pint a week. LMP 2 weeks ago, no regular sexual intercourse, not using contraception. No foreign travel.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation07",
+    "age": "",
+    "sex": "",
+    "occupation": "Office manager",
+    "living_situation": "Lives with partner and dog",
+    "prior_conditions": [
+      "Hypertension",
+      "Type 2 diabetes mellitus"
+    ],
+    "medications": [
+      "Lisinopril",
+      "Metformin"
+    ],
+    "allergies": [],
+    "context_notes": "Non-smoker; occasional sherry. Height 5ft 5in, weight 65kg.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation08",
+    "age": "",
+    "sex": "",
+    "occupation": "Engineer",
+    "living_situation": "Lives with partner",
+    "prior_conditions": [
+      "Asthma",
+      "Hayfever"
+    ],
+    "medications": [
+      "Salbutamol"
+    ],
+    "allergies": [],
+    "context_notes": "Non smoker. 1U alcohol every 2-3 days. Childhood asthma with hospital admissions and missed school (no ITU); stopped regular medication 3-4 years ago but still takes salbutamol every few weeks and when exercising. NKDA.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation09",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "Lives with wife",
+    "prior_conditions": [
+      "Asthma",
+      "Hayfever"
+    ],
+    "medications": [
+      "bd inhaler ? ICS",
+      "Salbutamol (not taken regularly)",
+      "Cetirizine OD"
+    ],
+    "allergies": [],
+    "context_notes": "Non smoker, occasional alcohol. Recent holiday in the States (Yosemite) before onset of symptoms.",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation10",
+    "age": "",
+    "sex": "female",
+    "occupation": "Works from home",
+    "living_situation": "",
+    "prior_conditions": [],
+    "medications": [
+      "Mercilon"
+    ],
+    "allergies": [],
+    "context_notes": "Non smoker. No illicit drugs, 3 beers/week. BP last checked 1 year ago was normal. Family history: mother has migraine. Has had some generalised mild headaches before (not severe, no associated symptoms/altered vision).",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation11",
+    "age": "",
+    "sex": "",
+    "occupation": "",
+    "living_situation": "",
+    "prior_conditions": [
+      "LASIK (laser eye surgery)",
+      "? kidney stones"
+    ],
+    "medications": [
+      "Vitamin D",
+      "Melatonin",
+      "Ibuprofen",
+      "Xanax (occasionally)"
+    ],
+    "allergies": [],
+    "context_notes": "Training for a marathon, currently running 7-8 miles a few times a week and attends gym a few times a week. Previous ice hockey injury with bruising afterwards. Social history notes occasional cannabis ('occ joint').",
+    "source": "note_extraction"
+  },
+  {
+    "consultation_id": "day5_consultation12",
+    "age": "",
+    "sex": "female",
+    "occupation": "Designer",
+    "living_situation": "Lives with partner",
+    "prior_conditions": [],
+    "medications": [],
+    "allergies": [],
+    "context_notes": "No headaches in the past. Family history: mother has hypertension. No change in diet/lifestyle/increased stress reported.",
+    "source": "note_extraction"
+  }
+]

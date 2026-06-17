@@ -1,0 +1,277 @@
+{
+  "consultation_id": "day3_consultation03",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Patient: Peter Peterson, 35M, lawyer (recently changed law firm)\n\nIdentity/admin: Name & email confirmed; secure/confidential location confirmed (DOB not given).\n\nPC: Low mood, low energy, reduced appetite\n\nHPC:\n- Feeling down / low mood, \"out of place\", not feeling right; felt he needed to call for help. Started long, long ago\n- Low energy / out of energy. Wife has complained re: reduced nightly activities\n- Reluctant to label mood as depressed\n- Appetite loss ~3.5 months (onset around changing law firm); tries to eat but doesn't want to; not eating very much\n- Weight loss ~1 stone over ~6 months - started before the appetite loss, over a longer period\n- Nausea intermittent (\"now and again\"); no vomiting; no specific food trigger; no acid reflux\n- Bowels: ok - no diarrhoea, no constipation, no blood, no mucus; stool reduced (in keeping with reduced intake)\n- Shortness of breath: NOT short of breath on walking - can walk ~1 mile without shortness of breath. Episodes specifically in the lift: feels cannot breathe + palpitations (own heartbeat); no chest pain with it; not particularly closed spaces; no cough. Caveat: not been walking lately (not feeling well enough to walk), so exertional shortness of breath hard to gauge\n- Headaches + nausea at work intermittently; able to do work; likes work; home life ok\n\nPMH: Hypothyroidism (underactive thyroid) - confirmed on prior record\n\nDH: Thyroxine - took before; STOPPED taking ~3 months ago (since changing law firm); not currently taking. Confirmed on prior record.\n\nAllergies: None recorded (per prior record).\n\nInvestigations: No recent blood test - unable to recall when last done.\n\nImpression:\n- Low mood + fatigue + appetite/weight loss + episodic palpitations of unclear cause; clinical picture unclear\n- Key reversible factor: untreated hypothyroidism (thyroxine discontinued ~3/12) - symptoms may relate to undertreated thyroid disease vs mood disorder (?depression). Clinician note: palpitations atypical for hypothyroidism.\n\nPlan:\n- General blood panel including TFTs (relevant given stopped thyroxine)\n- Patient to phone support (0300 number in app) to arrange bloods; results by text -> book follow-up\n- Physical examination if bloods unremarkable - not urgently warranted at this stage\n- Safety-net: chest pain / palpitations -> accident and emergency (medical emergency); change in bowel habit or vomiting -> contact us; if feeling poorly, do not wait for results - get in touch",
+  "critical_coverage": [
+    {
+      "item": "Low appetite",
+      "covered": true,
+      "evidence": "Appetite loss ~3.5 months"
+    },
+    {
+      "item": "*and energy",
+      "covered": true,
+      "evidence": "Low energy / out of energy"
+    },
+    {
+      "item": "Feeling down",
+      "covered": true,
+      "evidence": "Feeling down / low mood, \"out of place\""
+    },
+    {
+      "item": "*started long long ago",
+      "covered": true,
+      "evidence": "Started long, long ago"
+    },
+    {
+      "item": "*wife complained",
+      "covered": true,
+      "evidence": "Wife has complained re: reduced nightly activities"
+    },
+    {
+      "item": "**about nightly activities",
+      "covered": true,
+      "evidence": "Wife has complained re: reduced nightly activities"
+    },
+    {
+      "item": "*feeling low",
+      "covered": true,
+      "evidence": "Feeling down / low mood"
+    },
+    {
+      "item": "Doesnt want to say depressed",
+      "covered": true,
+      "evidence": "Reluctant to label mood as depressed"
+    },
+    {
+      "item": "Short of breath",
+      "covered": true,
+      "evidence": "Shortness of breath: NOT short of breath on walking"
+    },
+    {
+      "item": "Out of energy",
+      "covered": true,
+      "evidence": "Low energy / out of energy"
+    },
+    {
+      "item": "Work ok",
+      "covered": true,
+      "evidence": "able to do work; likes work"
+    },
+    {
+      "item": "*sometimes feels nauseated at work",
+      "covered": true,
+      "evidence": "Headaches + nausea at work intermittently"
+    },
+    {
+      "item": "Home life ok",
+      "covered": true,
+      "evidence": "home life ok"
+    },
+    {
+      "item": "*not eating very much",
+      "covered": true,
+      "evidence": "not eating very much"
+    },
+    {
+      "item": "Lost weight",
+      "covered": true,
+      "evidence": "Weight loss ~1 stone over ~6 months"
+    },
+    {
+      "item": "*over a long period",
+      "covered": true,
+      "evidence": "over a longer period"
+    },
+    {
+      "item": "*started before the low appetite",
+      "covered": true,
+      "evidence": "started before the appetite loss"
+    },
+    {
+      "item": "*about 6 months",
+      "covered": true,
+      "evidence": "~1 stone over ~6 months"
+    },
+    {
+      "item": "*about 1 stone of weight",
+      "covered": true,
+      "evidence": "~1 stone over ~6 months"
+    },
+    {
+      "item": "Loss of appetite",
+      "covered": true,
+      "evidence": "Appetite loss ~3.5 months"
+    },
+    {
+      "item": "*when changed law firm",
+      "covered": true,
+      "evidence": "onset around changing law firm"
+    },
+    {
+      "item": "*started 3.5 months ago",
+      "covered": true,
+      "evidence": "Appetite loss ~3.5 months"
+    },
+    {
+      "item": "Nausea",
+      "covered": true,
+      "evidence": "Nausea intermittent (\"now and again\")"
+    },
+    {
+      "item": "*now and again",
+      "covered": true,
+      "evidence": "Nausea intermittent (\"now and again\")"
+    },
+    {
+      "item": "*tries to eat but doesnt want to",
+      "covered": true,
+      "evidence": "tries to eat but doesn't want to"
+    },
+    {
+      "item": "*no vomiting",
+      "covered": true,
+      "evidence": "no vomiting"
+    },
+    {
+      "item": "*no particular food that triggers it",
+      "covered": true,
+      "evidence": "no specific food trigger"
+    },
+    {
+      "item": "*no acid reflux",
+      "covered": true,
+      "evidence": "no acid reflux"
+    },
+    {
+      "item": "Bowels ok",
+      "covered": true,
+      "evidence": "Bowels: ok"
+    },
+    {
+      "item": "*no diarrhoea",
+      "covered": true,
+      "evidence": "no diarrhoea"
+    },
+    {
+      "item": "*no constipation",
+      "covered": true,
+      "evidence": "no constipation"
+    },
+    {
+      "item": "*no blood",
+      "covered": true,
+      "evidence": "no blood"
+    },
+    {
+      "item": "*no mucous",
+      "covered": true,
+      "evidence": "no mucus"
+    },
+    {
+      "item": "SOB",
+      "covered": true,
+      "evidence": "Shortness of breath: NOT short of breath on walking"
+    },
+    {
+      "item": "*no cough",
+      "covered": true,
+      "evidence": "no cough"
+    },
+    {
+      "item": "*in lift",
+      "covered": true,
+      "evidence": "Episodes specifically in the lift"
+    },
+    {
+      "item": "**feels cant breathe",
+      "covered": true,
+      "evidence": "feels cannot breathe"
+    },
+    {
+      "item": "***and heart starts beating/palpitation",
+      "covered": true,
+      "evidence": "palpitations (own heartbeat)"
+    },
+    {
+      "item": "***no cp with it",
+      "covered": true,
+      "evidence": "no chest pain with it"
+    },
+    {
+      "item": "**happens specifically in lift",
+      "covered": true,
+      "evidence": "Episodes specifically in the lift"
+    },
+    {
+      "item": "**not particularly closed spaces",
+      "covered": true,
+      "evidence": "not particularly closed spaces"
+    },
+    {
+      "item": "*not SOB on walking",
+      "covered": true,
+      "evidence": "NOT short of breath on walking"
+    },
+    {
+      "item": "*can walk 1 mile without sob",
+      "covered": true,
+      "evidence": "can walk ~1 mile without shortness of breath"
+    },
+    {
+      "item": "hypothyroidism",
+      "covered": true,
+      "evidence": "PMH: Hypothyroidism (underactive thyroid)"
+    },
+    {
+      "item": "*took thyroxine before",
+      "covered": true,
+      "evidence": "Thyroxine - took before"
+    },
+    {
+      "item": "**no longer taking",
+      "covered": true,
+      "evidence": "not currently taking"
+    },
+    {
+      "item": "*no recent blood test",
+      "covered": true,
+      "evidence": "No recent blood test - unable to recall when last done"
+    },
+    {
+      "item": "took thyroxine",
+      "covered": true,
+      "evidence": "Thyroxine - took before"
+    },
+    {
+      "item": "*stopped on changing law firm",
+      "covered": true,
+      "evidence": "STOPPED taking ~3 months ago (since changing law firm)"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Known hypothyroid patient has self-discontinued thyroxine ~3 months ago - risk of untreated/undertreated hypothyroidism; addressed via TFT bloods and follow-up.",
+    "No allergies recorded and no current medications (thyroxine stopped) - no allergy/interaction concern with proposed blood tests."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    },
+    {
+      "term": "TFTs",
+      "standard": "thyroid function tests"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 49 critical items are transcript-supported and now woven into the note (including wife's complaint re: nightly activities, no constipation, and the not-closed-spaces detail). Patient record confirmed hypothyroidism and thyroxine cessation; the key safety flag is a known hypothyroid patient who has stopped thyroxine, with no allergies recorded.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

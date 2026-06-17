@@ -1,0 +1,59 @@
+{
+  "cid": "day1_consultation04",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:05:00.620226+00:00",
+  "note": {
+    "presenting_complaint": "Feeling generally unwell for 4 days \u2014 sore throat, runny nose, and cough",
+    "history_of_presenting_complaint": "Alex, male, presents with 4/7 hx of viral-type illness, likely acquired from sneezing colleague at work. Initially sore throat (painful to swallow for ~1/7, now improving) and clear rhinorrhoea with significant nasal congestion. Dry cough started yesterday (~day 3-4), constant throughout day. Initial fever now settling. Night sweats present, disrupting sleep. SOB on exertion (unable to attend gym) but no dyspnoea at rest \u2014 has been able to continue working. Intermittent generalised headaches, myalgia/arthralgia onset ~2/7 ago. Self-medicating with regular paracetamol and ibuprofen with some benefit. Slightly reduced appetite; drinking slightly more fluid than usual.",
+    "associated_symptoms": [
+      "Dry cough \u2014 constant, onset yesterday",
+      "Nasal congestion \u2014 clear rhinorrhoea",
+      "Night sweats",
+      "Fever \u2014 initial, now settling",
+      "SOB on exertion, no SOB at rest",
+      "Intermittent generalised headache",
+      "Myalgia and arthralgia \u2014 past 2 days",
+      "Slightly reduced appetite",
+      "Increased fluid intake",
+      "No chest pain",
+      "No ear pain or discharge",
+      "No nausea or vomiting",
+      "Bowels normal",
+      "Urine normal",
+      "No rash",
+      "No visual disturbance"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Paracetamol (OTC, for fever/analgesia)",
+      "Ibuprofen (OTC, for fever/analgesia)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Grandmother \u2014 type 2 diabetes mellitus",
+      "Great-grandfather \u2014 eczema"
+    ],
+    "social_history": {
+      "smoking": "Occasional cigars at company social events; not a regular smoker",
+      "alcohol": "Occasional, social drinker; not a heavy drinker",
+      "occupation": "Accountant; currently busy end-of-year period; managing to attend work",
+      "living_situation": "Lives alone",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Viral upper respiratory tract infection",
+      "?Early influenza"
+    ],
+    "management_plan": [
+      "Reassurance \u2014 likely self-limiting viral illness, expected to resolve over 7\u201310 days",
+      "Advise 1\u20132 days off work to rest",
+      "Encourage good fluid intake",
+      "Continue regular paracetamol and ibuprofen as needed",
+      "Review if no improvement by next week"
+    ],
+    "safety_netting": "Advised to contact the surgery sooner if high fever returns, breathlessness worsens or becomes present at rest, or chest pain develops. To call for an earlier appointment if concerned.",
+    "narrative_note": "Alex, male, 4/7 hx of viral illness. Likely contact source: sneezing colleague. Sore throat (painful swallow x ~1/7, now improving) + clear rhinorrhoea with nasal congestion. Dry cough onset yesterday \u2014 constant. Night sweats disrupting sleep. Fever initially, now settling on regular paracetamol + ibuprofen OTC. SOB on exertion (can't gym), OK at rest. Intermittent generalised headache. Myalgia/arthralgia x 2/7. Slightly reduced appetite, increased fluid intake. No chest pain, no ear Sx, no N&V, no rash, no visual Sx. Bowels/urine normal. PMH: nil. DH: paracetamol + ibuprofen OTC. Allergies: none. FH: GM T2DM; great-grandfather eczema. SH: lives alone; accountant; occasional social cigars; occasional social alcohol. O/E: not examined (telephone). Impression: viral URTI / early influenza. Plan: rest, 1-2/7 off work, push fluids, continue regular analgesia/antipyretics. Safety-net: return sooner if high fever, worsening SOB or chest pain; review if not improving by next week."
+  }
+}

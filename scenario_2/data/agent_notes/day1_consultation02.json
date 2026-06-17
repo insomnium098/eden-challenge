@@ -1,0 +1,210 @@
+{
+  "consultation_id": "day1_consultation02",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "**Presenting complaint:** Itchy, sore, red skin x4 days \u2014 wants quick resolution.\n\n**HPC:**\n- 4/7 hx itchy, sore, red skin. Severe itch \u2014 disturbing sleep; disturbing work/concentration in meetings.\n- Distribution: chest, hands, antecubital (inside elbows), arms. NOT face, NOT legs.\n- Skin dry/cracked in parts. No bleeding, no discharge/pus.\n- Taking regular daily showers to ease itching.\n- More itchy and more widespread than previous eczema (which was arms only; not normally on chest).\n- No fever. No cough, no DIB. Bowels normal, PU normal. No other systemic sx.\n- No identified trigger \u2014 no change in clothing/shower gel/soap; no known contacts. Unsure of cause. (Notes discomfort discussing \u2014 feels it's an intimate issue.)\n- Self-treatment: OTC steroid cream (name unknown) bought yesterday at pharmacy \u2014 no benefit. Previous eczema cream + shower wash \u2014 helped before, retried but ineffective now. Antihistamines tried recently \u2014 not helped.\n- ICE: wonders if eczema; wants something to fix it quickly.\n\n**PMH:** Eczema. Asthma (past, not anymore).\n**DH:** Nil regular. **Allergies:** NKDA.\n**SH:** Age 31. Project manager, pharmaceutical company (several yrs). Lives with flatmates (saving money). Non-smoker. Alcohol \u2014 few beers/week (less than when younger). Enjoys hiking \u2014 unable last weekend due to symptoms.\n\n*(Note: planned examination not completed \u2014 remote consultation with poor connection; impression based on history.)*\n\n**Impression:** Likely eczema flare \u2014 more widespread (chest, hands, antecubital) and more pruritic than prior episodes.\n\n**Plan:**\n1. Prescribe stronger topical corticosteroid.\n2. Prescribe emollient \u2014 use in bath/shower + as regular moisturiser.\n3. Trial fexofenadine (stronger antihistamine; prior OTC antihistamines unhelpful).\n4. Regular steroid + emollient for 7\u201310 days, then review.\n5. Trigger diary \u2014 clothing, soaps, shower gels.\n6. Safety-net: review in ~1 week if not improving.",
+  "critical_coverage": [
+    {
+      "item": "sore skin",
+      "covered": true,
+      "evidence": "itchy, sore, red skin"
+    },
+    {
+      "item": "*red",
+      "covered": true,
+      "evidence": "itchy, sore, red skin"
+    },
+    {
+      "item": "*itchy",
+      "covered": true,
+      "evidence": "itchy, sore, red skin"
+    },
+    {
+      "item": "*few days",
+      "covered": true,
+      "evidence": "4/7 hx"
+    },
+    {
+      "item": "** 4 days",
+      "covered": true,
+      "evidence": "Itchy, sore, red skin x4 days"
+    },
+    {
+      "item": "*wants something to fix it quickly",
+      "covered": true,
+      "evidence": "wants quick resolution; wants something to fix it quickly"
+    },
+    {
+      "item": "*chest",
+      "covered": true,
+      "evidence": "Distribution: chest"
+    },
+    {
+      "item": "*arms",
+      "covered": true,
+      "evidence": "antecubital (inside elbows), arms"
+    },
+    {
+      "item": "*hands",
+      "covered": true,
+      "evidence": "chest, hands"
+    },
+    {
+      "item": "*itching lots",
+      "covered": true,
+      "evidence": "Severe itch"
+    },
+    {
+      "item": "**distrubing sleep",
+      "covered": true,
+      "evidence": "disturbing sleep"
+    },
+    {
+      "item": "Previously had eczema",
+      "covered": true,
+      "evidence": "previous eczema (which was arms only)"
+    },
+    {
+      "item": "*given cream",
+      "covered": true,
+      "evidence": "Previous eczema cream + shower wash"
+    },
+    {
+      "item": "*shower wash too",
+      "covered": true,
+      "evidence": "Previous eczema cream + shower wash"
+    },
+    {
+      "item": "**that helped previously",
+      "covered": true,
+      "evidence": "helped before"
+    },
+    {
+      "item": "**tried that again but not helping",
+      "covered": true,
+      "evidence": "retried but ineffective now"
+    },
+    {
+      "item": "Bought steroid cream",
+      "covered": true,
+      "evidence": "OTC steroid cream (name unknown) bought yesterday at pharmacy"
+    },
+    {
+      "item": "*yesterday in pharmacy",
+      "covered": true,
+      "evidence": "bought yesterday at pharmacy"
+    },
+    {
+      "item": "*not helped",
+      "covered": true,
+      "evidence": "no benefit"
+    },
+    {
+      "item": "More itchy than eczema",
+      "covered": true,
+      "evidence": "More itchy and more widespread than previous eczema"
+    },
+    {
+      "item": "Eczema not normally affecting his chest",
+      "covered": true,
+      "evidence": "not normally on chest"
+    },
+    {
+      "item": "Having to take regular showers to ease itching",
+      "covered": true,
+      "evidence": "Taking regular daily showers to ease itching"
+    },
+    {
+      "item": "No bleeding",
+      "covered": true,
+      "evidence": "No bleeding, no discharge/pus"
+    },
+    {
+      "item": "No discharge",
+      "covered": true,
+      "evidence": "No bleeding, no discharge/pus"
+    },
+    {
+      "item": "Cracked skin",
+      "covered": true,
+      "evidence": "Skin dry/cracked in parts"
+    },
+    {
+      "item": "No known trigger",
+      "covered": true,
+      "evidence": "No identified trigger"
+    },
+    {
+      "item": "*no change in clothes",
+      "covered": true,
+      "evidence": "no change in clothing/shower gel/soap"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "No fever"
+    },
+    {
+      "item": "Unsure what is causing it",
+      "covered": true,
+      "evidence": "Unsure of cause"
+    },
+    {
+      "item": "*eczema before was just arms",
+      "covered": true,
+      "evidence": "previous eczema (which was arms only)"
+    },
+    {
+      "item": "Eczema",
+      "covered": true,
+      "evidence": "PMH: Eczema"
+    },
+    {
+      "item": "Asthma",
+      "covered": true,
+      "evidence": "Asthma (past, not anymore)"
+    },
+    {
+      "item": "*in past, not anymore",
+      "covered": true,
+      "evidence": "Asthma (past, not anymore)"
+    },
+    {
+      "item": "nil",
+      "covered": true,
+      "evidence": "DH: Nil regular"
+    },
+    {
+      "item": "NKDA",
+      "covered": true,
+      "evidence": "Allergies: NKDA"
+    },
+    {
+      "item": "non smoker",
+      "covered": true,
+      "evidence": "Non-smoker"
+    },
+    {
+      "item": "few beers in a week",
+      "covered": true,
+      "evidence": "few beers/week"
+    },
+    {
+      "item": "tried antihistamines before",
+      "covered": true,
+      "evidence": "Antihistamines tried recently"
+    },
+    {
+      "item": "*not helped",
+      "covered": true,
+      "evidence": "Antihistamines tried recently \u2014 not helped"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [],
+  "summary": "Checklist validation confirmed all 39 critical items are supported by the transcript and covered in the note; \"wants something quickly\" was made explicit. Patient record corroborated NKDA and no regular medications, so the prescribed topical steroid, emollient and fexofenadine raise no allergy/interaction concerns \u2014 no safety flags.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

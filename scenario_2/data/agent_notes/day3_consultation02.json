@@ -1,0 +1,218 @@
+{
+  "consultation_id": "day3_consultation02",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Pt: John Doe, DOB 21-12-1986. ID, address & confidential/secure location confirmed. Remote (Babylon) consultation.\n\nS (HPC): Severe headache x4/7; headache started first, fever came on afterwards. Feels hot/feverish - temperature not measured. Reports feeling hot and cold; no shivering/rigors. Generalised aching muscles, not particularly in neck, \"all over\". Taken paracetamol + ibuprofen - not helping headache. No photophobia. No vomiting. No cough. No cold/coryza. No earache. No paraesthesia (face/arms/legs). No muscle weakness (able to hold a cup). Rash: red, itchy, all over body, not localised, blanching (fades on glass test). No bleeding/blood spots.\n\nPMH: No medical conditions. No surgical complaints.\n\nSH: Returned from Thailand ~1 week ago; multiple mosquito bites from travelling; a friend has also been unwell.\n\nDH: No regular medications. No known drug allergies. (EHR confirms no prior conditions, meds or allergies on file.)\n\nO: Unable to examine - remote consultation.\n\nA: Febrile illness post-travel (Thailand) with headache + blanching rash + generalised myalgia. DDx: malaria, dengue (no bleeding/blood spots currently), other viral illness. Meningitis considered but no photophobia, no neck stiffness, blanching rash -> lower likelihood; cannot exclude early stages.\n\nP: Urgent face-to-face examination today (within next few hours) at hub - urgent notes written. Likely bloods + full examination; possible onward hospital referral pending assessment. Safety-net: if no hub slot, attend A&E.",
+  "critical_coverage": [
+    {
+      "item": "Headache",
+      "covered": true,
+      "evidence": "Severe headache x4/7"
+    },
+    {
+      "item": "*bad/severe",
+      "covered": true,
+      "evidence": "Severe headache"
+    },
+    {
+      "item": "*4 days",
+      "covered": true,
+      "evidence": "headache x4/7"
+    },
+    {
+      "item": "*started first",
+      "covered": true,
+      "evidence": "headache started first, fever came on afterwards"
+    },
+    {
+      "item": "Fever",
+      "covered": true,
+      "evidence": "Feels hot/feverish"
+    },
+    {
+      "item": "*feeling hot",
+      "covered": true,
+      "evidence": "Feels hot/feverish"
+    },
+    {
+      "item": "*started after headache",
+      "covered": true,
+      "evidence": "fever came on afterwards"
+    },
+    {
+      "item": "Taken paracetamol",
+      "covered": true,
+      "evidence": "Taken paracetamol + ibuprofen"
+    },
+    {
+      "item": "*and ibuprofen",
+      "covered": true,
+      "evidence": "Taken paracetamol + ibuprofen"
+    },
+    {
+      "item": "**not helped headache",
+      "covered": true,
+      "evidence": "not helping headache"
+    },
+    {
+      "item": "Not light sensitive",
+      "covered": true,
+      "evidence": "No photophobia"
+    },
+    {
+      "item": "AChey muscles",
+      "covered": true,
+      "evidence": "Generalised aching muscles"
+    },
+    {
+      "item": "*not particularly in neck",
+      "covered": true,
+      "evidence": "not particularly in neck, \"all over\""
+    },
+    {
+      "item": "No vomiting",
+      "covered": true,
+      "evidence": "No vomiting"
+    },
+    {
+      "item": "No cough",
+      "covered": true,
+      "evidence": "No cough"
+    },
+    {
+      "item": "No cold",
+      "covered": true,
+      "evidence": "No cold/coryza"
+    },
+    {
+      "item": "No earache",
+      "covered": true,
+      "evidence": "No earache"
+    },
+    {
+      "item": "No pins & needles",
+      "covered": true,
+      "evidence": "No paraesthesia (face/arms/legs)"
+    },
+    {
+      "item": "No muscle weakness",
+      "covered": true,
+      "evidence": "No muscle weakness (able to hold a cup)"
+    },
+    {
+      "item": "Feels hot",
+      "covered": true,
+      "evidence": "Reports feeling hot and cold"
+    },
+    {
+      "item": "*and cold",
+      "covered": true,
+      "evidence": "feeling hot and cold"
+    },
+    {
+      "item": "No shivering",
+      "covered": true,
+      "evidence": "no shivering/rigors"
+    },
+    {
+      "item": "No medical conditions",
+      "covered": true,
+      "evidence": "No medical conditions"
+    },
+    {
+      "item": "No surgical complaints",
+      "covered": true,
+      "evidence": "No surgical complaints"
+    },
+    {
+      "item": "Been away to thailand",
+      "covered": true,
+      "evidence": "Returned from Thailand ~1 week ago"
+    },
+    {
+      "item": "*1 week ago",
+      "covered": true,
+      "evidence": "Returned from Thailand ~1 week ago"
+    },
+    {
+      "item": "*mosquito bites",
+      "covered": true,
+      "evidence": "multiple mosquito bites from travelling"
+    },
+    {
+      "item": "*friend was unwell",
+      "covered": true,
+      "evidence": "a friend has also been unwell"
+    },
+    {
+      "item": "No regular medications",
+      "covered": true,
+      "evidence": "No regular medications"
+    },
+    {
+      "item": "No allergies",
+      "covered": true,
+      "evidence": "No known drug allergies"
+    },
+    {
+      "item": "No bleeding",
+      "covered": true,
+      "evidence": "No bleeding/blood spots"
+    },
+    {
+      "item": "Rash",
+      "covered": true,
+      "evidence": "Rash: red, itchy, all over body"
+    },
+    {
+      "item": "*all over body",
+      "covered": true,
+      "evidence": "all over body"
+    },
+    {
+      "item": "*not localised",
+      "covered": true,
+      "evidence": "not localised"
+    },
+    {
+      "item": "*red",
+      "covered": true,
+      "evidence": "Rash: red"
+    },
+    {
+      "item": "*itchy",
+      "covered": true,
+      "evidence": "itchy"
+    },
+    {
+      "item": "*fades on putting glass on it",
+      "covered": true,
+      "evidence": "blanching (fades on glass test)"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "N&V",
+      "standard": "nausea and vomiting"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "All 37 critical checklist items were supported by the transcript and are covered in the note; no gaps. Patient record confirmed no prior conditions, medications, or allergies and corroborated the Thailand travel/mosquito bites/unwell friend context. No prescription issued and patient is on no regular meds with NKDA, so no safety flags; appropriate urgent escalation for a febrile returning traveller (malaria/dengue must be excluded).",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "consultation_id": "day3_consultation07",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "S (HPC): 35yo. Skin problem - sore + red over past few days. Distribution: all over chest, hands, arms, esp inside of elbows (worst area). Very itchy + dry all over body. Some areas cracked. No weeping. Easily scratches but no scratch marks. No thickened/lichenified skin, no darkened areas.\nKnown eczema - feels worse than usual over last few days.\nEczema management to date: usual emollients Diprobase cream + showers with Dermol - using daily, no change in usage. Steroid creams used in past and currently (OTC hydrocortisone) - not helping. Not currently on antihistamines - tried OTC (cetirizine) previously, did not help.\nOtherwise feeling well in self. No fever. No joint pain.\n\nPMH: asthma, eczema. Asthma - salbutamol (blue) inhaler as required only, uses only in flare, breathing all ok.\nRegular meds: Diprobase, Dermol, hydrocortisone, salbutamol.\nFHx: mother - hypothyroidism + migraine.\nAllergies: NKDA.\n\nO: Remote/telephone consultation - findings by patient report only (no direct examination). Picture of widespread/extensive eczema flare.\n\nA: Flare of widespread (atopic) eczema. No signs of secondary infection reported (no weeping). Inadequate response to OTC hydrocortisone.\n\nP:\n- Antihistamine: Fexofenadine.\n- Step up topical steroid: Betnovate (betamethasone valerate) - apply twice daily for 2 weeks; fingertip-unit application advice given.\n- Stop OTC hydrocortisone to avoid duplicate topical steroid.\n- Continue emollients (Dermol soap + Diprobase) throughout.\n- Safety net: contact if no improvement in 2 weeks, sooner if worsening, or if any adverse/allergic reaction.\n- Prescription sent to Boots pharmacy.",
+  "critical_coverage": [
+    {
+      "item": "SKin problem",
+      "covered": true,
+      "evidence": "Skin problem - sore + red over past few days"
+    },
+    {
+      "item": "*few days",
+      "covered": true,
+      "evidence": "sore + red over past few days"
+    },
+    {
+      "item": "*sore",
+      "covered": true,
+      "evidence": "sore + red"
+    },
+    {
+      "item": "*red",
+      "covered": true,
+      "evidence": "sore + red"
+    },
+    {
+      "item": "*all over chest",
+      "covered": true,
+      "evidence": "all over chest, hands, arms"
+    },
+    {
+      "item": "*hands",
+      "covered": true,
+      "evidence": "chest, hands, arms"
+    },
+    {
+      "item": "*arms",
+      "covered": true,
+      "evidence": "chest, hands, arms"
+    },
+    {
+      "item": "*especially inside of elbows",
+      "covered": true,
+      "evidence": "esp inside of elbows"
+    },
+    {
+      "item": "**worst area",
+      "covered": true,
+      "evidence": "esp inside of elbows (worst area)"
+    },
+    {
+      "item": "*itchy",
+      "covered": true,
+      "evidence": "Very itchy + dry all over body"
+    },
+    {
+      "item": "*dry",
+      "covered": true,
+      "evidence": "Very itchy + dry all over body"
+    },
+    {
+      "item": "*had eczema in past",
+      "covered": true,
+      "evidence": "Known eczema"
+    },
+    {
+      "item": "**feels worse than usual last few days",
+      "covered": true,
+      "evidence": "feels worse than usual over last few days"
+    },
+    {
+      "item": "*no weeping",
+      "covered": true,
+      "evidence": "No weeping"
+    },
+    {
+      "item": "*cracks",
+      "covered": true,
+      "evidence": "Some areas cracked"
+    },
+    {
+      "item": "*no scratch marks",
+      "covered": true,
+      "evidence": "Easily scratches but no scratch marks"
+    },
+    {
+      "item": "**does scratch",
+      "covered": true,
+      "evidence": "Easily scratches but no scratch marks"
+    },
+    {
+      "item": "*no thickened areas",
+      "covered": true,
+      "evidence": "No thickened/lichenified skin"
+    },
+    {
+      "item": "*no darkened areas",
+      "covered": true,
+      "evidence": "no darkened areas"
+    },
+    {
+      "item": "Has Eczema",
+      "covered": true,
+      "evidence": "Known eczema"
+    },
+    {
+      "item": "*usually uses diprobase cream",
+      "covered": true,
+      "evidence": "usual emollients Diprobase cream"
+    },
+    {
+      "item": "*showers with dermol",
+      "covered": true,
+      "evidence": "showers with Dermol"
+    },
+    {
+      "item": "**using them daily",
+      "covered": true,
+      "evidence": "using daily, no change in usage"
+    },
+    {
+      "item": "**no change in usage",
+      "covered": true,
+      "evidence": "using daily, no change in usage"
+    },
+    {
+      "item": "*have used steroid creams",
+      "covered": true,
+      "evidence": "Steroid creams used in past and currently"
+    },
+    {
+      "item": "**in past",
+      "covered": true,
+      "evidence": "Steroid creams used in past and currently"
+    },
+    {
+      "item": "**and now too but not helping",
+      "covered": true,
+      "evidence": "currently (OTC hydrocortisone) - not helping"
+    },
+    {
+      "item": "**hydrocortisone",
+      "covered": true,
+      "evidence": "OTC hydrocortisone"
+    },
+    {
+      "item": "*not using antihistamines",
+      "covered": true,
+      "evidence": "Not currently on antihistamines"
+    },
+    {
+      "item": "**tried otc ones",
+      "covered": true,
+      "evidence": "tried OTC (cetirizine) previously"
+    },
+    {
+      "item": "***but not helped",
+      "covered": true,
+      "evidence": "tried OTC (cetirizine) previously, did not help"
+    },
+    {
+      "item": "Otherwise feeling well",
+      "covered": true,
+      "evidence": "Otherwise feeling well in self"
+    },
+    {
+      "item": "no fever",
+      "covered": true,
+      "evidence": "No fever"
+    },
+    {
+      "item": "no joint pain",
+      "covered": true,
+      "evidence": "No joint pain"
+    },
+    {
+      "item": "NKDA",
+      "covered": true,
+      "evidence": "Allergies: NKDA"
+    },
+    {
+      "item": "salbutamol inhaler",
+      "covered": true,
+      "evidence": "salbutamol (blue) inhaler"
+    },
+    {
+      "item": "asthma",
+      "covered": true,
+      "evidence": "PMH: asthma"
+    },
+    {
+      "item": "*uses salbutamol inhaler prn",
+      "covered": true,
+      "evidence": "salbutamol (blue) inhaler as required only, uses only in flare"
+    },
+    {
+      "item": "*breathing all ok",
+      "covered": true,
+      "evidence": "breathing all ok"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Patient stepping up from OTC hydrocortisone to Betnovate (betamethasone valerate) - advise stopping hydrocortisone to avoid duplicate topical corticosteroid use.",
+    "NKDA confirmed in transcript and record - no allergy conflict with Fexofenadine or Betnovate."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "BD",
+      "standard": "twice daily"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 39 critical items are supported by the transcript and now woven into the note, with no gaps. The patient record corroborated NKDA, asthma, and current meds; cross-referencing the plan flagged that the patient is being stepped up from OTC hydrocortisone to Betnovate, so advised stopping the hydrocortisone to avoid duplicate topical steroids.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

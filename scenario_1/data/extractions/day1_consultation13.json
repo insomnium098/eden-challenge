@@ -1,0 +1,64 @@
+{
+  "cid": "day1_consultation13",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:10:17.577502+00:00",
+  "note": {
+    "presenting_complaint": "Headache for ~3 days, mainly around right eye",
+    "history_of_presenting_complaint": "26F presenting with ~3/7 history of progressive headache. Onset gradual during working day, worsening by end of shift and further overnight. Located all over head but predominantly around R eye. Character dull, intermittently sharper. Severity 8/10. Comes and goes but persistent throughout. Photopsia (shooting lights) noted at onset; now significant photophobia. Associated nausea, no vomiting. Difficulty concentrating \u2014 has taken 2 days off work. Has been self-medicating with ibuprofen ~3 tablets/day (likely underdosed) with no benefit; usually ibuprofen resolves her headaches in 1\u20132 days. No previous migraine history but FH significant.",
+    "associated_symptoms": [
+      "Photophobia \u2014 painful to look at bright lights",
+      "Photopsia at onset (shooting lights)",
+      "Nausea \u2014 no vomiting",
+      "Difficulty concentrating / cognitive blunting",
+      "No loss of vision or blurred vision",
+      "No neck pain or neck stiffness",
+      "No speech difficulties",
+      "No focal limb weakness",
+      "No fever or temperature",
+      "No rash",
+      "No recent head injury"
+    ],
+    "past_medical_history": [
+      "Generally fit and well",
+      "Previous episodic headaches \u2014 previously responded to ibuprofen",
+      "Wears glasses since age 5 \u2014 no recent eye test",
+      "No history of migraine"
+    ],
+    "medications": [
+      "Ibuprofen \u2014 OTC, self-medicating, ~3 tablets/day (underdosed)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Mother: frequent migraines, often severe, triggered by seasonal changes",
+      "Sister: migraines \u2014 now infrequent and well-controlled"
+    ],
+    "social_history": {
+      "smoking": "Social smoker",
+      "alcohol": "Drinks alcohol \u2014 more than socially by own account",
+      "occupation": "IT worker \u2014 computer-based, high screen time; recent work stress due to new project; took 2 days off work with this headache",
+      "living_situation": "Lives with 3 housemates (house-share of 4)",
+      "other": [
+        "Wears glasses since age 5 \u2014 no recent eye test; doctor recommended repeat eye test given photosensitivity and screen-based work",
+        "Self-identified possible triggers: dehydration, stress"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Probable first migraine \u2014 history strongly suggestive: unilateral periorbital distribution, severity, photophobia, photopsia, nausea, failure of standard NSAIDs, significant family history (mother and sister with migraines)",
+      "Tension-type headache / stress-related headache as differential"
+    ],
+    "management_plan": [
+      "Optimise ibuprofen dosing \u2014 up to 2 tablets (400\u2013600 mg) TDS (patient taking underdose)",
+      "Consider prescribing naproxen (stronger NSAID) as alternative",
+      "Consider adding paracetamol \u00b1 codeine for analgesia",
+      "Consider prescribing triptan (patient noted mother uses a triptan; doctor agreed to issue prescription today)",
+      "Headache diary to identify triggers",
+      "Recommend up-to-date eye test given photosensitivity and screen-heavy work",
+      "Review in 1\u20132 weeks",
+      "Discuss prophylactic medication at review if episodes are frequent or recurrent"
+    ],
+    "safety_netting": "Patient advised to return sooner or call if headache worsening or not improving. To seek urgent review if any change in vision, new focal neurological symptoms (limb weakness), or feeling generally unwell. Routine follow-up in 1\u20132 weeks to review symptoms and consider prophylaxis if recurrent migraines confirmed.",
+    "narrative_note": "26F / Adriana Katrangieva. PC: 3/7 progressive headache. HPC: Onset gradual at work, worsened overnight, now 8/10, predominantly R periorbital, dull \u00b1 sharper episodes. Persistent but fluctuating intensity. Photopsia at onset; ongoing photophobia (painful in bright light). Nausea, no vomiting. Cognitive difficulty \u2014 off work 2/7. Ibuprofen ~3 tabs/day (underdosed) \u2014 no benefit this episode. No neck stiffness, no focal neurology, no fever, no rash, no head trauma. Associated Sx: photophobia, photopsia, nausea. PMH: well, glasses since age 5, no prior migraine. DH: OTC ibuprofen. No regular meds, not on OCP. Allergies: none known. FH: mother \u2014 frequent severe migraines (seasonal trigger); sister \u2014 migraines, now rare. SH: IT, screen-based work, lives with 3 housemates. Social smoker; drinks more than socially. Recent work stress (new project). No recent eye test. Impression: probable 1st migraine \u2014 unilateral periorbital, photophobia, photopsia, nausea, NSAID failure, strong FH. Plan: correct ibuprofen dosing (2 tabs TDS); Rx naproxen; add paracetamol \u00b1 codeine; consider Rx triptan (as per FH); headache diary; recommend eye test. Review 1\u20132/52 \u2014 discuss prophylaxis if recurrent. Safety net: return sooner if worsening, visual disturbance, focal neurology or feeling unwell."
+  }
+}

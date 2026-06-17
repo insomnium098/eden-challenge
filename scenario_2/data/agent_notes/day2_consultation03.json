@@ -1,0 +1,245 @@
+{
+  "consultation_id": "day2_consultation03",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Mary Richards, 40F. Jockey; lives with partner; no pets.\n\nBackground (from prior record): nasal polyps; heartburn; labyrinthitis.\n\nPC: L-sided hearing loss + L facial numbness, ~3 weeks.\n\nHPC:\n- Reduced/muffled hearing L ear, gradual onset over ~3 weeks\n- Numbness L side face \u2014 around L ear + along jawline; present constantly (\"all the time\"/quite often); reduced sensation to touch vs contralateral side right now\n- Occasional tinnitus (ringing) L ear; occasional associated dizziness\n- No ear discharge, no ear pain, no itch, no fever\n- Does not use cotton buds\n- No weakness or numbness elsewhere in body\n- No dysphagia; no speech difficulty\n- No visual disturbance\n- Symptoms (esp. tinnitus/dizziness) impacting work \u2014 reduced training as jockey\n- ICE: anxious, prone to looking online and panicking; main concern whether cause serious / life-threatening\n\nPMH: nasal polyps; heartburn; labyrinthitis (from prior record \u2014 not actively volunteered this consult)\nDH: nasal spray PRN (prescribed, name unknown \u2014 likely for nasal polyps); Rennie PRN OTC (for heartburn)\nAllergies: latex. No drug allergies.\nFH: brother \u2014 neurofibromatosis. [NB: prior EHR records \"no family history of note\" \u2014 discrepancy to reconcile]\n\nAssessment:\n- L-sided hearing loss + L facial numbness + tinnitus \u00b1 dizziness, 3 weeks\n- ?Bell's palsy considered, but presentation atypical (sensory numbness, unilateral hearing loss, tinnitus, FH neurofibromatosis) \u2014 requires in-person neuro exam to exclude alternative pathology (e.g. cerebellopontine angle lesion / acoustic neuroma)\n- Preliminary reassurance: no immediate life-threatening features identified on remote assessment\n\nPlan:\n- Same-day FACE-TO-FACE GP appointment \u2014 full neurological examination + otoscopy\n- Admin to book F2F clinic (central London); patient to phone support team after 5 min to arrange convenient slot\n- Safety-net: emphasised appointment must be completed TODAY\n- No medication prescribed this consult; latex allergy + current meds noted \u2014 no conflict",
+  "critical_coverage": [
+    {
+      "item": "Problems with hearing",
+      "covered": true,
+      "evidence": "L-sided hearing loss"
+    },
+    {
+      "item": "face been feeling numb recently",
+      "covered": true,
+      "evidence": "L facial numbness"
+    },
+    {
+      "item": "Few weeks",
+      "covered": true,
+      "evidence": "~3 weeks"
+    },
+    {
+      "item": "*3 weeks",
+      "covered": true,
+      "evidence": "gradual onset over ~3 weeks"
+    },
+    {
+      "item": "One side",
+      "covered": true,
+      "evidence": "L-sided"
+    },
+    {
+      "item": "*left side",
+      "covered": true,
+      "evidence": "Numbness L side face"
+    },
+    {
+      "item": "Hearing gone down abit",
+      "covered": true,
+      "evidence": "Reduced/muffled hearing L ear"
+    },
+    {
+      "item": "Left side face numbness",
+      "covered": true,
+      "evidence": "Numbness L side face"
+    },
+    {
+      "item": "*along left ear",
+      "covered": true,
+      "evidence": "around L ear"
+    },
+    {
+      "item": "*along jaw line",
+      "covered": true,
+      "evidence": "along jawline"
+    },
+    {
+      "item": "Occasional ringing in ear",
+      "covered": true,
+      "evidence": "Occasional tinnitus (ringing) L ear"
+    },
+    {
+      "item": "Occasional dizziness",
+      "covered": true,
+      "evidence": "occasional associated dizziness"
+    },
+    {
+      "item": "No weakness in rest of body",
+      "covered": true,
+      "evidence": "No weakness or numbness elsewhere in body"
+    },
+    {
+      "item": "No numbness in rest of body",
+      "covered": true,
+      "evidence": "No weakness or numbness elsewhere in body"
+    },
+    {
+      "item": "No difficulty swallowing",
+      "covered": true,
+      "evidence": "No dysphagia"
+    },
+    {
+      "item": "No difficulty speaking",
+      "covered": true,
+      "evidence": "no speech difficulty"
+    },
+    {
+      "item": "No vision problems",
+      "covered": true,
+      "evidence": "No visual disturbance"
+    },
+    {
+      "item": "Numbness present now",
+      "covered": true,
+      "evidence": "present constantly"
+    },
+    {
+      "item": "*quite often",
+      "covered": true,
+      "evidence": "quite often"
+    },
+    {
+      "item": "*all the time",
+      "covered": true,
+      "evidence": "all the time"
+    },
+    {
+      "item": "*right now it doesnt feel like when you touch the other side of face",
+      "covered": true,
+      "evidence": "reduced sensation to touch vs contralateral side right now"
+    },
+    {
+      "item": "Muffled hearing in ear",
+      "covered": true,
+      "evidence": "Reduced/muffled hearing L ear"
+    },
+    {
+      "item": "*no discharge",
+      "covered": true,
+      "evidence": "No ear discharge"
+    },
+    {
+      "item": "*no pain",
+      "covered": true,
+      "evidence": "no ear pain"
+    },
+    {
+      "item": "*no itchiness",
+      "covered": true,
+      "evidence": "no itch"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "no fever"
+    },
+    {
+      "item": "Polyps in nose",
+      "covered": true,
+      "evidence": "Background (from prior record): nasal polyps"
+    },
+    {
+      "item": "Heartburn",
+      "covered": true,
+      "evidence": "heartburn"
+    },
+    {
+      "item": "*takes rennie if needs to",
+      "covered": true,
+      "evidence": "Rennie PRN OTC"
+    },
+    {
+      "item": "Labyrnthitis",
+      "covered": true,
+      "evidence": "labyrinthitis (from prior record)"
+    },
+    {
+      "item": "nasal spray when needed",
+      "covered": true,
+      "evidence": "nasal spray PRN (prescribed, name unknown)"
+    },
+    {
+      "item": "rennie when needed",
+      "covered": true,
+      "evidence": "Rennie PRN OTC"
+    },
+    {
+      "item": "latex allergy",
+      "covered": true,
+      "evidence": "Allergies: latex"
+    },
+    {
+      "item": "no other allergies",
+      "covered": true,
+      "evidence": "No drug allergies"
+    },
+    {
+      "item": "her brother has neurofibromatosis",
+      "covered": true,
+      "evidence": "FH: brother \u2014 neurofibromatosis"
+    },
+    {
+      "item": "*impacting work with horses",
+      "covered": true,
+      "evidence": "impacting work \u2014 reduced training as jockey"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Patient-stated FH of neurofibromatosis conflicts with prior EHR ('no family history of note'); clinically significant given unilateral hearing loss/tinnitus/facial numbness (NF2/acoustic neuroma association) \u2014 reconcile and ensure GP aware.",
+    "Prior labyrinthitis on record is relevant to current dizziness/tinnitus and should inform in-person assessment.",
+    "No medication prescribed this consult; latex allergy and current meds (nasal spray, Rennie) noted \u2014 no contraindication identified."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "L",
+      "standard": "left"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "3/52",
+      "standard": "3 weeks"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "F2F",
+      "standard": "face-to-face"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 36 critical items are covered: 33 directly from the transcript, plus 3 PMH items (nasal polyps, heartburn, labyrinthitis) added as prior context from the patient record since they were not actively volunteered in the call. The record flagged a discrepancy \u2014 it states \"no family history of note\" whereas the patient reported a brother with neurofibromatosis, which is clinically significant for this presentation and is flagged for reconciliation. I retained \"dizziness\" rather than \"lightheadedness\" as that quality was not stated; no medication was prescribed so no drug/allergy conflict was identified.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

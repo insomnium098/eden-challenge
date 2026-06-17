@@ -1,0 +1,65 @@
+{
+  "cid": "day2_consultation08",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:15:55.954802+00:00",
+  "note": {
+    "presenting_complaint": "Fever and feeling generally unwell for 1 week",
+    "history_of_presenting_complaint": "31F nurse presenting with 7/7 history of fever, sweating (day and night), generalised myalgia, nausea and fatigue. Onset approximately 7 days ago. Alternating episodes of feeling hot and cold with no clear pattern. Reduced appetite and oral intake. OTC ibuprofen and paracetamol taken at recommended doses \u2014 partially helpful, takes the edge off but symptoms persist. No identifiable focus of infection on systems review. Returned from Vietnam 4/52 ago; trip included trekking and cycling through rural farmland across several regions of the country. Took daily malaria prophylaxis (likely combination \u2014 patient unable to recall name). Up to date with occupational vaccinations including hepatitis B.",
+    "associated_symptoms": [
+      "Generalised myalgia",
+      "Nausea \u2014 reduced appetite and oral intake",
+      "Night sweats",
+      "Fatigue",
+      "No cough, coryza or sore throat",
+      "No ear pain",
+      "No neck stiffness",
+      "No rash",
+      "No diarrhoea",
+      "No urinary symptoms \u2014 no dysuria, no frequency",
+      "Headache \u2014 chronic baseline, centralised, related to screen use and weather changes; not new or worsening",
+      "No new joint swelling or tenderness"
+    ],
+    "past_medical_history": [
+      "Chronic back pain \u2014 under physiotherapist; attributed to prolonged desk work and poor posture; management with postural and strengthening exercises",
+      "Recurrent headaches/migraines \u2014 longstanding, weather- and screen-related"
+    ],
+    "medications": [
+      "Cerazette (desogestrel)",
+      "OTC ibuprofen (standard recommended dose)",
+      "OTC paracetamol (standard recommended dose)"
+    ],
+    "allergies": [
+      "Pollen (hay fever)"
+    ],
+    "family_history": [
+      "Father \u2014 MI, died aged 68"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Moderate alcohol intake",
+      "occupation": "Nurse \u2014 currently struggling to work due to fatigue; up to date with occupational vaccinations (incl. hepatitis B)",
+      "living_situation": "",
+      "other": [
+        "Recent travel to Vietnam, returned 4/52 ago; adventurous itinerary including rural trekking and cycling through farmland",
+        "Moderate exercise several times per week"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Pyrexia of unknown origin (PUO)",
+      "Malaria to exclude \u2014 recent travel to Vietnam with rural/farmland exposure despite prophylaxis",
+      "Other exotic/tropical infection (e.g. dengue, leptospirosis, enteric fever) to consider"
+    ],
+    "management_plan": [
+      "Urgent face-to-face review at GP at Hand central London clinic today for full examination",
+      "Bloods: thick and thin blood films for malaria; inflammatory markers (FBC, CRP, ESR)",
+      "Further investigations as directed by examining GP following clinical assessment",
+      "Advise patient not to return to work until diagnosis established and reviewed",
+      "Admin to book appointment \u2014 patient to call number left in consultation notes",
+      "Alternative: attend local A&E if unable to travel to central London"
+    ],
+    "safety_netting": "Patient to call admin number in consultation notes to book same-day F2F appointment in central London. If this is not feasible, advised to attend local A&E. GP has documented clinical summary and requested investigations (thick/thin blood films, inflammatory markers) in notes for patient to show on arrival. Not to return to work in the interim.",
+    "narrative_note": "31F nurse. HPC: 7/7 pyrexia, night sweats, diurnal hot/cold episodes, generalised myalgia, nausea, reduced appetite and fluid intake, fatigue. OTC ibuprofen + paracetamol partially effective. No URTI sx, no ear pain, no neck stiffness, no rash, no D&V, no urinary sx. Baseline headache unchanged. Returned from Vietnam 4/52 ago \u2014 adventurous trip incl. rural trekking and cycling through farmland. Took daily malaria prophylaxis (combination \u2014 name not recalled). PMH: chronic back pain (under physio, postural), recurrent headaches/migraines. DH: Cerazette, OTC ibuprofen + paracetamol PRN. Allergies: pollen (hay fever). SH: non-smoker, moderate EtOH, nurse (occ. vaccinations up to date incl. Hep B), moderate exercise. FH: father \u2014 MI age 68. Impression: PUO \u2014 malaria to exclude given rural Vietnam travel despite prophylaxis; other tropical infection (dengue, enteric fever, leptospirosis) in DDx. Plan: urgent F2F clinic today for examination; bloods \u2014 thick/thin blood films, inflammatory markers; further ix as per examining GP; not to return to work; admin to book; alt \u2014 local A&E with copy of notes."
+  }
+}

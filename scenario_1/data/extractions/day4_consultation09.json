@@ -1,0 +1,61 @@
+{
+  "cid": "day4_consultation09",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:28:27.640636+00:00",
+  "note": {
+    "presenting_complaint": "Tight chest for approximately 3 hours",
+    "history_of_presenting_complaint": "26M with known asthma presenting with ~3/7 tight chest, mild exertional SOB, wheeze and persistent non-productive cough (worse at night). Symptoms developing in context of a recent URTI last week (sore throat, runny nose, feeling unwell) which is now improving. Describes sensation of inability to get a full breath in. Not short of breath at rest but SOB on stairs. Denies frank chest pain. Has not been using either inhaler for ~1/52 after running out while away at university. Reports this is the tightest his chest has felt in a long time. Previous severe asthma exacerbation aged ~16-17 requiring intubation and inpatient admission; otherwise well-controlled on regular preventer inhaler.",
+    "associated_symptoms": [
+      "Wheeze",
+      "Mild exertional SOB (not at rest)",
+      "Non-productive cough, worse at night",
+      "Recent URTI symptoms \u2014 sore throat, runny nose (now improving)",
+      "No chest pain"
+    ],
+    "past_medical_history": [
+      "Asthma (longstanding, previously well-controlled on inhalers)",
+      "Allergic rhinitis / hay fever",
+      "Dust allergy",
+      "Childhood eczema (now resolved)",
+      "Childhood milk protein allergy (now resolved)",
+      "Previous severe asthma exacerbation aged ~16-17 requiring intubation and inpatient admission"
+    ],
+    "medications": [
+      "Salbutamol (Ventolin) inhaler PRN \u2014 currently out of stock",
+      "Clenil Modulite (beclomethasone) inhaler \u2014 currently out of stock"
+    ],
+    "allergies": [
+      "No known drug allergies",
+      "Dust (environmental)",
+      "Milk protein (childhood \u2014 history of allergy)"
+    ],
+    "family_history": [
+      "Mother: eczema",
+      "Father: asthma"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "University student",
+      "living_situation": "",
+      "other": [
+        "Was away at university in the past week"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Acute asthma exacerbation, likely URTI-triggered, compounded by ~1/52 non-use of both reliever and preventer inhalers"
+    ],
+    "management_plan": [
+      "Prescription for salbutamol (Ventolin) inhaler \u2014 PRN ongoing",
+      "Prescription for Clenil Modulite inhaler \u2014 regular ongoing",
+      "Oral prednisolone \u2014 2 tablets every morning for 5 days; side effects counselled (mood change, raised blood sugar, rash, nausea, headache)",
+      "Spacer device prescribed with instructions on use (prime with 2 puffs, breathe in and out for 5\u201310 breaths)",
+      "Advised to seek medical attention if requiring salbutamol more frequently than every 3 hours",
+      "Rest advised; can self-certify for up to 7 days off work/university"
+    ],
+    "safety_netting": "Advised to seek further medical attention urgently if symptoms worsen \u2014 including worsening SOB, chest pain or tightness, or lightheadedness. If needing Ventolin more than every 3 hours, seek medical review.",
+    "narrative_note": "Daniel Rapp, 26M. HPC: ~3/7 tight chest, mild exertional SOB, wheeze, non-productive cough worse at night. Background URTI last week (sore throat, runny nose \u2014 now improving, cough persisting). No chest pain. Not SOB at rest; SOB on stairs. Has not used either inhaler for ~1/52 \u2014 ran out while away at uni. Tightest chest in a long time; concerned re: intubation (prev severe exacerbation). PMH: asthma, allergic rhinitis, dust allergy, childhood eczema + milk protein allergy. Prev hosp admission ~age 16-17 with intubation for acute asthma. DH: salbutamol PRN + Clenil Modulite \u2014 both out of stock. No drug allergies. FH: mother eczema, father asthma. SH: university student. O/E: not examined (remote consult). Impression: acute asthma exacerbation \u2014 URTI-triggered + preventer non-compliance. Plan: Rx salbutamol inhaler + Clenil Modulite (ongoing); prednisolone 2 tabs OD x5/7 (side effects counselled); spacer device + instructions. Advised seek review if salbutamol needed >Q3H. Safety-netted re: worsening SOB, chest pain, lightheadedness. Self-cert/rest advised."
+  }
+}

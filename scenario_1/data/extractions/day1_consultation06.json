@@ -1,0 +1,60 @@
+{
+  "cid": "day1_consultation06",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:06:13.300991+00:00",
+  "note": {
+    "presenting_complaint": "Shortness of breath",
+    "history_of_presenting_complaint": "Progressive SOB over the last 2/52, significantly worse over the last few days. Previously able to walk to the shops without difficulty; now has to sit down to catch breath en route and is becoming breathless around the house. Background of known heart failure \u2014 patient concerned this represents a worsening. Bilateral ankle swelling also noted over the last few days, similar to previous HF episode. Dry cough present but not troublesome. Feels run down.",
+    "associated_symptoms": [
+      "Bilateral ankle oedema \u2014 last few days",
+      "Dry cough \u2014 not troublesome",
+      "Feeling run down",
+      "No chest pain",
+      "No palpitations or racing heartbeat",
+      "No fever or temperature",
+      "Appetite normal",
+      "Passing urine normally (notes increased urinary frequency, attributed to diuretics)"
+    ],
+    "past_medical_history": [
+      "Heart failure \u2014 previously diagnosed, stable on diuretics until recent deterioration",
+      "Previous MI ('small heart attack') approximately 5 years ago \u2014 hospitalised for a few days, recovered well; patient recalls it was described as more than angina"
+    ],
+    "medications": [
+      "Furosemide (patient reported as 'ferozomib'; dose unclear \u2014 currently once daily, to be increased)",
+      "Aspirin",
+      "'Zoprelol' \u2014 likely bisoprolol (doctor queried metoprolol; dose unclear)",
+      "Simvastatin"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Father: died of MI, early 60s",
+      "Mother: osteoporosis, still living"
+    ],
+    "social_history": {
+      "smoking": "Ex-smoker; approximately 1 pack/day for 25 years; now stopped",
+      "alcohol": "Non-drinker",
+      "occupation": "Part-time lorry driver \u2014 daytime shifts only; concerned illness may affect ability to work",
+      "living_situation": "Lives alone with two cats",
+      "other": [
+        "Exercise: walks to shops approximately once daily"
+      ]
+    },
+    "examination_findings": [
+      "Chest examination satisfactory",
+      "Oxygen saturations satisfactory",
+      "Blood pressure satisfactory"
+    ],
+    "impression": [
+      "Acute decompensation / exacerbation of known heart failure"
+    ],
+    "management_plan": [
+      "Increase furosemide to 1 tablet twice daily (from once daily) \u2014 short-term",
+      "Blood tests: FBC (screen for anaemia), U&Es (renal function)",
+      "Echocardiogram to be organised \u2014 expected 1\u20132 week wait",
+      "Review in 1/52"
+    ],
+    "safety_netting": "Patient advised to contact the practice sooner \u2014 by phone if necessary \u2014 if worsening SOB, chest pain, palpitations, or dizziness develop before the 1-week review.",
+    "narrative_note": "O presents with 2/52 progressive SOB, markedly worse last few days. Now SOB on minimal exertion (unable to reach shops without rest) and around the house. PMH: known HF (previously stable on diuretics), MI ~5 years ago. Associated bilateral ankle oedema last few days and dry cough; no chest pain, no palpitations, no fever. Appetite/urine output OK. O/E: chest, sats and BP all satisfactory. DH: furosemide (OD, dose TBC), aspirin, 'Zoprelol' (?bisoprolol), simvastatin. No allergies. SH: ex-smoker 25 pack-years, non-drinker, lives alone, part-time lorry driver (daytime only). FH: father MI early 60s. Impression: exacerbation of known HF. Plan: increase furosemide to BD; bloods \u2014 FBC + U&Es; echo request; review 1/52. Safety net: call sooner if worsening SOB, chest pain, palpitations or dizziness."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "consultation_id": "day1_consultation06",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "S: ~60s M, known chronic heart failure. C/O shortness of breath gradually worsening over ~2 weeks, notably worse last few days. Previously walked to shops without problem; now shortness of breath on minimal exertion and at rest about the house. Worried HF getting worse.\n- Dry cough, not troublesome\n- Feeling run down, otherwise normal\n- Bilateral ankle swelling over last few days (similar to previous HF exacerbation)\n- No chest pain, no palpitations, no fever, appetite normal, urine output normal (passes urine frequently)\n\nPMH: Chronic heart failure. ?Unstable angina / \"small heart attack\" ~5y ago (admitted few days, said to be more than angina, no formal diagnosis recalled).\nMeds: furosemide, aspirin, bisoprolol, simvastatin. Allergies: no known drug allergies.\nFHx: Father died of myocardial infarction early 60s; mother osteoporosis (alive).\nSHx: Lives alone, 2 cats. Part-time lorry driver, daytime shifts only; concerned re: impact of illness on work. Ex-smoker ~1 pack/day x25y, stopped. No alcohol. Walks to shops daily.\n\nO: Reported on exam - chest, oxygen saturations and blood pressure all okay (no numeric values documented).\n\nA: Likely acute exacerbation/decompensation of chronic heart failure (worsening exertional and rest dyspnoea, bilateral peripheral oedema, dry cough; no chest pain/palpitations/fever).\n\nP:\n1. Increase furosemide to one tablet twice daily for first few days.\n2. Bloods - full blood count (anaemia) and U&E (renal function; monitors effect of increased diuretic).\n3. Arrange echocardiogram (1-2 weeks).\n4. Review in ~1 week.\n5. Safety net: return / phone sooner if more breathless, or develops chest pain, palpitations or dizziness.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "C/O",
+      "standard": "complains of"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "MI",
+      "standard": "myocardial infarction"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "FBC",
+      "standard": "full blood count"
+    },
+    {
+      "term": "zoprelol",
+      "standard": "bisoprolol"
+    },
+    {
+      "term": "frusemide",
+      "standard": "furosemide"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note reflects clinical judgement of what the transcript supports. The patient record was available and confirmed the medications (furosemide, aspirin, bisoprolol, simvastatin), NKDA and the ?unstable angina history, and was used for background. No safety flags: the plan only up-titrates an existing medication (furosemide) with no allergy conflict, and renal/electrolyte monitoring via U&E is already planned.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

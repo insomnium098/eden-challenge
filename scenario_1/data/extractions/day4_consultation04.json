@@ -1,0 +1,51 @@
+{
+  "cid": "day4_consultation04",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:25:23.576915+00:00",
+  "note": {
+    "presenting_complaint": "Wheeze and shortness of breath",
+    "history_of_presenting_complaint": "40F presenting with wheeze and SOB x2/7. Onset following hoovering at home, with significant dust exposure from carpet; patient suspects possible dust allergy as trigger. Symptoms have not improved since onset and are worsening, particularly at night. Now finding it difficult to breathe and unable to complete sentences at times. Has not taken anything for it. Has inhaler at home obtained a couple of months ago but has not used it. Has previously required steroids for asthma in the past.",
+    "associated_symptoms": [
+      "shortness of breath",
+      "unable to complete sentences",
+      "wheeze worse at night",
+      "no chest pain",
+      "no pleuritic pain on deep inspiration",
+      "no dizziness",
+      "no pre-syncope"
+    ],
+    "past_medical_history": [
+      "Childhood asthma \u2014 mostly resolved but occasional exacerbation with prolonged running",
+      "Seasonal hay fever (summer)"
+    ],
+    "medications": [
+      "Inhaler (obtained approx. 2 months ago \u2014 type not specified)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "Currently at home in her room; approx. 1 minute's drive from GP surgery",
+      "other": [
+        "Fluid intake approximately 4\u20135 glasses of water per day"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Likely asthma exacerbation, possibly triggered by dust exposure",
+      "Allergic reaction to dust as differential"
+    ],
+    "management_plan": [
+      "Attend GP surgery in person urgently for face-to-face assessment",
+      "Pulse oximetry to assess oxygen saturations",
+      "Purchase OTC antihistamine en route to surgery (~\u00a34\u20136) in case allergic component",
+      "May require oral/inhaled steroids pending clinical assessment",
+      "GP letter to be sent to patient via Babylon app"
+    ],
+    "safety_netting": "Patient advised to attend GP surgery promptly given worsening SOB and inability to complete sentences. Letter to be sent via the app for patient to take to GP. If symptoms deteriorate acutely before reaching GP (e.g. severe respiratory distress), to call 999.",
+    "narrative_note": "40F, Tina Smith. PC: wheeze + SOB x2/7. Started after hoovering \u2014 heavy dust exposure from carpet; patient suspects dust allergy. Symptoms worsening, worse at night. Now SOB at rest and unable to complete sentences. No chest pain, no pleuritic pain, no dizziness. PMH: childhood asthma (mostly resolved; occasional exacerbation on prolonged running), seasonal hay fever. DH: inhaler at home (obtained ~2/12 ago, type unclear); has previously had steroids for asthma. No known allergies. Fluid intake ~4\u20135 glasses/day. Lives ~1 min drive from GP. Remote consultation (Babylon). Imp: likely asthma exacerbation \u00b1 allergic reaction to dust. Plan: attend GP in person urgently; pulse oximetry; purchase OTC antihistamine en route; may need steroids pending assessment. GP letter to follow via app."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "cid": "day3_consultation03",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:19:04.801724+00:00",
+  "note": {
+    "presenting_complaint": "Low energy, low mood, and loss of appetite",
+    "history_of_presenting_complaint": "Peter Peterson, 35M, presents with approximately 3\u20133.5/12 history of low mood, fatigue, and loss of appetite, which he relates to starting at a new law firm. Reports weight loss of <1 stone over approximately 6/12. Also describes episodic palpitations and difficulty breathing particularly in the lift, though able to walk without SOB. Nausea present intermittently; no vomiting. Headaches at work also noted. Has not been walking much due to feeling generally unwell. Wife has noted his reduced activity. PMH of hypothyroidism; stopped levothyroxine approximately 3\u20133.5/12 ago (coinciding with change of employer). No recent blood tests.",
+    "associated_symptoms": [
+      "Low mood",
+      "Fatigue / low energy",
+      "Loss of appetite",
+      "Weight loss <1 stone over ~6 months",
+      "Nausea (intermittent, no identifiable trigger)",
+      "No vomiting",
+      "Palpitations (especially in lifts)",
+      "Shortness of breath (mainly in lifts; no SOB on walking)",
+      "Headaches at work",
+      "No diarrhoea",
+      "No blood or mucus in stool",
+      "No chest pain",
+      "No cough",
+      "No acid reflux mentioned"
+    ],
+    "past_medical_history": [
+      "Hypothyroidism (underactive thyroid)"
+    ],
+    "medications": [
+      "Levothyroxine (thyroxine) \u2014 prescribed for hypothyroidism but self-discontinued approximately 3\u20133.5 months ago"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "Solicitor (recently changed law firm ~3\u20133.5 months ago)",
+      "living_situation": "Lives with wife",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Symptoms likely consistent with undertreated/unmedicated hypothyroidism (levothyroxine stopped ~3\u20133.5/12 ago) \u2014 fatigue, weight loss, low mood, palpitations",
+      "Low mood / possible depression",
+      "Palpitations \u2014 aetiology unclear pending bloods; likely related to thyroid status"
+    ],
+    "management_plan": [
+      "General blood tests including TFTs (and other relevant bloods) to be arranged via support line",
+      "Physical examination to follow once blood results available if no clear cause identified",
+      "Patient to call Babylon support line (0300 number on app) to arrange blood test",
+      "Text notification to patient when results available; to book follow-up appointment at that point",
+      "Advise A&E immediately if chest pain or significant palpitations develop",
+      "Contact GP/Babylon if bowel habits change or vomiting occurs"
+    ],
+    "safety_netting": "Go to A&E immediately if chest pain or worsening palpitations. Contact Babylon if bowel habits change or vomiting develops. Do not wait for results text if feeling worse \u2014 contact sooner. Follow up appointment to be booked on receipt of blood results.",
+    "narrative_note": "Peter Peterson, 35M solicitor. HPC: ~3\u20133.5/12 Hx low mood, fatigue, \u2193 appetite; weight loss <1 stone over ~6/12 \u2014 onset around change of law firm. Episodic palpitations esp. in lifts; SOB in lifts only, no SOB on walking. Intermittent nausea, no vomiting. Headaches at work. Not been walking due to feeling generally unwell; wife noted reduced activity. No diarrhoea, no PR bleeding/mucus, no chest pain, no cough. PMH: hypothyroidism. DH: levothyroxine \u2014 stopped ~3\u20133.5/12 ago (coincides with sx onset). No recent TFTs or bloods. SH: lawyer, lives with wife. Imp: unmedicated hypothyroidism likely accounting for symptoms; \u00b1 low mood/depression; palpitations to be investigated. Plan: general bloods incl. TFTs. PE to follow if bloods NAD. Safety net: A&E if CP/significant palpitations; contact if bowel change or vomiting; follow up when results available."
+  }
+}

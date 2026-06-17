@@ -1,0 +1,52 @@
+{
+  "cid": "day4_consultation03",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:24:58.383090+00:00",
+  "note": {
+    "presenting_complaint": "Shortness of breath",
+    "history_of_presenting_complaint": "Acute onset SOB ~1h ago while sitting watching TV. Cough started yesterday. C-section approximately 2 weeks ago. On direct questioning, patient describes chest soreness and palpitations (feeling heart more than usual). Chest sore at rest; C-section scar also tender. Last ill with flu-like illness a few months ago. Cough with possible pink-tinged sputum. Pleuritic element not clearly established on phone. Remote pulse check: patient counted ~30 beats over ~15 seconds, suggesting HR ~120 bpm (doctor noted 'slightly fast').",
+    "associated_symptoms": [
+      "Cough onset yesterday",
+      "Possible pink-tinged sputum",
+      "Palpitations / awareness of heartbeat",
+      "Chest soreness",
+      "C-section scar tenderness",
+      "No fever discussed"
+    ],
+    "past_medical_history": [
+      "Recent lower-segment Caesarean section (~2 weeks ago)"
+    ],
+    "medications": [
+      "Codeine (post-CS analgesia; last taken approximately 1 week ago)"
+    ],
+    "allergies": [
+      "Ibuprofen (reaction details not fully established)"
+    ],
+    "family_history": [
+      "Mother: DVT (clots in legs)"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "Lives with partner (at work at time of consultation); newborn infant at home",
+      "other": []
+    },
+    "examination_findings": [
+      "Remote phone pulse check: patient counted ~30 beats in ~15 seconds, estimated HR ~120 bpm \u2014 doctor noted heart 'running slightly fast'"
+    ],
+    "impression": [
+      "Suspected pulmonary embolism (PE) \u2014 post-partum, recent C-section, acute onset SOB, tachycardia, cough with possible haemoptysis, family history of DVT"
+    ],
+    "management_plan": [
+      "Urgent attendance to A&E for further investigation (e.g. CTPA, D-dimer, ECG)",
+      "Patient opted to travel to hospital independently then agreed to call ambulance",
+      "Advised to hold codeine until assessed in hospital",
+      "Advised to take baby and baby's supplies",
+      "Explained rationale: post-partum clot risk (DVT/PE), treatable if identified"
+    ],
+    "safety_netting": "Patient advised to go to hospital urgently; offered ambulance but initially declined, then agreed to call one. Advised not to delay.",
+    "narrative_note": "F, DOB 20/04/1983. PC: Acute SOB x1h at rest (watching TV). HPC: Cough onset yesterday, ?pink-tinged sputum. Palpitations. Chest sore. C-section ~2/52 ago. No recent URTI. Remote pulse check ~120bpm. PMH: Nil other than recent LSCS. DH: Codeine post-CS, last taken ~1/52 ago. Allergy: Ibuprofen. FH: Mother \u2014 DVT. SH: Newborn at home; partner at work. O/E (remote): HR ~120bpm. Impression: ? PE \u2014 post-partum, acute SOB, tachycardia, cough, FH DVT. Plan: Urgent A&E (CTPA/D-dimer/ECG). Hold codeine. Pt to call ambulance."
+  }
+}

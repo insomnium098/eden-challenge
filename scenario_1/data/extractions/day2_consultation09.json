@@ -1,0 +1,56 @@
+{
+  "cid": "day2_consultation09",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:16:38.359506+00:00",
+  "note": {
+    "presenting_complaint": "Sudden-onset left arm paralysis on waking, approximately 1 hour ago",
+    "history_of_presenting_complaint": "Male patient woke approximately 1 hour prior to call and found he could not move his left arm. Arm is painless, no discolouration, no cold periphery. No unusual sleep position or different bed. Tingling on left side of face since the same onset. Also noted dribbling when trying to drink and increasing difficulty with speech (slower, effortful, worsening during call). No left leg symptoms. Symptoms ongoing at time of call and progressing.",
+    "associated_symptoms": [
+      "Left arm paralysis \u2014 painless",
+      "Left facial tingling",
+      "Dribbling / difficulty swallowing",
+      "Dysarthria \u2014 worsening during call",
+      "No left leg weakness",
+      "No facial asymmetry reported by patient",
+      "No pain",
+      "No hand discolouration",
+      "No cold periphery"
+    ],
+    "past_medical_history": [
+      "Type 2 diabetes mellitus",
+      "Hypertension"
+    ],
+    "medications": [
+      "Metformin (ASR: 'melt form in')",
+      "Losartan (ASR: 'low certain' \u2014 probable)",
+      "? Amlodipine (ASR: 'low the pain' \u2014 unclear)"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "family_history": [
+      "Father: ischaemic heart disease (no further detail)"
+    ],
+    "social_history": {
+      "smoking": "Ex-smoker",
+      "alcohol": "Social/moderate \u2014 a few pints at weekend plus a couple more during the week",
+      "occupation": "",
+      "living_situation": "Lives alone",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Acute stroke \u2014 until proven otherwise (sudden left arm paralysis, left facial tingling, dysarthria, dribbling, onset <1hr, worsening)"
+    ],
+    "management_plan": [
+      "999 ambulance dispatched by GP",
+      "Patient advised to leave front door unlocked and sit in hallway to allow ambulance access",
+      "Transfer to A&E for urgent stroke team assessment",
+      "Consideration of thrombolysis / acute stroke intervention by hospital team",
+      "GP remained on the line until ambulance arrival"
+    ],
+    "safety_netting": "GP staying on the line until ambulance arrives. Patient instructed to open front door so paramedics can gain access if he becomes unable to do so.",
+    "narrative_note": "Jack Armani M DOB 12/08/1958. Tel consult. HPC: woke ~1hr ago with sudden painless L arm paralysis. Onset on waking, no unusual sleep position. Associated L facial tingling, dribbling when drinking, dysarthria (effortful, worsening during call). No L leg weakness. No facial asymmetry reported. No pain, no discolouration, no cold periphery. PMH: T2DM, hypertension. DH: metformin, losartan (?ASR), ? amlodipine (ASR unclear). Allergy: penicillin. FH: father \u2014 heart disease. SH: ex-smoker; alcohol ~moderate (beers \u2014 few pints w/e + 2 further drinks/week); lives alone. Impression: acute stroke. Plan: 999 ambulance dispatched; patient advised open front door, await in hallway; A&E for stroke team assessment \u00b1 thrombolysis; GP on line until ambulance arrived."
+  }
+}

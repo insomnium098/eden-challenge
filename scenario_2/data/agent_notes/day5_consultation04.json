@@ -1,0 +1,293 @@
+{
+  "consultation_id": "day5_consultation04",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "S: 23F. Teacher. Lives with husband and husband's family. (Note: EHR records \"lives with parents\" - discrepancy with patient's account today; verify.)\n\nHPC: Complains of lower abdominal pain - central, below umbilicus, onset few days ago (was all well before), constant, really bad and worsening with time. Pain severity not quantified on 1-10 scale (pt unable to give clear score - clarify).\nVaginal bleeding - light pink colour, different from her periods; last menstrual period ~2-3 weeks ago. No other vaginal discharge.\nNausea present, no vomiting.\nConstipated last week, now resolved - bowels open daily, normal stool this week, no blood.\nEating and drinking OK; drinking well.\nUrinary: passing urine OK, no pain, no frequency, no smell, no blood, but going less often than before (drinks plenty).\nNo shortness of breath. No shoulder tip pain. No fever (no thermometer at home). Not faint/lightheaded on standing.\nWorking as normal last few days / continuing usual activities (cooking etc) - OK except when pain comes it hurts.\nNo weight loss.\n\nGynae/Contraception: Implanon in situ for 1 year; periods sporadic/irregular. Sexually active, regular intercourse; last intercourse 4 days ago. Pregnancy test ~1 month ago (result not explicitly stated - confirm); not repeated since pain onset.\n\nPMH: No previous pregnancies. No previous surgery/operations.\n\nDH/Allergies: Amoxicillin allergy (confirmed transcript + record).\n\nSH: Teacher. Lives with husband and his family. Non-smoker, no alcohol, no recreational drugs. Last travel abroad ~1 year ago (not recent).\n\nO: Telephone consultation - no physical examination performed.\n\nA: Lower abdominal pain ?cause, worsening - must exclude ectopic pregnancy / gynaecological cause given Implanon, irregular/atypical light vaginal bleeding, sexually active, and pregnancy test not done since symptom onset.\n\nP:\n1. Arrange face-to-face abdominal examination via support line.\n2. Urgent pregnancy test today - if positive, see straight away (call back).\n3. Safety-net: if pain worsens significantly or unable to tolerate fluids, review sooner.",
+  "critical_coverage": [
+    {
+      "item": "Abdo pain",
+      "covered": true,
+      "evidence": "Complains of lower abdominal pain"
+    },
+    {
+      "item": "*really bad",
+      "covered": true,
+      "evidence": "really bad and worsening with time"
+    },
+    {
+      "item": "*few days",
+      "covered": true,
+      "evidence": "onset few days ago"
+    },
+    {
+      "item": "**was all well before",
+      "covered": true,
+      "evidence": "onset few days ago (was all well before)"
+    },
+    {
+      "item": "*lower abdo",
+      "covered": true,
+      "evidence": "lower abdominal pain - central, below umbilicus"
+    },
+    {
+      "item": "**in middle",
+      "covered": true,
+      "evidence": "central"
+    },
+    {
+      "item": "**below umbilicus",
+      "covered": true,
+      "evidence": "below umbilicus"
+    },
+    {
+      "item": "*worsening with time",
+      "covered": true,
+      "evidence": "worsening with time"
+    },
+    {
+      "item": "*constant",
+      "covered": true,
+      "evidence": "constant"
+    },
+    {
+      "item": "*8/10",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "Vaginal bleeding",
+      "covered": true,
+      "evidence": "Vaginal bleeding - light pink colour"
+    },
+    {
+      "item": "*light pink colour",
+      "covered": true,
+      "evidence": "light pink colour"
+    },
+    {
+      "item": "*not like period- different",
+      "covered": true,
+      "evidence": "different from her periods"
+    },
+    {
+      "item": "No other vaginal discharge",
+      "covered": true,
+      "evidence": "No other vaginal discharge"
+    },
+    {
+      "item": "LMP 2-3 weeks ago",
+      "covered": true,
+      "evidence": "last menstrual period ~2-3 weeks ago"
+    },
+    {
+      "item": "*regular SI",
+      "covered": true,
+      "evidence": "Sexually active, regular intercourse"
+    },
+    {
+      "item": "*using regular contraception",
+      "covered": true,
+      "evidence": "Implanon in situ for 1 year"
+    },
+    {
+      "item": "**implanon",
+      "covered": true,
+      "evidence": "Implanon in situ"
+    },
+    {
+      "item": "***for the last 1 year",
+      "covered": true,
+      "evidence": "Implanon in situ for 1 year"
+    },
+    {
+      "item": "***gets sporadic periods",
+      "covered": true,
+      "evidence": "periods sporadic/irregular"
+    },
+    {
+      "item": "***LMP normal",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "Constipated",
+      "covered": true,
+      "evidence": "Constipated last week"
+    },
+    {
+      "item": "*last week",
+      "covered": true,
+      "evidence": "Constipated last week"
+    },
+    {
+      "item": "**but now fine this week",
+      "covered": true,
+      "evidence": "now resolved - bowels open daily, normal stool this week"
+    },
+    {
+      "item": "***BO daily",
+      "covered": true,
+      "evidence": "bowels open daily"
+    },
+    {
+      "item": "***normal stool now",
+      "covered": true,
+      "evidence": "normal stool this week"
+    },
+    {
+      "item": "*no blood",
+      "covered": true,
+      "evidence": "normal stool this week, no blood"
+    },
+    {
+      "item": "Nausea",
+      "covered": true,
+      "evidence": "Nausea present"
+    },
+    {
+      "item": "*but no vomit",
+      "covered": true,
+      "evidence": "no vomiting"
+    },
+    {
+      "item": "passing urine ok",
+      "covered": true,
+      "evidence": "passing urine OK"
+    },
+    {
+      "item": "*no pain",
+      "covered": true,
+      "evidence": "no pain"
+    },
+    {
+      "item": "*not frequency",
+      "covered": true,
+      "evidence": "no frequency"
+    },
+    {
+      "item": "*no blood",
+      "covered": true,
+      "evidence": "no blood"
+    },
+    {
+      "item": "*less often compared to before",
+      "covered": true,
+      "evidence": "going less often than before"
+    },
+    {
+      "item": "E+D ok",
+      "covered": true,
+      "evidence": "Eating and drinking OK"
+    },
+    {
+      "item": "*drinking well",
+      "covered": true,
+      "evidence": "drinking well"
+    },
+    {
+      "item": "No dib",
+      "covered": true,
+      "evidence": "No shortness of breath"
+    },
+    {
+      "item": "No pain in shoulder",
+      "covered": true,
+      "evidence": "No shoulder tip pain"
+    },
+    {
+      "item": "Did pregnancy test negative",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "*1 month ago",
+      "covered": true,
+      "evidence": "Pregnancy test ~1 month ago"
+    },
+    {
+      "item": "No thermometer",
+      "covered": true,
+      "evidence": "no thermometer at home"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "No fever"
+    },
+    {
+      "item": "Not feelnig faint on standing",
+      "covered": true,
+      "evidence": "Not faint/lightheaded on standing"
+    },
+    {
+      "item": "Working last few days",
+      "covered": true,
+      "evidence": "Working as normal last few days"
+    },
+    {
+      "item": "**is ok but when pain comes it hurts",
+      "covered": true,
+      "evidence": "OK except when pain comes it hurts"
+    },
+    {
+      "item": "nil pregnancy",
+      "covered": true,
+      "evidence": "No previous pregnancies"
+    },
+    {
+      "item": "nil surgery",
+      "covered": true,
+      "evidence": "No previous surgery/operations"
+    },
+    {
+      "item": "Amoxicillin allergy",
+      "covered": true,
+      "evidence": "Amoxicillin allergy"
+    }
+  ],
+  "gaps": [
+    "Pain severity score (e.g. 8/10) - patient did not give a clear 1-10 score; severity not documented, should be clarified.",
+    "Confirmation that last period was normal ('LMP normal') - patient confirmed periods are irregular/atypical but did not clearly confirm the last one was normal; ambiguous, clarify.",
+    "Pregnancy test result ('negative') - patient confirmed she did a test ~1 month ago but the result was not explicitly stated in the transcript; result should be confirmed."
+  ],
+  "safety_flags": [
+    "Amoxicillin allergy documented (transcript + record) - avoid penicillins if antibiotics required at examination. No drug prescribed today, so no immediate allergy/interaction risk.",
+    "EHR living situation ('lives with parents') conflicts with patient's account today ('husband and husband's family') - verify; relevant to social/safeguarding context.",
+    "Possible pregnancy not yet excluded since symptom onset (Implanon, atypical light vaginal bleeding, sexually active, last pregnancy test ~1 month ago) - urgent pregnancy test required to exclude ectopic."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "C/O",
+      "standard": "complains of"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "LMP",
+      "standard": "last menstrual period"
+    },
+    {
+      "term": "4/7",
+      "standard": "4 days"
+    },
+    {
+      "term": "1/12",
+      "standard": "1 month"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    }
+  ],
+  "summary": "Checklist validation confirmed 45/48 critical items are supported and covered; 3 items (pain score 8/10, 'LMP normal', pregnancy test 'negative' result) are not clearly supported by the transcript and are flagged as gaps rather than fabricated. The patient record confirmed the amoxicillin allergy and Implanon, but its living-situation field ('lives with parents') conflicts with the patient's account ('husband and his family') - flagged for verification. No medication prescribed today so no direct allergy risk, but penicillins should be avoided and pregnancy must be urgently excluded.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

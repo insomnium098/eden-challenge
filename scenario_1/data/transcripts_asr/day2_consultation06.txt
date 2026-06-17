@@ -1,0 +1,166 @@
+Patient: Hello.
+Doctor: Hi there, I'm Dr. Dean Mezza from Babylon. Good morning. Good morning.
+Patient: Good morning. Hi, I'm Juan Do.
+Doctor: Sorry, before we start, could I get your full name and date of birth, is that
+Doctor: possible? Yeah.
+Patient: Yeah, sure. My name is Juan Do and I'm 27 years old.
+Patient: So I was born in 1991, 17th of November.
+Doctor: That's perfect, thank you for that. Are you, John, are you in a private place where
+Doctor: you're okay to speak at the moment? Okay, perfect, thank you for that. Okay, so tell
+Patient: Yeah, yeah.
+Doctor: me what the problem is. You've been having some difficulty breathing, is that
+Doctor: correct?
+Patient: Yeah, exactly. I'm kind of struggling to breathe at the moment.
+Patient: I got stung by a wasp recently, but I'm not sure whether it's kind of bitten or stung.
+Patient: But I'm feeling like slightly anxious that there's a bit of, I've got a bit of a rash on my arm where I got stung.
+Patient: And I kind of, as I said, I've got this difficulty breathing and potentially there's a bit of swelling in my lips and tongue.
+Patient: Feels a bit weird.
+Doctor: Right, okay, so when did this bee sting or bee bite occur? Right, okay, and your
+Patient: It was just a few minutes ago.
+Doctor: lips don't seem swollen to me right now, but do they, which, can you show me with
+Doctor: your finger where you feel it's swollen?
+Patient: Yeah, it's just kind of on the right hand side and it's just a bit sore.
+Patient: Maybe it hasn't kind of fully swollen up yet.
+Doctor: Sure, okay. You said you've been having some difficulty breathing. Your
+Patient: Yeah.
+Doctor: breathing seems all right to me right now. The reason why I'm clarifying this
+Patient: Yeah.
+Doctor: is because we have to decide whether this is an acute emergency, whether I
+Doctor: need to send you into hospital straight away, or whether we have more time to ask
+Patient: Right.
+Doctor: questions, okay? So do you feel that you've got difficulty breathing right now
+Doctor: at this minute as we speak?
+Patient: I don't feel like it's particularly acute, but I'm just kind of a bit anxious that it might get a bit worse.
+Doctor: Sure, sure. Now you did the right thing, and I can understand, it is quite
+Patient: I just wanted to speak to someone.
+Doctor: anxiety-provoking. Okay, all right, can I just double-check before we carry on
+Doctor: asking any other questions? Have you got a history of anaphylaxis? No, okay. Have
+Patient: Not that I know of.
+Doctor: you ever been given an EpiPen? No, okay, all right. Let's take a step back now. So
+Patient: I haven't, no.
+Doctor: in terms of the bee sting, did you see the bee, or you're just assuming it was a bee?
+Patient: I find it difficult to tell the difference between a bee and a wasp, but yeah, it was one of the two.
+Doctor: One of the two. Okay, and the area of your body that stung, where was it, do you
+Doctor: say it was your arm? All right, and you've got a rash there. Can I have a look? Okay,
+Patient: Yeah, it was on my arm.
+Patient: Yeah, sure.
+Patient: It's just, just there.
+Doctor: all right, that looks okay to me right now. Did it look red to you at the moment?
+Patient: It's slightly red, yeah.
+Patient: And kind of there's a bit of a, like a hole where I think that the wasp stung me.
+Doctor: Yeah, yeah, yeah, the puncture mark, yeah, okay, all right. Now is there any swelling
+Doctor: around that area that you can see? I couldn't see any. Sure, okay, all right. Now have you
+Patient: Not particularly, I guess it's just a bit kind of blotchy and a bit of a rash.
+Patient: It doesn't feel like particularly swollen.
+Doctor: taken any medications? You probably haven't because it was a few minutes ago, but have you,
+Doctor: is it not taking any antihistamines or anything like that?
+Patient: Not at the moment, no.
+Patient: Nothing, nothing yet.
+Doctor: Okay, now if I can just go back, do you have any history of any kind of illnesses at all?
+Patient: I've had eczema before.
+Patient: Yeah, that's kind of the major thing.
+Patient: Nothing, nothing.
+Doctor: Okay, okay, have you got a history of any allergies to anything?
+Patient: I'm allergic to penicillin.
+Doctor: All right, good. And in your family, is there any history of any illnesses or
+Doctor: any history of any kind of acute allergies?
+Patient: Not that I think is particularly relevant, no.
+Patient: I don't have any.
+Doctor: Right, and do you have allergies to any kind of cats or dogs or pets or anything like that?
+Patient: Not that I know of.
+Patient: Yeah, I've been around dogs and cats.
+Doctor: Yeah, and you've got no food allergies as far as you're aware?
+Patient: No.
+Doctor: Okay. Can I ask, do you suffer from anxiety or panic attacks or anything like that?
+Patient: Yeah, sometimes, occasionally.
+Doctor: Right, okay. Have you ever been on medication for that?
+Patient: No.
+Patient: No.
+Doctor: Okay, great. Now I need to ask a few questions, maybe not directly related to this, but just
+Doctor: for general information purposes. So are you working at the moment? What do you work as?
+Patient: No.
+Patient: Yes.
+Patient: I am a computer scientist.
+Doctor: Okay, and are you living alone? Okay, do you have any pets at home?
+Patient: Yes.
+Patient: I have a cat.
+Doctor: Okay, great. What I'd like to do now, if that's okay, John, is I'd like to have a look inside
+Patient: Okay.
+Doctor: your mouth, okay? One of the things that we'd be worried about if someone's going to have an
+Patient: Yeah.
+Doctor: acute allergic reaction is to see whether there's any swelling of the lips or the tissues inside
+Doctor: the mouth or the soft tissues of the airway. And I've got a fairly good view of your lips,
+Patient: Yeah.
+Doctor: but I'd like maybe if you can bring your device closer to your mouth and then put your head back,
+Doctor: mouth open wide, sit somewhere where there's good lighting, and I just want to have a look inside
+Doctor: the throat, if that's okay. Perfect. Okay, great. Now, can I just get you to do it again
+Doctor: and just say, ah, this time? Okay, fantastic. Brilliant. Okay.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: John, based on how you look, how you're talking to me and how you're breathing,
+Doctor: and the appearance on your wrist, I don't feel that you're having
+Patient: Yeah.
+Doctor: a life-threatening allergic reaction. Now, it's very normal to have a rash when you have some
+Doctor: kind of insect bite. It's a localised inflammatory reaction that is normal, and that immediate
+Doctor: reaction, that redness and that maybe slight swelling, is usually temporary. What we're
+Doctor: worried about is when someone has a compromise of their breathing. So you mentioned breathing
+Doctor: difficulties and you mentioned swelling of your lip. Thankfully, I can't see any of that right
+Doctor: now, but that's the most urgent and most pressing thing that we'll be watching out for.
+Patient: Right.
+Doctor: Given that it hasn't happened initially, it's unlikely to happen later. Okay, so we have like
+Doctor: a stage one, a stage two reaction for these types of bites, and usually if you're going to have
+Doctor: their reaction, it will happen straight away. So we may be coming out of the danger zone now,
+Doctor: but I'm just going to warn you about what those signs and symptoms are in case it happens. So,
+Doctor: for example, you would have swelling of the lips, difficulty breathing, you might have something
+Doctor: called stridor, which is an inspiratory sound that when you're trying to breathe, it makes like a
+Doctor: rasping sound like this. Okay, thankfully, you don't have anything like that right now. It seems
+Doctor: to me like this is a localized allergic reaction. However, if anything changes, if anything
+Patient: Yeah.
+Doctor: deteriorates, either make an appointment with us or go straight to A&E. And in some cases, if it's
+Patient: Yeah.
+Doctor: progressing rapidly, it's better to go straight to A&E rather than to wait for a booked appointment
+Patient: Yeah.
+Doctor: with us. Okay, what I'd like you to do now is I'd like you to try and take some antihistamines.
+Doctor: So you can buy them from the counter, you can get pyriton or chlorphenamine,
+Patient: Yeah.
+Doctor: and you can take one tablet, four milligrams, up to about six times a day, okay? Or you can just
+Patient: Yeah.
+Doctor: take a one a day one, whichever is your preference. That's absolutely fine. There's no issue.
+Patient: Right.
+Doctor: That should be enough to control this. If the redness in your arm spreads, and it feels hot,
+Doctor: or you know, you have signs of any localized infection, we may need to think about other
+Doctor: treatments like an antibiotic. And like I said, if anything deteriorates in terms of your breathing,
+Doctor: that's urgent, and we need to process that. Someone actually needs to be taken urgently.
+Patient: Yeah.
+Doctor: Did you have any other queries or was there anything else that you were worried about?
+Patient: Okay.
+Patient: No, I think that kind of, that makes me feel a bit better.
+Patient: I guess, can I get that, can I get the, sorry, the antihistamine from any shop?
+Patient: Or like, does it have to be pharmacy?
+Doctor: Yeah, over the counter, you don't need to, any chemist will have it, you don't need a prescription
+Doctor: for that. Yeah, it's probably cheaper to buy it over the counter actually than to get it by
+Patient: Okay.
+Doctor: prescription. Okay. Now, on the basis of what you told me, I don't think you need any allergy
+Patient: Okay.
+Doctor: testing. I think this is just a straightforward localized reaction to an insect bite. However,
+Doctor: if it was to happen that, you know, you're having these kind of reactions on a regular basis or
+Doctor: other non-specific rashes, you might need to think about blood testing. I don't think we're at that
+Doctor: moment yet. Okay. So, but that's something to bear in mind in case this becomes a recurrent
+Patient: Okay.
+Doctor: pattern. Okay then, so we'll leave it like that for now. Okay, I'm going to leave a link to some
+Patient: Okay.
+Patient: Great.
+Doctor: information about anaphylactic reactions just for you to read about it. I don't want you to panic,
+Doctor: but just for you to be aware of what the symptoms are. If those kind of things happen, get back to
+Patient: Yeah.
+Doctor: us. If you're feeling worried, just have a low threshold for having a chat with us. Sometimes
+Doctor: a chat is all you need to calm things down. All right then, John. Okay. Well, we'll leave it
+Patient: Okay, great. Yeah, that makes sense.
+Doctor: at that. Come back to us if you have any further issues.
+Patient: Okay.
+Patient: Okay.
+Patient: Thanks.
+Patient: I appreciate your time.
+Doctor: My pleasure. All right. Take care then. All the best. Bye-bye.
+Patient: Bye-bye.
+Patient: Bye.

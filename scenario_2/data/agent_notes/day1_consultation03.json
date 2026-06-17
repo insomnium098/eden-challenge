@@ -1,0 +1,260 @@
+{
+  "consultation_id": "day1_consultation03",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "PT: Female (inferred from COCP). Works in fashion. Lives alone. NKDA.\n\nPC: Headache since midday, left-sided \u2014 \"horrible\", feeling so unwell, can't work with it; wants something done.\n\nHPC:\n- Onset ~midday today (few hrs ago); pt unsure if gradual or sudden\n- L-sided, throbbing, not moving location\n- Worse on leaning forward + on moving head/neck\n- Preceded by visual aura \u2014 zigzag lines a few mins before onset\n- Blurred vision, both eyes\n- Photophobia \u2014 light hurting eyes, wearing sunglasses now\n- Nausea \u2014 vomited x2 today\n- No fever, no rash\n- Not prone to headaches; similar headache a few weeks ago, lasted ~2 days, took painkillers, went to bed/off work\n- \"It just happened\"\n\nRed-flag screen (all neg): No speech change; no numbness/weakness in arms or legs; no balance/coordination problems; no recent falls or head injury; otherwise feels OK, no breathing difficulty.\n\nICE: Very worried \u2014 Googled symptoms, fears brain cancer; friend's mother recently died of brain tumour; worried re impact on career.\n\nPMH: No migraines; nil else.\n\nFHx: Mother \u2014 migraines; mother \u2014 hypothyroidism. No FHx brain problems/tumour.\n\nDHx: Microgynon (COCP) ~3 months, for contraception.\n\nSHx: Job very stressful \u2014 pressure from managers, problems with people at work; stressed but not feeling down. Lives alone, coping OK. Little/no exercise, no stress relievers. No alcohol. Smoking status ambiguous on transcript \u2014 clarify directly (see flag).\n\nImpression: Migraine with aura (2nd episode in a month). Classical features \u2014 unilateral throbbing, aura, photophobia, nausea/vomiting. No red flags for intracranial pathology or meningitis.\n\nPlan:\n- Acute analgesia: paracetamol/co-codamol + NSAID (ibuprofen/naproxen)\n- Headache diary to identify triggers\n- Consider prophylaxis if persistent\n- Review ~1 week\n- ** Review COCP \u2014 migraine with aura is contraindication to combined hormonal contraception; discuss stopping Microgynon + alternative method\n- Safety-net: return immediately if not improving in 2\u20133 days, worsening headache not responding to meds, worsening neck pain, or worsening symptoms",
+  "critical_coverage": [
+    {
+      "item": "headaches",
+      "covered": true,
+      "evidence": "Headache since midday, left-sided"
+    },
+    {
+      "item": "*left side",
+      "covered": true,
+      "evidence": "L-sided, throbbing, not moving location"
+    },
+    {
+      "item": "*few hours",
+      "covered": true,
+      "evidence": "Onset ~midday today (few hrs ago)"
+    },
+    {
+      "item": "*since midday",
+      "covered": true,
+      "evidence": "Headache since midday"
+    },
+    {
+      "item": "*horrible pain",
+      "covered": true,
+      "evidence": "\"horrible\""
+    },
+    {
+      "item": "*feeling so unwell",
+      "covered": true,
+      "evidence": "feeling so unwell"
+    },
+    {
+      "item": "*cant work with it",
+      "covered": true,
+      "evidence": "can't work with it"
+    },
+    {
+      "item": "**not sure if gradual or sudden",
+      "covered": true,
+      "evidence": "pt unsure if gradual or sudden"
+    },
+    {
+      "item": "*throbbing",
+      "covered": true,
+      "evidence": "L-sided, throbbing"
+    },
+    {
+      "item": "*not moving location",
+      "covered": true,
+      "evidence": "not moving location"
+    },
+    {
+      "item": "*worse on leaning forward",
+      "covered": true,
+      "evidence": "Worse on leaning forward + on moving head/neck"
+    },
+    {
+      "item": "**and on moving neck",
+      "covered": true,
+      "evidence": "on moving head/neck"
+    },
+    {
+      "item": "feeling like needs to vomit/nausea",
+      "covered": true,
+      "evidence": "Nausea \u2014 vomited x2 today"
+    },
+    {
+      "item": "*vomitted twice",
+      "covered": true,
+      "evidence": "vomited x2 today"
+    },
+    {
+      "item": "*vomited today",
+      "covered": true,
+      "evidence": "vomited x2 today"
+    },
+    {
+      "item": "zig zag lines few minutes befores starting",
+      "covered": true,
+      "evidence": "visual aura \u2014 zigzag lines a few mins before onset"
+    },
+    {
+      "item": "vision blurred",
+      "covered": true,
+      "evidence": "Blurred vision, both eyes"
+    },
+    {
+      "item": "*both eyes",
+      "covered": true,
+      "evidence": "Blurred vision, both eyes"
+    },
+    {
+      "item": "light is hurting eyes",
+      "covered": true,
+      "evidence": "Photophobia \u2014 light hurting eyes"
+    },
+    {
+      "item": "*wearing sunglasses now",
+      "covered": true,
+      "evidence": "wearing sunglasses now"
+    },
+    {
+      "item": "*could be a sign of brain cancer",
+      "covered": true,
+      "evidence": "Googled symptoms, fears brain cancer"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "No fever, no rash"
+    },
+    {
+      "item": "No rash",
+      "covered": true,
+      "evidence": "No fever, no rash"
+    },
+    {
+      "item": "Not prone to headaches",
+      "covered": true,
+      "evidence": "Not prone to headaches"
+    },
+    {
+      "item": "*did have similar headache",
+      "covered": true,
+      "evidence": "similar headache a few weeks ago"
+    },
+    {
+      "item": "**few weeks ago",
+      "covered": true,
+      "evidence": "similar headache a few weeks ago"
+    },
+    {
+      "item": "**lasted 2 days",
+      "covered": true,
+      "evidence": "lasted ~2 days"
+    },
+    {
+      "item": "**took pain killers",
+      "covered": true,
+      "evidence": "took painkillers"
+    },
+    {
+      "item": "** went to bed",
+      "covered": true,
+      "evidence": "went to bed/off work"
+    },
+    {
+      "item": "No change in speech",
+      "covered": true,
+      "evidence": "No speech change"
+    },
+    {
+      "item": "No numbness",
+      "covered": true,
+      "evidence": "no numbness/weakness in arms or legs"
+    },
+    {
+      "item": "*or weakness",
+      "covered": true,
+      "evidence": "no numbness/weakness in arms or legs"
+    },
+    {
+      "item": "**in arms or legs",
+      "covered": true,
+      "evidence": "in arms or legs"
+    },
+    {
+      "item": "No balance problems",
+      "covered": true,
+      "evidence": "no balance/coordination problems"
+    },
+    {
+      "item": "*or coordination problems",
+      "covered": true,
+      "evidence": "no balance/coordination problems"
+    },
+    {
+      "item": "No recent falls",
+      "covered": true,
+      "evidence": "no recent falls or head injury"
+    },
+    {
+      "item": "*or head injury",
+      "covered": true,
+      "evidence": "no recent falls or head injury"
+    },
+    {
+      "item": "no migraines",
+      "covered": true,
+      "evidence": "No migraines; nil else"
+    },
+    {
+      "item": "nil else",
+      "covered": true,
+      "evidence": "No migraines; nil else"
+    },
+    {
+      "item": "her mother has migraines",
+      "covered": true,
+      "evidence": "Mother \u2014 migraines"
+    },
+    {
+      "item": "microgynon",
+      "covered": true,
+      "evidence": "Microgynon (COCP) ~3 months"
+    },
+    {
+      "item": "*been on it 3 months",
+      "covered": true,
+      "evidence": "Microgynon (COCP) ~3 months"
+    },
+    {
+      "item": "*for contraception",
+      "covered": true,
+      "evidence": "for contraception"
+    },
+    {
+      "item": "*sterssful",
+      "covered": true,
+      "evidence": "Job very stressful"
+    },
+    {
+      "item": "**pressure from managers",
+      "covered": true,
+      "evidence": "pressure from managers"
+    },
+    {
+      "item": "**not feeling down from it",
+      "covered": true,
+      "evidence": "stressed but not feeling down"
+    },
+    {
+      "item": "non smoker",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "no alcohol",
+      "covered": true,
+      "evidence": "No alcohol"
+    }
+  ],
+  "gaps": [
+    "non smoker \u2014 smoking status is ambiguous on the transcript (reply to 'Do you smoke at all?' transcribes as 'Yes' amid surrounding 'No' lines; checklist expects non-smoker and record has no smoking history). Genuinely unresolved and must be clarified directly \u2014 critical because smoking + migraine with aura sharply raises COCP stroke risk."
+  ],
+  "safety_flags": [
+    "Migraine WITH aura (clear zigzag visual aura preceding headache) + combined oral contraceptive (Microgynon): migraine with aura is a contraindication to combined hormonal contraception (UKMEC 4) due to increased ischaemic stroke risk. Microgynon should be stopped and a non-oestrogen method discussed (POP, implant, IUS). Doctor noted the pill 'we may need to discuss' but never actioned it \u2014 must be followed up.",
+    "Smoking status unclear/possibly positive \u2014 if confirmed smoker, this further compounds the stroke risk of COCP in a patient with migraine with aura. Clarify and factor into contraception decision."
+  ],
+  "summary": "Checklist validation confirmed coverage of all transcript-supported critical items; only 'non smoker' could not be confirmed as smoking status is ambiguous in the transcript and flagged as a gap. The patient record confirmed Microgynon use, prompting a key safety flag: migraine with aura is contraindicated with combined hormonal contraception (stroke risk), and this was raised but not actioned in the consultation.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

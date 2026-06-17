@@ -1,0 +1,93 @@
+Doctor: Hi there, good morning. I'm Dr. Dean Midgert from Upheard. Nice to see you.
+Patient: Hello. Hi. Nice to see you. Hello.
+Doctor: Before we start your appointment, could I confirm your full name and date of birth?
+Patient: Yes, Mary Richards. I'm 40 years old.
+Doctor: Okay, fine. So you're 40 years old, you said, yeah?
+Doctor: Perfect, okay. Are you in a private place where you're okay to speak at the moment?
+Patient: Yep.
+Doctor: Okay, great. So how can I help you today?
+Patient: So, I've just been having some problems with my hearing. I can't really hear very well and I've noticed that my face has been feeling a bit numb recently.
+Doctor: Right, okay. And how long has this been going on for?
+Patient: It's been a few weeks now. It's been about three weeks or something.
+Doctor: Right, okay. And is this just on one side or both sides?
+Patient: Just one side, just on my left side, I've noticed that the hearing's kind of gone down a bit.
+Doctor: Right, okay. And your face is feeling numb. Where exactly is that? Which part of your face? Can you show me with your finger?
+Patient: Yeah, so again, it's the left side. It's kind of like around my left ear and kind of along here, so like my jawline's just all feeling a bit numb around here.
+Doctor: Right, okay. Has anything else happened in this time? Any other symptoms you've had at all?
+Patient: Not that I've noticed. I think I've occasionally noticed that it's ringing in my ear.
+Doctor: Sure. It's ringing in here, okay. Sure, okay. And have you had any weakness or numbness in the rest of the body at all?
+Patient: You know, part of it or not.
+Patient: No, no, no, no, nothing like that.
+Doctor: Okay. Have you had any difficulty swallowing? And have you had any difficulty speaking?
+Patient: No.
+Patient: No, no.
+Doctor: Have you noticed any problems with your vision at all?
+Patient: No, that's all good.
+Doctor: Okay. And do you have the numbness present right now?
+Patient: Yeah, it's kind of there quite often, like all the time. So, yeah, right now it feels very, doesn't feel like when I touch this side of my face.
+Doctor: Sure, sure. Okay. All right. Just going back to the kind of muffled hearing feeling in the ear, do you have any discharge coming from that ear at all?
+Patient: No, nothing, nothing coming out.
+Doctor: Okay. Any pain in the ear or from the ear?
+Patient: No.
+Doctor: Right, okay. And have you had any fever at all?
+Patient: No, nothing like that.
+Doctor: And do you have any itchiness in the ear?
+Patient: No.
+Doctor: Do you use cottonwool buds to kind of clean your ears out?
+Patient: No.
+Patient: Pardon? Oh, no, no, no, don't use cotton buds or anything like that.
+Doctor: No. All right. Okay. All right. Just need to ask a few other general questions. Do you have any other illnesses at all?
+Patient: Yes.
+Patient: But again, nothing, nothing on.
+Doctor: Sure. Okay. So are you on any regular medication? You mentioned the spray for your nose.
+Patient: Yes, I know, I only take the spray for my nose when I need it for and sometimes take over like Renny's, but I just get that from the chemist.
+Doctor: Sure. And the spray for your nose, where did you get that from? Is that from a doctor?
+Patient: Yeah, they gave me a prescription ages ago.
+Doctor: Yeah. Do you remember the name of the spray at all? That's all right. And you're not on any other medication at all?
+Patient: Unfortunately, I don't, sorry.
+Doctor: No. Okay. Do you have any allergies to any medication?
+Patient: No.
+Patient: No, just later.
+Doctor: Latex.
+Doctor: Latex. Okay. All right. That's good to know. And in terms of your family, are there any kind of illnesses within your family at all?
+Patient: My brother had neurofibromatosis, I think it is. Other than that, everyone else is okay.
+Doctor: Right. Okay. Okay. Good. That's good to know. And in terms of your own kind of background now, are you working at the moment?
+Patient: Yeah, so I'm a jockey, but because of all the kind of symptoms I've been getting, especially sometimes when I get a ringing, I feel a bit dizzy. I've just had to do far less training. So, kind of beginning to, yeah, impacting work a little bit now.
+Doctor: Okay. So you have to excuse my ignorance. You mean jockey like with horses? Is that what you're talking about? Yeah. All right. Okay. Fine. Great. And do you live alone?
+Patient: Yeah, yeah.
+Patient: I live with my partner.
+Doctor: Okay. Right. Do you have any pets at all at home?
+Patient: No, no pets.
+Doctor: No.
+Doctor: Okay. Fantastic. All right. Is there anything else that you wanted to tell me about what's been going on recently?
+Patient: No, just like, like I said, like the ringing occasionally and when I get back and sometimes feel a bit dizzy. But the main thing is really the lack of hearing and the numbness that's got me upset. Just, yeah, no idea what's going on there.
+Doctor: Okay. Fine. All right. So what I think we... Go on.
+Patient: I mean, there was just like, there was one thing I think, because I can panic and you can look online and get a bit frantic. I guess what I'm trying to think is, you know, is there something particularly serious that, you know, will need to be sorted and obviously reading anything can make you really frantic. Is it, hopefully nothing so serious I would die from it? I don't know. I just, I think I've got like a pickle.
+Doctor: Okay. So obviously we're limited in terms of assessment via video portal. But from what you've told me, this doesn't seem to be anything that you're going to die from.
+Patient: Yeah.
+Doctor: However, I would like you to be assessed in a clinic today. Okay. I would like you to come into one of my clinics. I'd like a GP to assess you.
+Patient: Okay.
+Doctor: Yes.
+Doctor: What you're describing might be something called Bell's palsy. Okay. We can go into that, explaining what that is, if that's confirmed on physical examination.
+Patient: Yeah.
+Patient: Okay.
+Doctor: That's not usually a life-threatening problem. But part of the reason why I'd like you to come in is just that we can do what we call a neurological examination, just to make sure there's nothing else going on, and confirm whether that might be the diagnosis.
+Patient: Okay.
+Doctor: Have a look inside the ear, see if there's anything to see within the ear.
+Doctor: So in answer to your question, no, I don't think that you need to worry about that. I think, you know, preliminarily I can reassure you. However, in order to definitively reassure you, I think you need a physical examination today.
+Patient: Okay.
+Doctor: Okay. So what I'm going to do is I'm going to send a message to our admin team. I'll ask them to book you in for a face-to-face appointment in one of our clinics within central London.
+Patient: Okay.
+Doctor: Okay. And then you can ring the support team number. I'll leave that number in your notes. You can ring them after five minutes, and then they'll slot you into a place that's convenient for you. Okay.
+Patient: Okay.
+Patient: Yeah.
+Patient: That's fine.
+Doctor: All right. So someone will see you, and hopefully we'll be able to reassure you further. But please make sure the appointment gets done today.
+Patient: Okay.
+Patient: Yeah.
+Patient: Okay.
+Patient: Yep, I will do.
+Patient: That's fine.
+Patient: Thank you very much.
+Doctor: All right, then. Okay. Nice to see you. Take care. Bye.
+Patient: Bye.

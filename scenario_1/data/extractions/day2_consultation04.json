@@ -1,0 +1,62 @@
+{
+  "cid": "day2_consultation04",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:13:25.017756+00:00",
+  "note": {
+    "presenting_complaint": "Shortness of breath with right-sided back pain on deep inspiration and haemoptysis",
+    "history_of_presenting_complaint": "45F presents with 1/7 history of breathlessness. On deep inspiration she notices a catching pain in the right side of her back. Has coughed up blood on two occasions. Also reports subjective fever (felt warm to back of own hand). Background fatigue and reduced exercise tolerance for ~2/52 prior to this acute episode. Felt palpitations \u2014 can feel her heart beating but HR measured ~66-74 bpm on remote self-palpation. No recent long-haul flight. No known personal or family history of DVT or PE.",
+    "associated_symptoms": [
+      "Haemoptysis \u00d72 episodes",
+      "Pleuritic right-sided back pain",
+      "Subjective fever (not formally measured)",
+      "Palpitations / awareness of heartbeat",
+      "Fatigue ~2/52",
+      "Reduced exercise tolerance ~2/52",
+      "No recent long-haul flight",
+      "No personal history of DVT or PE",
+      "No family history of thromboembolism"
+    ],
+    "past_medical_history": [
+      "SLE (systemic lupus erythematosus)"
+    ],
+    "medications": [
+      "Methotrexate (taken this morning)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "No family history of blood clots"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "",
+      "occupation": "Office worker (desk job)",
+      "living_situation": "Lives alone",
+      "other": [
+        "Has a cat"
+      ]
+    },
+    "examination_findings": [
+      "Remote consultation \u2014 limited examination only",
+      "HR ~66-74 bpm (self-palpated under guidance, 15-second count)",
+      "Capillary refill time: normal on camera assessment",
+      "Oropharynx: examined via camera, no obvious abnormality",
+      "No palpable cervical lymphadenopathy (self-assessed by patient under guidance)",
+      "Appears haemodynamically stable overall"
+    ],
+    "impression": [
+      "Likely community-acquired pneumonia / chest infection \u2014 pleuritic pain, haemoptysis, fever, acute onset 1/7",
+      "Pulmonary embolism considered; no recent long-haul flight, no personal or family Hx DVT/PE \u2014 lower suspicion but cannot exclude without face-to-face assessment",
+      "Lung malignancy raised by patient; considered unlikely given acute presentation over 1/7 with fever, but noted for follow-up if symptoms do not resolve"
+    ],
+    "management_plan": [
+      "Refer for same-day face-to-face GP appointment for full clinical assessment: chest auscultation, BP, temperature, repeat pulse",
+      "Antibiotics anticipated pending examination findings \u2014 not prescribed remotely at this stage",
+      "No prescription issued today",
+      "Support team contact number left in consultation notes for patient to book f2f appointment",
+      "Chest X-ray to be considered if symptoms do not settle or to exclude underlying malignancy"
+    ],
+    "safety_netting": "Patient to contact support team today using number left in notes to book same-day face-to-face GP appointment. Full clinical assessment required before treatment initiated. If symptoms significantly worsen before appointment (increased breathlessness, worsening haemoptysis, collapse), patient should seek urgent/emergency care. Follow-up CXR to be arranged if symptoms do not resolve as expected.",
+    "narrative_note": "Tracy Chaplin, 45F. PMH: SLE. DH: methotrexate (taken this morning). NKDA. // HPC: 1/7 SOB with pleuritic R-sided back pain on deep inspiration. Haemoptysis \u00d72. Subjective fever. Palpitations (feels heartbeat). Background fatigue + reduced exercise tolerance ~2/52. // No recent long-haul flight. No personal/FHx DVT or PE. Non-smoker. Lives alone, office worker, cat. // Remote Ax: HR ~66-74 bpm (self-palpated). CRT normal on camera. Oropharynx unremarkable. No palpable cervical LN. Appears stable. // Impression: likely CAP/chest infection. PE considered \u2014 low risk factors. Malignancy unlikely given acute febrile presentation but to keep in mind if no resolution. // Plan: same-day f2f GP Ax (chest auscultation, BP, temp). Antibiotics likely but deferred pending exam. Support team to book appt \u2014 number in notes. CXR if symptoms persist."
+  }
+}

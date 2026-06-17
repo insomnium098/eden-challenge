@@ -1,0 +1,157 @@
+{
+  "consultation_id": "day2_consultation02",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "S: 53M. Complains of swelling L elbow, noticed ~1 week ago (in shower). Not painful, feels well in himself. Notes area slightly warm and sensation of fluid inside. No injury/trauma. Normal movement of elbow. Sedentary/desk job (not physical). Not had this before.\nFHx: unsure re family rheumatology disease; no known RA/lupus.\nPMHx: osteoarthritis - reports general practitioner-confirmed few yrs ago (EHR records as patient-reported/unconfirmed). 53 yrs old. Nil else of note. Allergic to peanuts.\nDH: NKDA. Nil regular medications.\nSH: fit & active; runs 2-3x/week, plays sports.\n\nO/E - L elbow: swelling over olecranon; bit warmer to touch vs adjacent skin. Tip of elbow not tender to press; area next to swelling feels fluid-like/fluctuant. Dry skin over tip of elbow; no skin problems elsewhere; no history of eczema. No spreading redness - not consistent with septic arthritis.\n\nA: Olecranon bursitis (L elbow). ?other cause joint swelling (inflammatory/rheumatological/gout) to exclude.\n\nP:\n- Ibuprofen 400mg twice daily as required, after food. Stop if heartburn. (OTC.)\n- Bloods posted to home: inflammatory markers, infection markers, rheumatological antibodies, urate/gout screen. Results ~5-6 days.\n- Follow-up (phone/video) after bloods to review joint and results.\n- Safety-net: if elbow becomes very red/painful or redness spreads/intensifies -> contact urgently (?septic arthritis/cellulitis). Patient reassured - not dangerous currently.",
+  "critical_coverage": [
+    {
+      "item": "Elbow problem",
+      "covered": true,
+      "evidence": "Complains of swelling L elbow"
+    },
+    {
+      "item": "*1 week",
+      "covered": true,
+      "evidence": "noticed ~1 week ago (in shower)"
+    },
+    {
+      "item": "*swelling",
+      "covered": true,
+      "evidence": "swelling L elbow"
+    },
+    {
+      "item": "*not painful",
+      "covered": true,
+      "evidence": "Not painful"
+    },
+    {
+      "item": "*feels fine",
+      "covered": true,
+      "evidence": "feels well in himself"
+    },
+    {
+      "item": "*slightly warm",
+      "covered": true,
+      "evidence": "notes area slightly warm"
+    },
+    {
+      "item": "*feels like fluid inside",
+      "covered": true,
+      "evidence": "sensation of fluid inside"
+    },
+    {
+      "item": "*left",
+      "covered": true,
+      "evidence": "swelling L elbow"
+    },
+    {
+      "item": "*no injury",
+      "covered": true,
+      "evidence": "No injury/trauma"
+    },
+    {
+      "item": "*Normal movement",
+      "covered": true,
+      "evidence": "Normal movement of elbow"
+    },
+    {
+      "item": "Job desk based",
+      "covered": true,
+      "evidence": "Sedentary/desk job (not physical)"
+    },
+    {
+      "item": "Not had before",
+      "covered": true,
+      "evidence": "Not had this before"
+    },
+    {
+      "item": "no rheumatoid disease",
+      "covered": true,
+      "evidence": "no known RA/lupus"
+    },
+    {
+      "item": "OA",
+      "covered": true,
+      "evidence": "osteoarthritis - reports general practitioner-confirmed"
+    },
+    {
+      "item": "**few years ago",
+      "covered": true,
+      "evidence": "general practitioner-confirmed few yrs ago"
+    },
+    {
+      "item": "*nil else",
+      "covered": true,
+      "evidence": "Nil else of note"
+    },
+    {
+      "item": "53 years old",
+      "covered": true,
+      "evidence": "53M / 53 yrs old"
+    },
+    {
+      "item": "Nil",
+      "covered": true,
+      "evidence": "Nil else of note"
+    },
+    {
+      "item": "Allergy to peanuts",
+      "covered": true,
+      "evidence": "Allergic to peanuts"
+    },
+    {
+      "item": "NKDA",
+      "covered": true,
+      "evidence": "NKDA"
+    },
+    {
+      "item": "Nil regular medications",
+      "covered": true,
+      "evidence": "Nil regular medications"
+    },
+    {
+      "item": "Bit warmer to touch skin on elbow",
+      "covered": true,
+      "evidence": "bit warmer to touch vs adjacent skin"
+    },
+    {
+      "item": "Tip of elbow not sore to press",
+      "covered": true,
+      "evidence": "Tip of elbow not tender to press"
+    },
+    {
+      "item": "Next to swelling feels fluid like",
+      "covered": true,
+      "evidence": "area next to swelling feels fluid-like/fluctuant"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "c/o",
+      "standard": "complains of"
+    },
+    {
+      "term": "1/52",
+      "standard": "1 week"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "BD",
+      "standard": "twice daily"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 24 critical items are supported by the transcript and covered in the note, with no genuine gaps. Patient record corroborated peanut allergy and nil regular medications (so ibuprofen poses no allergy/interaction conflict), and flagged that the OA history is recorded as patient-reported/unconfirmed in the EHR.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

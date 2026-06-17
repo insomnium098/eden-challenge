@@ -1,0 +1,118 @@
+Doctor: Hello? Yeah I can, can you hear me?
+Patient: Hello. Can you hear me?
+Patient: I can't hear you.
+Doctor: Hi my name is Dr Gohil. I'm one of the physicians that works at Babylon. Are you in a quiet and
+Patient: I am. Yes.
+Doctor: private space today? Good. And can I confirm your name and date of birth please? 74. And
+Patient: It's Joe Bloggs. It's the 7th of June, 1974.
+Doctor: how old does that make you? Perfect. Great. And it says here, it says you're having chest
+Patient: Sorry, 54. I'm supposedly 53.
+Patient: Yeah.
+Doctor: discomfort. Is that correct? Great. Okay. Can you tell me a little bit more about your
+Patient: That is correct. Yes, I'm experiencing a discomfort in my chest.
+Doctor: chest discomfort when it started and how you're feeling at the moment?
+Patient: Sure. It's been ongoing for a couple of hours now.
+Patient: I'll say the discomfort quite suddenly. I was sitting in the garden and if I had to describe where it is, it's somewhere in the middle of my chest.
+Patient: And it's more, it feels more like a pressure. It's a discomfort more than a pain.
+Patient: If I had to describe what that discomfort feeling is, it's like someone sitting on my chest.
+Doctor: Okay. Great. So you've talked about your chest. Are you still in discomfort at the moment?
+Patient: Yeah.
+Patient: Yes, that's it.
+Doctor: Okay. And when it started, how would you rate it out, out of 10? Okay. And how about now? Okay.
+Patient: I'll say about a 7 out of 10.
+Patient: It can be very sort of unbearable and severe pain. 7 is quite manageable. It's quite discomfort.
+Patient: It's still the same.
+Doctor: And tell me before this happened, what were you doing? Okay. Okay. And how often do you do
+Patient: Yeah.
+Patient: I was relaxing.
+Patient: And we're watching Jeremy Kyle.
+Patient: Every other week, so fortnightly.
+Doctor: gardening? Okay. And are you normally fit and well? So are you normally okay to garden as you
+Doctor: would? Great. And apart from this, do you have any other medical problems? Okay. So that's high
+Patient: Yes.
+Patient: High cholesterol and hypertension.
+Doctor: blood pressure and high cholesterol. Do you take any medications for that? Okay. And are you
+Patient: No, I need to get medicine.
+Doctor: allergic to anything? Okay. So let me summarize what you've told me already. You were gardening a
+Patient: I agree.
+Doctor: few hours ago and you experienced chest discomfort, which was roughly 7 out of 10. It feels more like
+Patient: Yeah.
+Doctor: someone's sitting on your chest as opposed to pain. And apart from this, have you noticed anything
+Patient: Yes, that's good.
+Doctor: else unusual, specifically with your breathing? Okay. And is that getting worse or better?
+Patient: Yes, I have.
+Patient: I've got shortness of breath. I feel slightly lightheaded.
+Patient: It's remained the same, although I'll say recently I've noticed in terms of sort of breathing, I've had some difficulty climbing stairs and if I have to sort of walk uphill, there's that sort of challenge as well.
+Doctor: And when you get short of breath when you're walking up the stairs, have you noticed any pain?
+Patient: No pain as such, but there's often calf pain and leg swelling sometimes.
+Doctor: Okay. So let me confirm. You have the pressure at the moment and you have shortness of breath. Is
+Patient: That is correct. Yes.
+Doctor: that correct? So given what you've told me about your past medical history, I think it might be
+Doctor: worth you calling an ambulance, get you to the hospital as soon as possible, because my concern
+Patient: Okay.
+Doctor: is it might be something to do with your heart. So while I talk to you, I will ring an ambulance who
+Patient: Oh, okay.
+Doctor: should come to your address. But in the meantime, I think we should stay on the phone so I can
+Patient: Right.
+Doctor: more information that we can give to the paramedics. Is that okay? It's nothing to worry about at the
+Patient: Okay.
+Patient: Should I be concerned about anything?
+Doctor: moment, but given that you've got high blood pressure and high cholesterol, and you've got
+Doctor: some chest pain, I'm always worried about the heart first before anything else. And we need
+Patient: Okay.
+Patient: Okay.
+Doctor: to look after your heart before anything else. So apart from this lightheadedness and this chest
+Doctor: discomfort, have you noticed anything else unusual? Do you have anything to eat or drink this morning?
+Patient: Yeah.
+Patient: Nothing else unusual. I'm not sure if I spoke to you about nausea.
+Patient: I've noticed nausea, but no vomiting yet.
+Patient: No.
+Doctor: And you still feel nauseous at the moment? So I have a couple of other questions to ask you,
+Patient: I have. Yeah, I am. Yes.
+Doctor: and I'm going to reel them off. So apologies for not letting you talk very much. Have you
+Patient: No, that's fine.
+Doctor: noticed this pressure radiating to your head? And how about your left or right arm? And does
+Patient: No.
+Patient: Yes, there is some pain in my left shoulder now.
+Doctor: that pain go anywhere else to your left arm or to your back? And have you noticed any problems
+Patient: No.
+Doctor: swallowing or drinking water? Good. And have you noticed any problems going to the loo?
+Patient: No.
+Patient: No problems going to be.
+Doctor: And you're normally fit and well apart from the two things you told me about?
+Patient: Yes, however, there are some problems just performing daily activities.
+Patient: Like I said, with the difficulties climbing upstairs and going uphill, I try to limit my daily activity to just moving around the house.
+Patient: Nothing to stress.
+Doctor: And do you live at home with your wife at the moment? Okay. I would suggest if she's there,
+Patient: Yes.
+Doctor: you let her know that you'll both be having an adventure to the hospital today, so she might
+Doctor: need to get your things together. The ambulance should be there very soon. In the meantime,
+Patient: Okay.
+Patient: Okay.
+Patient: Okay.
+Doctor: I would suggest that you stay calm and have some water if you need to. Don't take any of those
+Patient: Right.
+Doctor: medications. The paramedics should be with you very shortly. So when they do come, there are
+Patient: Okay.
+Patient: Right.
+Doctor: two things they will be worried about. The one is your chest, so your heart, and the second is your
+Patient: Okay.
+Patient: Yes.
+Doctor: breathing, which is your lungs. So they will give you lots of things to breathe through and attach
+Patient: Okay.
+Doctor: things to your arms, just to check things like your blood pressure and your heart rate. So don't
+Doctor: be worried. And when you get to the hospital, you'll be seen by a consultant pretty much immediately.
+Patient: Okay.
+Patient: Okay.
+Patient: That's reassuring.
+Doctor: Right. Sure. So I will let the paramedics do their job. And when you're at the hospital,
+Doctor: the consultant would normally call me within a couple of minutes to let me know how everything's
+Patient: Oh, that's great.
+Doctor: going. Great. I'll book another appointment to see you soon, once you've had your adventure. No
+Patient: Okay.
+Patient: Thank you so much.
+Doctor: problems. Do you have any questions for me? Great. Thank you very much.
+Patient: No questions. I'll just await the.
+Patient: No problem. I'll speak to you soon.
+Patient: Thank you so much.
+Patient: Bye.

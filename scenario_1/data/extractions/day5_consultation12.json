@@ -1,0 +1,58 @@
+{
+  "cid": "day5_consultation12",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:37:12.475520+00:00",
+  "note": {
+    "presenting_complaint": "Headache",
+    "history_of_presenting_complaint": "28F with new onset left-sided occipital headache starting mid-morning yesterday. Unusual for her \u2014 no prior headache history. Throbbing in character, built up gradually over a short period. Severity 8/10. No variation with time of day, position (lying, standing, bending), coughing or sneezing. Took OTC ibuprofen (Nurofen) \u2014 no benefit. Slept through the night. No identifiable precipitant; no recent stress, dietary or lifestyle changes identified.",
+    "associated_symptoms": [
+      "No nausea",
+      "No vomiting",
+      "No tingling",
+      "No numbness",
+      "No weakness",
+      "No blurred vision",
+      "No eye pain",
+      "No visual disturbance / photopsia",
+      "No photophobia",
+      "No fever",
+      "No rigors or sweating",
+      "No rash",
+      "Neck stiffness not mentioned but used as safety-netting criterion"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Ibuprofen 400mg (Nurofen) \u2014 OTC, taken yesterday, no effect"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Mother: hypertension",
+      "Mother: migraines"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Denies regular alcohol use",
+      "occupation": "Designer",
+      "living_situation": "Lives with partner",
+      "other": [
+        "No work missed due to headache",
+        "BP not checked recently"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "New onset unilateral throbbing headache \u2014 ? migraine (family history in mother)",
+      "? tension-type headache",
+      "No red flag features identified at this time"
+    ],
+    "management_plan": [
+      "Prescribe stronger NSAID-class analgesia (doctor described as 'similar to ibuprofen but stronger' \u2014 not named in consultation); to be taken regularly with food, not concurrently with ibuprofen",
+      "Paracetamol may be taken alongside prescribed analgesia",
+      "Rest and good hydration advised",
+      "Return/re-contact if: pain worsening, new symptoms (fever, rash, vomiting, neck stiffness), or recurrent episodes \u2014 further plan to be made"
+    ],
+    "safety_netting": "Advised to seek urgent review if headache worsens, or if new symptoms develop: fever, rash, vomiting, neck stiffness. If not settling within 1\u20132 days after prescribed medication, to call back. Recurring episodes to prompt further review and management plan.",
+    "narrative_note": "28F, new onset L-sided occipital throbbing HA, 8/10, started mid-morning yesterday, built gradually. Unusual \u2014 no prior HA Hx. No change with posture/valsalva. Tried OTC ibuprofen \u2014 no benefit. Slept OK. // No nausea/vomiting, no visual disturbance, photophobia or photopsia, no focal neurology, no fever, no rash. // PMH: nil. DH: OTC ibuprofen (taken yesterday). Allergies: nil. FH: mother \u2014 HTN + migraines. SH: lives w/ partner, works as designer (not off work), non-smoker, no alcohol. BP not checked recently. // Imp: new unilateral throbbing HA \u2014 ? migraine, ? tension-type; no red flag features. // Plan: Rx stronger NSAID analgesia (not concurrent w/ ibuprofen), +/- paracetamol, rest, hydration. Safety-netted re: worsening, fever, rash, neck stiffness, vomiting \u2014 re-contact if no improvement in 1\u20132/7 or recurrence."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "consultation_id": "day5_consultation05",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Nicola, F. Currently in Italy. Consultation by phone (Babylon).\n\nPresenting complaint: Central lower abdominal pain x2 days. Feels hot & sweaty.\n\nHistory of presenting complaint:\n- Central lower abdominal pain, 2 days. No prior episodes.\n- Nausea, no vomiting.\n- Constipated last week, now resolved. Last bowels open 2h ago.\n- Slight blood in urine (pink-tinged).\n- No dysuria. Mild increased urinary frequency (also increased fluid intake). Increased thirst.\n- Temp self-measured 37C (1h ago), not raised on other occasions.\n- No epigastric pain/reflux.\n- No vaginal discharge. No back pain. No abnormal smell to urine.\n- No recent foreign travel. No similar problems before.\n\nGynae: Regular periods. No intermenstrual/postcoital bleeding. Previous contraceptive implant (had ~1yr, removed, now none).\n\nPast medical history: Nil significant (coughs/colds only).\nAllergies: AMOXICILLIN.\nMedications: None regular, no over-the-counter.\nFamily history: Mother - breast cancer (treated early, in remission).\nSocial history: Lives with parents. Non-smoker. No recreational drugs. Alcohol ~4 beers/week (1 per occasion).\n\nImpression: ?Urinary tract infection.\n\nPlan:\n- 3-day course of antibiotics, twice daily, via allocated Babylon pharmacy. Start ASAP.\n  *** Patient allergic to amoxicillin - antibiotic agent not named in transcript; ensure prescribed agent is NOT amoxicillin/a penicillin (e.g. nitrofurantoin or trimethoprim per local UTI guidance, checking suitability). ***\n- Safety-net: if pain worsens, high temperature, back pain, new or recurrent symptoms, or not improving -> contact again; may need face-to-face examination.\n\nNote: Pink/blood-tinged urine reported but not fully explored. Pregnancy status/LMP not explicitly clarified in a woman of reproductive age - advise confirming before/with antibiotic prescription. Some language/communication difficulty during consultation - interpret symptom reliability with mild caution.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Patient has documented amoxicillin allergy; a UTI antibiotic was prescribed but not named in the transcript - prescriber must confirm the chosen agent is not amoxicillin or another penicillin.",
+    "Pregnancy status/LMP not clarified in a woman of reproductive age before antibiotic prescribing - confirm prior to/with prescription."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "BO",
+      "standard": "bowels open"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "UTI",
+      "standard": "urinary tract infection"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; note built from transcript as ground truth. Patient record confirmed an amoxicillin allergy - since the prescribed UTI antibiotic was not named in the transcript, this is flagged to ensure a penicillin is not used; pregnancy status was also not clarified before prescribing.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

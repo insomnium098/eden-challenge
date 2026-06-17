@@ -1,0 +1,56 @@
+{
+  "cid": "day5_consultation01",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:29:40.339016+00:00",
+  "note": {
+    "presenting_complaint": "Headache for ~1 day",
+    "history_of_presenting_complaint": "First-ever headache, onset yesterday morning on waking. Left-sided, throbbing in character, comes and goes (fades but does not fully resolve). Photosensitive \u2014 worse in bright/sunlit rooms, has stayed indoors. Better lying down. No clear positional worsening on lying flat or bending. Not worse on cough/sneeze. Period ~1 week ago, no clear menstrual link. Recent work-related stress. Self-medicating with paracetamol at home. Not been to work since onset.",
+    "associated_symptoms": [
+      "Photophobia",
+      "No nausea or vomiting",
+      "No visual disturbance",
+      "No abnormal smells or tastes",
+      "No fever (not measured, does not feel feverish)",
+      "No coryzal symptoms",
+      "No skin changes or rash",
+      "No weakness, tingling or numbness in limbs",
+      "Eating and drinking normally",
+      "No worsening on cough or sneeze"
+    ],
+    "past_medical_history": [
+      "Contraception (unspecified type, commenced ~6 years ago)"
+    ],
+    "medications": [
+      "Contraceptive pill (unspecified, ~6 years)",
+      "Paracetamol PRN (self-prescribed for current headache)"
+    ],
+    "allergies": [
+      "Aspirin \u2014 causes nausea/vomiting"
+    ],
+    "family_history": [
+      "Mother: hypertension, migraines"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Social drinker \u2014 few drinks at weekends",
+      "occupation": "Working; off work since headache onset; reports recent work-related stress",
+      "living_situation": "Lives with housemates/friends",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Likely first migraine \u2014 unilateral throbbing headache with photophobia, no prior headache history, positive maternal family history of migraine",
+      "No red flag features identified (no fever, no rash, no focal neurology, no postural/exertional component)"
+    ],
+    "management_plan": [
+      "Trial ibuprofen (NSAID) combined with paracetamol \u2014 advised patient has tolerated NSAIDs previously",
+      "Ensure adequate hydration",
+      "Arrange BP check (not checked for ~6 months; maternal history of hypertension)",
+      "Advised to obtain thermometer at home",
+      "If headaches recur or show menstrual/trigger association, further review for prophylaxis/migraine management"
+    ],
+    "safety_netting": "Return urgently if headache worsening, develops high temperature, new rash (meningism), or any new neurological symptoms. Contact immediately if any of the above occur. Review if persistent or recurrent headaches.",
+    "narrative_note": "Gemma Smith, 20/04/1990. HPC: First-ever headache, onset yesterday AM on waking. L-sided, throbbing, comes and goes. Photophobic \u2014 staying indoors. Better lying down. No postural/exertional/cough component. Period 1/52 ago. Work stress ++. Self-treating with paracetamol. Associated Sx: photophobia; no N&V, no visual \u0394, no focal neurology, no fever/rash/cold Sx, eating/drinking OK. PMH: Nil significant. On contraception x6 years (type not specified). DH: Contraceptive (unspecified), paracetamol PRN. Allergy: Aspirin (nausea). FH: Mother \u2014 HT + migraines. SH: Lives with friends; social ETOH (few drinks weekends); non-smoker; work stress. O/E: Remote consultation \u2014 no formal examination. Impression: Likely first migraine \u2014 unilateral throbbing HA + photophobia, FH +ve, no red flags. Plan: Trial NSAID + paracetamol; hydration; BP check; advise thermometer at home. Safety net: return immediately if \u2191temp, rash, worsening HA, focal neurology. F/U if recurrent/menstrually-linked HA for migraine management review."
+  }
+}

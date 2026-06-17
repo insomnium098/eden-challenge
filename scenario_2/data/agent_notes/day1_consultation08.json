@@ -1,0 +1,44 @@
+{
+  "consultation_id": "day1_consultation08",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Fiza, 26F, primary school teacher, lives alone.\n\nPresenting complaint: Dry, itchy skin - few days.\n\nHistory of presenting complaint:\n- Dry, itchy skin mainly on arms and hands; started a few days ago\n- ? Triggered after swimming (had swum before; not first time)\n- Skin red. No spots, no cracked skin, no bleeding/discharge\n- Self-treating with coconut butter for past few days - not helping itch\n- No fevers, no sweating, no vomiting\n- Feels generally tired; ongoing work stress (school/children)\n- Appetite normal; eating & drinking normally; bowels normal; urinary symptoms normal\n\nBackground (from prior record):\n- Past medical history: Lactose intolerance. No prior skin problems (no eczema/dermatitis)\n- Medications: Microgynon (combined oral contraceptive pill); no other meds\n- Allergies: No known drug allergies\n- FHx: Father - asthma; Mother - hay fever. No FHx skin disease\n- SHx: Lives alone; non-smoker; no alcohol; no recreational drugs; recent stress ++\n\nExamination: Not performed (remote consultation).\n\nImpression: Likely contact dermatitis, ? triggered by swimming (chlorine), affecting arms and hands.\n\nPlan:\n- Patient information leaflet on dermatitis\n- Topical steroid cream for inflammation\n- Emollient for dry skin - apply liberally throughout the day\n- Over-the-counter antihistamine (chlorphenamine or loratadine) for itch\n- Paracetamol not indicated\n- Safety net: review in 1 week if not improving / sooner if worsening\n\nSafety check: No allergy conflict (no known drug allergies); no interaction with Microgynon.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "COCP",
+      "standard": "combined oral contraceptive pill"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "waterworks",
+      "standard": "urinary symptoms"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; the note reflects only what the transcript supports. The patient record was available and consistent with the transcript (occupation, lives alone, lactose intolerance, Microgynon, NKDA), and confirmed no allergy or medication interaction concerns with the proposed topical steroid, emollient or antihistamine plan.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

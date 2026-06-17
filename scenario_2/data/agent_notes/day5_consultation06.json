@@ -1,0 +1,75 @@
+{
+  "consultation_id": "day5_consultation06",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Barbara Kolder, DOB 04/10/1984. Female. Graphic designer. Lives with brother + mother.\n\nPresenting complaint: Diarrhoea + vomiting, 3 days.\n\nHistory of presenting complaint:\n- Diarrhoea ~3 days; initially watery, now loose; >=4x today\n- Subjective fever (\"boiling\"/\"roasting\") - not measured (no thermometer)\n- Nausea + vomiting: vomiting everything incl fluids; last vomit ~2h ago after breakfast; unable to keep fluids/food down\n- Abdominal pain central/periumbilical, colicky - comes and goes with urge to defaecate then eases\n- No blood in stool or urine\n- Passing urine OK, last ~1h ago; colour not observed\n- No rash\n- Bowels normally regular, once daily AM; no prior diarrhoea/constipation\n- No travel abroad\n- Sick contact: brother with similar symptoms few days; reports outbreak at his school\n- Last menstrual period 2 weeks ago; menstrual cramps only\n\nPast medical history: Nil. No prior abdominal problems/surgery.\n\nDrug history: Vitamin D daily; ibuprofen as required for menstrual cramps. (EHR lists \"Vitamins\" - consistent.)\n\nAllergies: None recorded in EHR (not explicitly asked in consultation).\n\nSocial history: Non-smoker; occasional alcohol (~1 pint/week per record). No recreational drugs. Not sexually active, no contraception.\n\nSelf-management: ORS (salt-sugar mix) 3x/day for 2 days - ineffective as vomiting it back. Has missed work today.\n\nImpression: Likely infectious gastroenteritis (viral - sick contact + school outbreak); cannot exclude bacterial cause. At risk of dehydration.\n\nPlan:\n- Continue ORS, tiny frequent sips to avoid overfilling stomach/vomiting\n- Light bland diet (toast/biscuit); avoid fruit, vegetables, milk\n- Urgent clinic appointment for hydration assessment + stool sample\n- Safety-net: if more unwell -> accident and emergency; call back if deteriorating\n- Book appointment via support line",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Patient uses ibuprofen (NSAID) as required for menstrual cramps - NSAIDs best avoided during acute gastroenteritis/dehydration (gastric irritation, renal risk if volume-depleted); not currently in acute use but worth noting.",
+    "Allergy status not explicitly elicited during consultation (none recorded in EHR) - confirm before any future prescribing."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "N+V",
+      "standard": "nausea and vomiting"
+    },
+    {
+      "term": "abdo",
+      "standard": "abdominal"
+    },
+    {
+      "term": "PU",
+      "standard": "passing urine"
+    },
+    {
+      "term": "LMP",
+      "standard": "last menstrual period"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "2/7",
+      "standard": "2 days"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; the note reflects only what the transcript supports. The patient record confirmed demographics, vitamins, social history, LMP and no foreign travel, and flagged the patient's PRN ibuprofen as an NSAID best avoided during acute gastroenteritis/dehydration, plus that allergy status was not explicitly asked. Fever was subjective only (not measured) - recommend objective temperature at clinic review.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

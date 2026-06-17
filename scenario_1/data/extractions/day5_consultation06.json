@@ -1,0 +1,52 @@
+{
+  "cid": "day5_consultation06",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:32:36.270396+00:00",
+  "note": {
+    "presenting_complaint": "Diarrhoea and vomiting for 3 days",
+    "history_of_presenting_complaint": "Barbara is a 39F presenting with a 3-day history of diarrhoea, initially watery, now loose. Going to the toilet at least 4 times today. Associated vomiting \u2014 unable to keep anything down including water; last vomited ~2 hours ago after breakfast. Subjective fever \u2014 'literally boiling' but no thermometer to confirm. Periumbilical colicky abdominal pain, which comes and goes and is associated with urge to defecate. Has been self-treating with ORS (salt-sugar mix) 3x/day for 2 days with no improvement. Passed urine ~1 hour ago; colour not checked. Contact history significant: brother has had similar symptoms for a few days and reports a school outbreak. No recent foreign travel.",
+    "associated_symptoms": [
+      "Fever (subjective, no thermometer available)",
+      "Nausea and vomiting \u2014 unable to retain any fluid or food",
+      "Colicky periumbilical abdominal pain associated with urge to defecate",
+      "No blood in stool",
+      "No blood in urine",
+      "No rash",
+      "Passing urine \u2014 last ~1 hour ago"
+    ],
+    "past_medical_history": [
+      "No previous abdominal problems",
+      "Menstrual cramps (regular, managed with ibuprofen PRN)"
+    ],
+    "medications": [
+      "Vitamin D daily",
+      "Ibuprofen PRN for dysmenorrhoea"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Brother \u2014 similar GI symptoms ongoing for several days; community school outbreak reported"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Occasional alcohol \u2014 pint from time to time",
+      "occupation": "Graphic designer \u2014 working from home today due to illness",
+      "living_situation": "Lives with brother and mother",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Infectious gastroenteritis \u2014 likely viral given contact history and community outbreak; bacterial cause not excluded given ongoing symptoms and inability to tolerate fluids"
+    ],
+    "management_plan": [
+      "Urgent clinic appointment arranged to assess hydration status and obtain stool sample for MC&S",
+      "Stool sample to be sent urgently to exclude bacterial cause requiring specific treatment",
+      "Continue ORS with very small frequent sips to reduce vomiting",
+      "Bland diet advised \u2014 toast, biscuits; avoid fruit, vegetables, dairy",
+      "If symptoms worsen or unable to attend clinic, attend A&E urgently",
+      "Patient can call back if deteriorates before appointment"
+    ],
+    "safety_netting": "Urgent clinic appointment being booked today. If feeling more unwell before appointment, patient advised to attend A&E or call back. Red flags discussed include worsening dehydration and inability to retain any fluids.",
+    "narrative_note": "39F (DOB 04/10/1984). HPC: 3/7 hx of D&V. Diarrhoea initially watery, now loose; \u22654x today. Vomiting \u2014 unable to retain fluids or food; last vomited ~2h ago post-breakfast. Subjective fever, no thermometer. Periumbilical colicky pain associated with urge to defecate. Self-treating with ORS 3x/day x2/7 \u2014 no improvement. Last passed urine ~1h ago; colour not noted. No blood PR or PU. No rash. Contact hx: brother with similar sx, community school outbreak reported. No foreign travel. PMH: nil significant; dysmenorrhoea. DH: Vit D daily, ibuprofen PRN. SH: non-smoker, occasional EtOH, graphic designer, lives with brother and mum. Impression: infectious gastroenteritis \u2014 likely viral; bacterial not excluded. Plan: urgent clinic appt \u2014 check hydration, stool MC&S. Advised ORS small frequent sips, bland diet (toast/biscuits), avoid fruit/veg/dairy. If worsening prior to appt \u2192 A&E."
+  }
+}

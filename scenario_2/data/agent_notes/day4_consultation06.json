@@ -1,0 +1,40 @@
+{
+  "consultation_id": "day4_consultation06",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Maria \u2014 DOB 27/03/1990\n\nPresenting complaint:\nSevere left-sided headache, sudden onset this morning (~4 hours ago).\n\nHistory of presenting complaint:\n- Sudden-onset left-sided headache, located behind the left eye\n- Severity 6/10 (patient's reference: renal stone = 10/10)\n- First episode of this nature \u2014 new symptom for patient\n- Associated symptoms: blurred vision with zigzag lines (visual aura); dizziness; photophobia (cannot tolerate screens)\n- Nausea and vomiting \u2014 vomited x2, ongoing nausea\n- Worse on movement; prefers to keep head still\n- Took paracetamol ~3 hours ago \u2014 no relief\n- Red-flag screen: no limb weakness, gait normal/walking in straight line\n- Pregnancy: patient considers it very unlikely\n\nBackground (from prior record):\n- PMH: renal (kidney) stones\n- Family history: mother \u2014 migraines and hypothyroidism\n- Regular medications: none\n- Allergies: no known drug allergies\n\nIdeas, Concerns & Expectations:\nPatient anxious (self-describes as health-anxious); worried about brain tumour or stroke; querying whether she needs accident and emergency review.\n\nImpression:\nFirst presentation of migraine (likely migraine with aura) \u2014 supported by unilateral headache, visual aura, nausea/vomiting, photophobia, worse on movement, and positive family history of migraine.\n\nPlan:\n- Trial ibuprofen + antiemetic (from pharmacy) + sugary carbonated drink\n- Counselled: expect improvement ~30\u201340 min; migraines may last 4\u201372 hrs\n- Same-day appointment offered for full neurological examination if no improvement; can cancel if symptoms resolve\n- Safety-net: report any further problems before appointment",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "ICE",
+      "standard": "ideas, concerns and expectations"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note is built from the transcript. The patient record (renal stones, FHx migraine + hypothyroidism, NKDA, no regular meds, unlikely pregnant) was incorporated and is consistent with the transcript. No allergy/medication/contraindication conflicts identified for the ibuprofen/antiemetic plan given NKDA and no current medications.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

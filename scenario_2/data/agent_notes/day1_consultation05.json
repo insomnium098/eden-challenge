@@ -1,0 +1,109 @@
+{
+  "consultation_id": "day1_consultation05",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Kim \u2014 female, accountant. Lives in roomshare with 2 flatmates (age not recorded).\n\nBackground (prior record): Regular medication Implanon. No prior conditions, no past surgical history, no known drug allergies. Non-smoker, social alcohol.\n\nPresenting complaint: Lower abdominal pain \u2014 2 days.\n\nHistory of presenting complaint:\n- Pain below umbilicus; gradual onset, progressively worsening; burning, constant, localised (no radiation/spread).\n- Still mobile and functioning; constantly aware of pain.\n- Tender on palpation below umbilicus.\n- Felt hot and sweaty \u2014 temperature not measured.\n- Mild nausea, no vomiting.\n- Urine pink in colour (?haematuria \u2014 unable to confirm frank blood); urinary frequency increased; no dysuria/stinging. High fluid + alcohol intake noted.\n- Bowels: constipation last week, now resolved/normal; no diarrhoea.\n- Chest/breathing: nil, no shortness of breath, no cough.\n- No palpitations, headache or visual disturbance.\n\nGynaecological/sexual history:\n- Sexually active, regular partner; last intercourse 4 days ago; unprotected (Implanon only, no barrier method).\n- Last sexually transmitted disease screen normal ~6 months ago; no other partners since.\n- Contraception: Implanon, inserted ~1 year ago.\n- Last menstrual period ~2 weeks ago; cycles ongoing.\n- Pregnancy not suspected but cannot be fully excluded.\n\nPast medical history: Nil. No previous surgery.\nDrug history: Implanon only.\nAllergies: No known drug allergies.\nFamily history: Nil relevant (bowel/gynae).\nSocial history: Non-smoker; social alcohol.\n\nImpression: Lower abdominal pain, cause uncertain \u2014 ?urinary tract infection vs gastrointestinal vs pregnancy-related (ectopic to be considered given Implanon + recent unprotected intercourse).\n\nPlan:\n- Empirical antibiotics: trimethoprim 1 tablet twice daily for 3 days; prescription sent to pharmacy.\n- Pregnancy test advised.\n- Urine testing/investigations offered \u2014 patient opted to trial empirical treatment first.\n- Paracetamol as required; plenty of fluids; cranberry juice for urinary symptoms.\n- Safety-net: return in a few days if not improving, or sooner if worsening abdominal pain, persistent fever/sweats, or vomiting.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Trimethoprim is a folate antagonist and is best avoided in pregnancy (especially first trimester). Pregnancy has NOT been excluded (Implanon, unprotected intercourse 4 days ago, possible implant failure). Pregnancy test should be performed before/at the point of starting trimethoprim.",
+    "Lower abdominal pain + Implanon + recent unprotected intercourse warrants explicit exclusion of ectopic pregnancy; single pregnancy test plus safety-netting may be insufficient.",
+    "Possible drug name discrepancy: doctor said 'trimethoprine' \u2014 interpreted as trimethoprim; confirm intended agent.",
+    "No allergies recorded, so no documented allergy contraindication to trimethoprim."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "abdo",
+      "standard": "abdominal"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "STD",
+      "standard": "sexually transmitted disease"
+    },
+    {
+      "term": "LMP",
+      "standard": "last menstrual period"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "FHx",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "UTI",
+      "standard": "urinary tract infection"
+    },
+    {
+      "term": "GI",
+      "standard": "gastrointestinal"
+    },
+    {
+      "term": "Abx",
+      "standard": "antibiotics"
+    },
+    {
+      "term": "BD",
+      "standard": "twice daily"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "SI",
+      "standard": "intercourse"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "2/7",
+      "standard": "2 days"
+    },
+    {
+      "term": "4/7",
+      "standard": "4 days"
+    },
+    {
+      "term": "6/12",
+      "standard": "6 months"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; the note is built directly from the transcript with prior record enrichment. The patient record (Implanon, no allergies) confirmed background and surfaced a key safety concern: trimethoprim was prescribed while pregnancy has not been excluded \u2014 pregnancy testing and ectopic consideration should precede/accompany treatment.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

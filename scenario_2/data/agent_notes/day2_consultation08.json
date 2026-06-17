@@ -1,0 +1,44 @@
+{
+  "consultation_id": "day2_consultation08",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Sarah Smith, DOB 02/11/1992. Occupation: Nurse.\n\nPresenting complaint: Fever x 7 days, hot & sweaty, generally unwell.\n\nHistory of presenting complaint:\n- Fever ~7 days; hot/sweaty; alternating hot & cold; night sweats; no clear pattern\n- Generalised myalgia\n- Nausea -> reduced oral intake (eating little; fluids only small amounts)\n- Fatigue, generally unwell\n- Taking over-the-counter ibuprofen + paracetamol at recommended dose; only slightly reduces temperature; symptoms persist\n- Review of systems: No cough/coryza/sore throat. No ear pain. No diarrhoea. No neck stiffness. No rash. No joint swelling/tenderness. No urinary symptoms - no dysuria, no frequency. No NEW headache (longstanding chronic central headache related to screen use/weather, occasional migraines - unchanged).\n\nTravel history: Vietnam, returned 4 weeks ago. Mixed urban + rural; trekking & cycling through farmland. Took DAILY malaria prophylaxis + a second tablet on top (names not recalled). Up to date with vaccinations incl. Hepatitis B.\n\nBackground (from prior record):\n- Past medical history: Chronic back pain - under physiotherapy, working diagnosis ?muscular/postural. Hayfever.\n- Drug history: Cerazette (desogestrel).\n- Allergies: No known drug allergies recorded; pollen sensitivity (hayfever).\n- Family history: Father - myocardial infarction, died age 68.\n- Social history: Nurse (struggling at work due to fatigue). Non-smoker. Moderate alcohol. Moderate exercise few times/week.\n\nImpression: Pyrexia of unknown origin in returning traveller (Vietnam, rural exposure). No focus of infection identified on history. Need to exclude malaria and other tropical infection.\n\nPlan:\n- Clinical examination required today - central London clinic OR local accident and emergency (patient able to attend central London today).\n- Bloods: thick & thin blood films (malaria) + inflammatory markers; urgency to be determined by examination findings.\n- Advised NOT to attend work until resolved; sort sooner rather than later.\n- Admin to book in; patient to ring number left in notes; written summary/test request to be added to notes to show at reception/A&E.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "OTC",
+      "standard": "over-the-counter"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "MI",
+      "standard": "myocardial infarction"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note is built from the transcript with prior record enrichment (back pain, hayfever, Cerazette, paternal MI, social history). No allergy/medication/contraindication concerns: plan is investigation-only (malaria films + inflammatory markers), no drug prescribed, and patient has no known drug allergies; recheck interactions if antimalarials/antibiotics started after results.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

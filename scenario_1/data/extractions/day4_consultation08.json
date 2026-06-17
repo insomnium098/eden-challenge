@@ -1,0 +1,54 @@
+{
+  "cid": "day4_consultation08",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:27:47.385677+00:00",
+  "note": {
+    "presenting_complaint": "Fatigue, low energy, difficulty getting up in the mornings",
+    "history_of_presenting_complaint": "Brian, 42M, reports ~2/12 of progressively low energy, difficulty getting up in the mornings, reduced appetite, and trouble sleeping. Symptoms possibly coinciding with starting a new job ~2/12 ago. Previously had no difficulty with eating or daily activities and wishes to return to his baseline. Also noting reduced enjoyment of usual activities (anhedonia), poor concentration, low mood, decreased libido over the same period, and new exertional breathlessness during sport compared to 2/12 ago. Denies suicidal ideation.",
+    "associated_symptoms": [
+      "Insomnia / difficulty sleeping",
+      "Reduced appetite",
+      "Poor concentration / easily distracted",
+      "Low mood",
+      "Decreased libido",
+      "Anhedonia \u2014 not getting usual enjoyment from daily activities",
+      "Exertional shortness of breath on sport (new, ~2/12)",
+      "No change in morning erections",
+      "No visual disturbance",
+      "No suicidal ideation / no thoughts of self-harm or harming others"
+    ],
+    "past_medical_history": [
+      "Hypothyroidism"
+    ],
+    "medications": [
+      "Thyroxine (dose not specified)"
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "family_history": [
+      "Father died by suicide approximately 15 years ago",
+      "Mother well",
+      "Only child; no other family history of depression or psychiatric conditions reported"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "Recently started a new job approximately 2 months ago",
+      "living_situation": "Married (many years)",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Depression \u2014 low mood, anhedonia, fatigue, insomnia, poor concentration, reduced libido, reduced appetite (~2/12)",
+      "Possible suboptimally treated / undertreated hypothyroidism contributing to fatigue and low energy (known hypothyroid on thyroxine)"
+    ],
+    "management_plan": [
+      "Book face-to-face appointment with GP within next few days for physical examination",
+      "Blood tests to investigate (including thyroid function)"
+    ],
+    "safety_netting": "No suicidal ideation confirmed at end of consultation. Patient to attend f2f GP appointment in next few days for examination and investigations. If symptoms worsen or any thoughts of self-harm develop, to seek urgent help.",
+    "narrative_note": "Brian, 42M. HPC: ~2/12 Hx fatigue, low energy, difficulty rising, poor sleep, reduced appetite, poor concentration, low mood, reduced libido. New exertional SOB on sport ~2/12. Symptoms possibly coinciding with new job start 2/12 ago. Anhedonia present. No change in morning erections. No visual Sx. No SI confirmed. PMH: hypothyroidism. DH: thyroxine. NKDA. FH: father died by suicide ~15yrs ago; mother well; only child; no FH depression. SH: married; recently started new job. Imp: ?depression; ?undertreated hypothyroidism. Plan: f2f appt for examination + bloods (incl. TFTs). Safety net: no SI; to seek urgent help if deteriorates."
+  }
+}

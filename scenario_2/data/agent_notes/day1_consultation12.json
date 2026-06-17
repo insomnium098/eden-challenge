@@ -1,0 +1,64 @@
+{
+  "consultation_id": "day1_consultation12",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Robert, 48M. Software engineer. Lives alone.\n\nPresenting complaint: Diarrhoea, 3 days.\n\nHistory of presenting complaint:\n- 3-day history of diarrhoea; watery/loose stools, 5-6x/day. No blood.\n- Onset with vomiting x2 - now resolved.\n- Initial subjective fever, now settled. Reports feeling very weak.\n- Reduced appetite; minimal solid intake.\n- Struggling to maintain hydration (drinks but loses with frequent stools); feels dehydrated.\n- No abdominal pain. No headache/myalgia.\n- No clear trigger identified (?takeaway/restaurant food). No known unwell contacts.\n\nPast medical history: Asthma.\n\nDrug history: Salbutamol (blue) inhaler, as required/infrequent. No other regular meds.\n\nAllergies: NKDA (per record).\n\nFamily history: Father - bowel cancer (died ~10 yrs ago), previous hypertension. Mother - type 2 diabetes.\n\nSocial history: Lives alone. Software engineer; off work 3 days due to illness. Non-smoker. Alcohol - social/infrequent.\n\nImpression: Acute gastroenteritis - likely infective/viral, self-limiting.\n\nPlan:\n- Reassurance: self-limiting, typically 3-5 days.\n- Encourage oral fluids; oral rehydration salts (Dioralyte) from pharmacy.\n- Paracetamol as required for fever/malaise.\n- Remain off work; return only once diarrhoea-free for 24-48h.\n- Safety-net: review if not improving by next week, or call back sooner.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "hx",
+      "standard": "history"
+    },
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "T2DM",
+      "standard": "type 2 diabetes"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; the note reflects the transcript as ground truth. The patient record confirmed prior context (asthma, salbutamol PRN, NKDA) and showed no allergy or drug-interaction concerns with the Dioralyte/paracetamol plan, so no safety flags were raised.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

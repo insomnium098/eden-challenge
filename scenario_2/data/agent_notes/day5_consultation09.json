@@ -1,0 +1,71 @@
+{
+  "consultation_id": "day5_consultation09",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Matt Carter, DOB 14/08/1989, 1 Babylon Avenue. Telephone consultation, Dr Smith.\n\nPresenting complaint: Generalised aching + fatigue/feeling run-down, ~6 weeks.\n\nHistory of presenting complaint:\n- Last well Christmas/New Year. Recent holiday in USA (Yosemite, ~Jan), very active, well during trip - no infections, no diarrhoea/vomiting. Symptoms began ~2 weeks after return (end Jan/early Feb).\n- Reduced appetite / smaller portions; no weight change.\n- No persistent coryzal symptoms, earache, current sore throat, cough, shortness of breath or phlegm.\n- No dysphagia, no abdominal pain, no change in bowel habit, no diarrhoea/vomiting, no PR bleeding, no urinary symptoms/haematuria.\n- Rash (photo shown): back of calf, noticed mid-late Feb by wife; not itchy; faded over ~2 weeks. Coincided with a sore throat and ?mild fever at the time.\n- Frequent walking incl. on holiday; wore shorts + boots; no recalled tick bite but plausible exposure.\n- Arthralgia: aching shoulders, back, hips, knees. No joint swelling (hands/wrists/ankles/toes).\n- No headache, no visual change, no tingling/numbness.\n- Working but reduced effectiveness; daytime tiredness, reduced concentration/engagement; exercising less.\n- Mental health currently good (previously an issue).\n\nPast medical history: Asthma (well controlled, no recent flare); hay fever.\n\nDrug history (per EHR): bd inhaler ?ICS (preventer, daily AM/night); salbutamol PRN (not taken regularly); cetirizine OD (patient described this as \"an anticoagulant / Irazine\" - in fact cetirizine, an antihistamine; documented to avoid future confusion). No allergies recorded.\n\nSocial history: Lives with wife. Non-smoker. Occasional alcohol. Works for a health-technology company.\n\nImpression: 6-week history of fatigue, arthralgia and transient calf rash with possible tick exposure following walking holiday in Yosemite. ?Lyme disease; broader differential for chronic fatigue/aching to be excluded on bloods.\n\nPlan:\n- Bloods: full blood count, U&E, LFTs + Lyme serology.\n- Counselled re Lyme disease/tick exposure; if positive -> specific antibiotic treatment.\n- Patient to book bloods via support line; telephone follow-up ~1 week after tests.\n- Safety-netted; no further questions.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Medication discrepancy: patient described his medication as 'an anticoagulant / Irazine', but EHR records cetirizine (an antihistamine) - clarify patient's medication understanding. No anticoagulant recorded, so no bleeding-risk concern for venepuncture.",
+    "No allergies recorded; no allergy conflict with proposed plan. If antibiotics are later prescribed for Lyme disease, re-confirm allergy status at that point."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "6/52",
+      "standard": "6 weeks"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "1/52",
+      "standard": "1 week"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "D&V",
+      "standard": "diarrhoea/vomiting"
+    },
+    {
+      "term": "FBC",
+      "standard": "full blood count"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "Irazine",
+      "standard": "cetirizine"
+    }
+  ],
+  "summary": "Checklist was unavailable, so no formal critical-item validation was performed; the note reflects the transcript verified against the EHR. The patient record confirmed asthma/hay fever, clarified the holiday location (Yosemite - relevant for tick/Lyme exposure), and resolved the patient's mislabelled medication (\"anticoagulant/Irazine\" is in fact cetirizine), which is flagged for clarification.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

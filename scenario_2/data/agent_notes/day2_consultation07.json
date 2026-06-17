@@ -1,0 +1,35 @@
+{
+  "consultation_id": "day2_consultation07",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "GP at Hand \u2014 remote (telephone/video) consultation\nPt: Tim Gowers \u00b7 DOB 08/08/1958. Identity & privacy confirmed; pt alone, in a private place.\n\nBackground (prior record): Hypertension. Allergy: aspirin (mild). Chronic smoker; FHx ischaemic heart disease; overweight; moderate alcohol. Regular meds not documented \u2014 to be clarified by ambulance team.\n\nPresenting complaint: Central chest discomfort, onset ~2h ago while gardening (kneeling, non-strenuous).\n\nHPC:\n- Central chest pressure \"like someone sitting on chest\"; diffuse, not lateralised.\n- Radiates to L arm and L shoulder.\n- Assoc nausea (no vomiting), sweating, shortness of breath.\n- Symptoms ongoing at time of call.\n- Reports faster heartbeat now (attributes to stress/anxiety); no palpitations earlier today.\n- First such episode; minimal baseline physical activity.\n\nCardiac risk factors: Smoker 10/day x15yrs \u00b7 known hypertension \u00b7 no diabetes \u00b7 cholesterol never checked \u00b7 FHx father died myocardial infarction ~age 60, mother \"heart problems\" \u00b7 alcohol 7-8 pints beer/week \u00b7 overweight.\n\nSocial: Lives alone. Restaurant owner (sushi shop). Front door open; advised to wait near hallway/front door for paramedic access.\n\nAllergy: Aspirin \u2014 mild allergic reaction (throat sensation on swallowing), not life-threatening.\n\nImpression: Suspected acute coronary syndrome / ?myocardial infarction \u2014 ongoing typical chest pain with radiation, autonomic features and multiple risk factors. Time-critical; must be excluded urgently.\n\nPlan:\n- 999 emergency ambulance arranged (colleague tasking) \u2014 emergency, not routine.\n- Clinician staying on line until ambulance arrives, then verbal handover to paramedics.\n- Pre-hospital ECG by ambulance team; transfer to appropriate hospital per findings (?direct PPCI pathway).\n- Aspirin allergy detail communicated and to be flagged to receiving team \u2014 aspirin may still be indicated despite mild allergy; ambulance/hospital to risk-assess.\n- Pt to keep front door open for access; safety-netted.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Aspirin allergy (mild, non-life-threatening) vs likely need for aspirin in suspected ACS \u2014 flag to ambulance/receiving team for risk-benefit decision; mild nature documented so aspirin may still be administered with caution",
+    "Regular medications not documented in record (record notes LAS to clarify) \u2014 unknown if on antihypertensive/statin/anticoagulant; clarify before any drug administration"
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "MI",
+      "standard": "myocardial infarction"
+    }
+  ],
+  "summary": "No clinician checklist was available, so critical-item coverage could not be formally validated; the note is built from the transcript with prior context added from the record. The record confirmed hypertension, aspirin allergy (mild) and living alone, and prompted safety flags re the aspirin allergy vs likely aspirin need in suspected ACS and the unclarified regular medications.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

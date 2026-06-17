@@ -1,0 +1,160 @@
+Doctor: Hello? Hello? Can you hear me okay? That's perfect.
+Patient: Hello? Hello? I can hear you but I can't really see you.
+Patient: Is that okay? Am I meant to just... it's just a connection on the screen.
+Doctor: No, I think it's audio. No, no, it's actually fine.
+Patient: Okay. So, my name is Dan Chowdhury. I am 27.
+Doctor: Now, before I go any further, can I confirm your name and your age?
+Doctor: 27, okay. And how can I help you this afternoon, Dan?
+Patient: So, I've just been having some troubles. Basically, I guess it's been a little
+Patient: while now and I've just been feeling not so great and it's all come from like,
+Patient: it's like basically I think it's diarrhoea and it's like just coming out like loads of it. Like,
+Patient: I go to the toilet and it's just super watery and it, yeah, it doesn't feel very solid. It's
+Patient: so just, it's just pouring straight from my bum and like just coming out and it's,
+Patient: yeah, it's just not, not being very pleasant and like I just,
+Patient: it just kind of hasn't, doesn't feel like it's getting better. So,
+Doctor: Wow, sorry to hear that. It seems like there's a lot going on there.
+Doctor: When did it all start, your symptoms?
+Patient: um, so I think it was a few, when I think about it,
+Patient: so Monday, Tuesday, I saw, I think it was about three, it's been about three days now.
+Doctor: Okay. And is it mainly diarrhoea? So you mentioned watery stools. How many times are you going a day, would you say?
+Patient: Um, so I feel like it's like almost every hour when I'm awake.
+Doctor: Right, wow. Okay, so you're losing a lot of fluid there.
+Patient: So, no, sorry.
+Patient: Yeah, so I mean, I'm trying to drink a lot of water but, yeah, it's just quite a lot and
+Patient: it's, yeah, I think, I feel like it's just, just fluids coming out.
+Doctor: Okay. Have you got any blood in your stools?
+Patient: Um, so I, no, I don't, I don't remember anything like, no, I think it's just nothing like that.
+Doctor: Okay. And any tummy pain? Any pain in your tummy?
+Patient: There's nothing like that.
+Patient: Yeah, I mean, I, it, I feel, I feel a cramp and then, and then I know it's time to go, right? So,
+Doctor: Okay. And where is this cramping pain? Which part of your tummy?
+Patient: around every hour, I just feel something come up and then I have to
+Patient: go. So, yeah, I mean, that's, that's the kind of first sign.
+Patient: It's kind of, I said, when I, if I think about it, it's like,
+Patient: it's like at the bottom. I don't know if that makes sense.
+Doctor: Well, why don't we start with, is it in the middle or is it to one particular side?
+Patient: Um, I, I think it feels pretty, like, in the middle to me, not on any side, left to right.
+Doctor: Okay. And is this pain come and go or is it there constantly?
+Patient: Um, it, it comes and goes, it comes and goes.
+Doctor: Okay. And if I was asking a scale of one to 10, 10 being the worst pain you've ever had, how bad is this pain?
+Patient: Okay. So, like, um,
+Patient: so what do you mean by pain? So, I, I think it's maybe,
+Doctor: Is this pain that's making you double over? Is it 10 out of 10 the worst pain you've ever had or is it more of a kind of a mild pain, like a three out of 10?
+Patient: I guess, so I'm, when I think about it, like when I get it, I can pretend that I don't feel it. So,
+Patient: still sit down and I can still, like, cover it up and people don't really notice. So, I,
+Patient: I don't know what that means, but maybe is that like a six or a seven?
+Doctor: Okay. All right, good. Apart from the pain and diarrhoea, any other symptoms like nausea, vomiting?
+Patient: Um, yeah, I definitely, I definitely feel kind of nauseous. Um, like, I, and like, I've,
+Doctor: Nausea, vomiting. Okay.
+Patient: I've vomited and when I, like, I think it's maybe something to do with, like,
+Patient: whenever I have like milk or something like that, I just feel like I want to
+Patient: vomit. And actually, like, yeah, one time I just like had some milk and I just completely vomited
+Patient: it. Um, I've been trying to avoid it, but, um, yeah. Um, sorry, could you repeat that?
+Doctor: The vomiting is not as prominent as the diarrhoea, is that right? Okay, okay, all right. Any other symptoms like fevers or temperatures?
+Patient: Um, no, no, it's not.
+Patient: Um, so I, yeah, I think I am pretty, I feel kind of really hot all the time and, um, I'm pretty
+Patient: sure I'm burning up. I haven't actually done any temperature reading or anything like that, but
+Patient: it's, uh, yeah, I, I'm sure I'm not, uh, like not a normal temperature.
+Doctor: Okay. Okay, so you're feeling hot, okay. And in terms of your waterworks, are you passing urine okay?
+Patient: Um, yeah, but I guess less frequently maybe. Um, but yeah, it seems to be okay.
+Doctor: Okay, all right. Fine. And you mentioned three days ago was when it all kicked off. Are you aware of any triggers? I mean, have you, for example, gone out, had some takeaway food? Have you been around anyone else with diarrhoea, for example?
+Patient: Um, so I know, so my, um, my brother has had, actually had something like this for,
+Patient: um, he has it as well for five days as well. Um, and I, I, I'm not, yeah, I can't think of what,
+Patient: what the trigger is for me. I mean, my brother normally can deal,
+Patient: deals with this stuff a lot better than me, but yeah, I, that's why.
+Doctor: Is your brother now better?
+Patient: Um, he, so he's been like this for five days. I think he's getting better, but I'm not,
+Patient: I'm not really sure. He said, he said he had, he's had something for a little while as well.
+Doctor: Okay, all right. Are you having anything to eat and drink? I can see you're drinking your coffee, but are you keeping it down? Are you keeping your fluids down?
+Patient: Um, so it just feels like, um, the, the fluids do go down, but it just feels like it's going
+Patient: straight through. It just feels like it's going straight through.
+Doctor: Okay, all right, fine. When was the last time you had anything solid to eat, which you kept in?
+Patient: Um, so I had some, I mean, I had some lunch today, um,
+Patient: but again, it just, it just came, come out pretty loose.
+Doctor: Okay, all right. And Dan, moving forward, are you otherwise fitting well, or do you have any other medical history?
+Patient: Um, so I, um, yeah, I think, I think otherwise I'm fit and well, I, um, yeah, I mean, I, I'm
+Doctor: Good.
+Patient: an okay weight and, um, I, I can't think of any related medical history. Um, I mean, like my,
+Patient: yeah, no, I don't think so.
+Doctor: I'll take it you don't take any regular medications then.
+Patient: So I, um, no, I mean, I I've been taking some like paracetamols and stuff like that lately,
+Patient: but I haven't been, I'm not on any regular medication or anything like that.
+Doctor: Okay. And do you have any allergies to any medications? Okay. And what about any family history? Do you have any family history of bowel problems?
+Patient: Um, so I don't have any allergies that I know of.
+Patient: Um, so with bowel, like does, is the colon like something that.
+Doctor: Yeah, yeah. So what I mean by bowel is the whole gut, really, anything from the mouth to the anus.
+Patient: So my, yeah, my, my dad actually has, um, colon cancer at the moment.
+Doctor: Oh dear, I'm really sorry to hear that. How is he?
+Patient: So, um, from what I heard, he's kind of, so I don't, I don't speak to him that often. So I
+Patient: don't, I don't know the exact details and I don't exactly know the full things of like the steps of
+Patient: cancer and all of that kind of thing, but, um, he's sort of in his third stage. Uh, I'm not sure
+Patient: what that means exactly. Um, and yeah, so yeah, it's, it's, um, he's, yeah, you can, I can see
+Doctor: Yeah, okay.
+Patient: kind of weaker and it's affecting a lot. And, um, that's quite, I guess it's, um,
+Patient: had it for a little while now. Um, so, uh, not my brother, he doesn't live with me. I'm,
+Doctor: I'll make a note of that because it's important to know these kind of details. And socially, tell me more about your home situation. Who's at home with you, Dan?
+Doctor: Okay. And how are things at home? In general, day-to-day life, are you managing okay? Any particular stressors?
+Patient: um, I think in what sense do you mean that?
+Doctor: Yeah.
+Patient: I mean, uh, I think, uh, yeah, it's been, it's been tricky, um, going to work with all of this.
+Doctor: Yeah.
+Doctor: Yeah.
+Doctor: Yeah.
+Patient: Um, I dislike, um, taking time off work. I feel like I just want to go when I can. So I try and
+Doctor: Yeah.
+Doctor: Yeah.
+Doctor: Yeah.
+Patient: go, um, I think at home, uh, yeah, I just haven't really, um, I don't normally actually, um,
+Patient: eat with my family. I normally buy stuff and that kind of thing. So I don't think it's affected
+Patient: them and I haven't really been, I haven't really gone into detail with my sister and my mom about
+Patient: it. Um, yeah, I'd just rather deal with these things. Um, so, um, so I work at a, I work at,
+Doctor: Sure.
+Doctor: You mentioned work, what is it you do for work?
+Patient: um, an office, um, in central London. Um, it's, uh, so I work in government.
+Doctor: A couple of last final couple of questions.
+Doctor: Smoking and alcohol.
+Doctor: Do you do either?
+Doctor: Do you smoke or do you drink much in the way of alcohol?
+Patient: Um, so I, I smoke, um, I smoke, uh, uh, for like socially, but not like regularly. Um,
+Patient: so normally if it's a Friday or something like that, I might, I might have a cigarette or
+Patient: something like that, but, um, not regularly. Sorry? So alcohol, um, I, you know, I might have
+Patient: a beer during the weekdays, maybe, uh, not that many, maybe, um, on Fridays I have more, um,
+Patient: alcohol. Um, but yeah, uh, I love more units. Um, on a, I suppose, um, not every week, but maybe,
+Patient: uh, once or twice a month that, yeah, I'll go out with my friends and drink a lot so that that's,
+Patient: um, yeah. Um,
+Doctor: Well, thank you for sharing with me, that's very helpful to know.
+Doctor: So, Dan, just as a conclusion, just to wrap it all up, I think your symptoms are suggestive
+Doctor: of something called gastroenteritis, a bit of a basic infection of your tummy, of your
+Patient: okay. Okay.
+Doctor: gut.
+Doctor: There's nothing to worry about.
+Doctor: I suspect this will just settle down in the next few days, just like it did for your brother.
+Patient: Uh-huh. Should I just drink like normal water? I just feel like every time I
+Doctor: Make sure you drink plenty of fluids, okay?
+Doctor: And you can, well, air fluid is probably best, but I am obviously worried about the fact
+Patient: drink, it's just coming out. Um,
+Doctor: that you are losing minerals and vitamins, so you can get things like Dirolyte, which
+Doctor: is a fluid replacement which you can get from the pharmacy, it's probably worth recommending
+Doctor: that.
+Patient: do I need like a prescription for that? Okay.
+Doctor: And no, you can just get that over the counter.
+Doctor: You can try just regular paracetamol if you are feeling feverish, but if your symptoms
+Doctor: aren't settling down in the next couple of days, so 48 hours, I want you to give me a
+Doctor: call back, because if you are getting dehydrated, then we need to do further investigations,
+Doctor: okay?
+Doctor: But I think let's see how you are in the next one to two days, and we'll catch up soon,
+Patient: Okay. Okay. Okay. So you're saying that I should, I could, uh, I'll try and buy this
+Doctor: okay?
+Patient: like what, what should I do in terms of, um, food and that kind of thing? Should I just focus
+Doctor: Okay, food dissolving, yeah, absolutely, so clear fluids, you can use soft diet, things
+Patient: on fluids? Okay. Is it okay for me to carry on having like, um, paracetamol and things like that?
+Doctor: like soup, mash, and then gradually build up as much as your body can tolerate, but
+Doctor: really, let's try and keep yourself well hydrated first, okay?
+Doctor: Absolutely, if you are having, if you've got a bit of tummy pain, if you're feeling feverish,
+Doctor: then I think paracetamol is very sensible.
+Patient: Okay. Uh, okay. I'll try. Yeah.
+Doctor: Okay, try and avoid alcohol if you can.
+Doctor: Okay, alright then.
+Patient: Okay. All right. Thank you very much. Thanks. Thanks for helping me out.
+Doctor: Thank you for your help.
+Doctor: Thank you, bye-bye now.

@@ -1,0 +1,51 @@
+{
+  "consultation_id": "day2_consultation10",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Ayrton Warren, date of birth 16/05/1982\nClinician: Dr Dean Mizzle (GP at Hand) - remote consultation, not examined in person.\n\nPresenting complaint:\n- Acute L-sided headache, woke pt ~05:30 today (normally rises 07:00). Still present.\n- History of headaches but never this severe; previous episodes bilateral/frontal cluster, not one-sided.\n- Mild photophobia (eyes sore, tolerable). Transient lightheadedness on waking, resolved.\n- No neck stiffness, no fever, no nausea, no FHx migraine.\n- Slightly better when lying down.\n- Taken paracetamol - minimal benefit.\n\nBackground/past medical history:\n- Anxiety ~2 yrs, on sertraline (confirmed in record).\n- History of less severe frontal headaches (per record).\n- Work stress x ~2 months, late nights, backlog. Mood: frustration ebbs/flows, not persistently low.\n- No suicidal ideation / self-harm thoughts.\n- No hypertension; blood pressure never previously checked. No other illnesses.\n- FHx: mother anxiety; no physical illness, no migraine.\n\nSocial: lives with partner. Non-smoker. Cat at home. Runs ~3x/week. Diet self-described unhealthy.\n\nAllergies: none known (consistent with record).\n\nImpression: Likely tension-type headache (work stress, anxiety history) vs migraine (unilateral, photophobia). No red-flag features elicited.\n\nPlan:\n- Start ibuprofen at migraine dosing (first line); may continue paracetamol.\n- Consider self-certified week off work.\n- Self-refer to local counselling service (link to be provided).\n- Sleep hygiene 7-8h/night; fluids 1.5-2L/day (excl tea/coffee).\n- Follow-up in 1 week; if not improving consider bloods / further investigations.\n- Safety-net: low threshold to call back if worse; red-flag headache information to be provided.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Ibuprofen prescribed alongside current sertraline (SSRI): NSAID + SSRI combination increases GI bleeding risk - not a contraindication but consider gastroprotection and counsel on GI symptoms, especially with higher migraine-dose ibuprofen.",
+    "Blood pressure never previously checked in a patient now presenting with headache - consider obtaining a BP reading at follow-up."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "Hx",
+      "standard": "history"
+    },
+    {
+      "term": "dizziness",
+      "standard": "lightheadedness"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "SI",
+      "standard": "suicidal ideation"
+    },
+    {
+      "term": "ix",
+      "standard": "investigations"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note reflects the transcript and prior record only. The patient record confirmed anxiety/sertraline and no allergies, and prompted two safety flags: a sertraline-ibuprofen GI bleed interaction not discussed in the consultation, and that blood pressure has never been checked in a patient now presenting with headache.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

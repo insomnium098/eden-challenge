@@ -1,0 +1,64 @@
+{
+  "consultation_id": "day1_consultation07",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "50M. Unwell/run down ~4\u20135 days (onset Saturday).\n\nPresenting complaint:\n- Cough: mostly dry, worse in mornings, minimal phlegm.\n- Coryza / runny nose. Sore throat + hoarse voice (also shouts at football \u2013 ?contributory).\n- Mild ear dullness / reduced hearing \u2013 longstanding, ?age-related.\n- Shortness of breath: mild. No chest pain, no chest tightness.\n- Subjective fevers/sweats (night sweats, throwing covers off) \u2013 not measured, no thermometer.\n- Diarrhoea day 1 only, now resolved. No nausea/vomiting, no abdominal pain.\n- Appetite ok; eating/drinking ok.\n- Generalised joint stiffness (elbows, knees) \u2013 ?age, ?viral myalgia.\n- No recent travel. No clear dietary trigger. (Out for meal Sat \u2013 wife's promotion.)\n\nPast medical history (per record): Type 2 diabetes; hypertension (patient recalls being told blood pressure high previously); obesity.\nMedications (per record): metformin, lisinopril, aspirin (patient: aspirin occasional/as required).\nAllergies: no known drug allergies.\n\nSocial history: Lives with wife (children moved out). Works in steel/manufacturing factory.\nAlcohol ~9 pints/week (record: >14 units/wk; previously advised to cut down).\nSmoker \u2013 cutting down, using vape.\n\nImpression: Self-limiting viral illness / ?early influenza. Not clinically concerned. No features of chest infection on history.\n\nPlan:\n- Rest, fluids, regular paracetamol for fevers/aches.\n- Delayed (backup) script: amoxicillin 1 tab three times daily \u2013 start only if not improving in 24\u201348h (persisting breathlessness/feeling run down).\n- Diabetic \u2013 advise good hydration / sick-day awareness; viral illness may affect glycaemic control.\n- Safety net: return for review next week if not better, or sooner if worsening breathlessness/chest pain/high fever.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "5/7",
+      "standard": "5 days"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "N&V",
+      "standard": "nausea and vomiting"
+    },
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "TDS",
+      "standard": "three times daily"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note was built directly from the transcript and standardised terminology. The patient record confirmed established type 2 diabetes, hypertension and obesity with regular metformin/lisinopril/aspirin and NKDA \u2014 supplying prior context but raising no safety flags, as the planned delayed amoxicillin script and paracetamol are not contraindicated against the recorded allergies/medications.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

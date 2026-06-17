@@ -1,0 +1,52 @@
+{
+  "cid": "day1_consultation02",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:03:40.545545+00:00",
+  "note": {
+    "presenting_complaint": "Sore, red, itchy skin for ~4 days affecting chest, hands, and inside elbows.",
+    "history_of_presenting_complaint": "31M with background of eczema presents with 4/7 history of very itchy, sore, red skin affecting chest, hands, and antecubital fossae \u2014 more widespread than previous eczema which was limited to arms. Skin cracked in areas. Symptoms disturbing sleep and concentration at work; unable to go hiking as planned. No identifiable trigger identified \u2014 no change in shower gel, clothing, or other products. Previously prescribed steroid cream and a shower product for eczema which helped at the time; tried these again but ineffective this episode. Bought OTC steroid cream from pharmacy \u2014 not helping. Tried OTC antihistamines \u2014 minimal benefit. Taking daily showers in attempt to ease itch.",
+    "associated_symptoms": [
+      "No bleeding from skin",
+      "No pus or discharge",
+      "Cracked skin in affected areas",
+      "No fever or temperature",
+      "No cough or breathlessness",
+      "Bowels working normally",
+      "Passing urine normally",
+      "No facial involvement"
+    ],
+    "past_medical_history": [
+      "Eczema \u2014 previously treated with topical steroid cream and emollient wash",
+      "Asthma \u2014 in the past, resolved, no longer active"
+    ],
+    "medications": [],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Social drinker \u2014 few beers per week; reports drinking more in the past",
+      "occupation": "Project manager at a pharmaceutical company",
+      "living_situation": "Lives with flatmates; aged 31",
+      "other": [
+        "Enjoys hiking at weekends"
+      ]
+    },
+    "examination_findings": [
+      "Remote consultation \u2014 rash viewed via video; doctor noted appearance consistent with eczema"
+    ],
+    "impression": [
+      "Eczema flare \u2014 more extensive than previous episodes"
+    ],
+    "management_plan": [
+      "Prescribe stronger prescription-strength topical steroid",
+      "Prescribe emollient for use in bath and shower",
+      "Use steroid and emollient regularly for 7\u201310 days before reassessing",
+      "Prescribe fexofenadine (stronger antihistamine \u2014 OTC antihistamines previously tried without benefit)",
+      "Advise patient to keep a trigger diary \u2014 clothing, soap, shower gels",
+      "Review in 1 week if symptoms not improving"
+    ],
+    "safety_netting": "Return to see doctor in 1 week if symptoms are not improving after using prescribed treatments.",
+    "narrative_note": "31M. PC: 4/7 itchy, sore, red skin \u2014 chest, hands, antecubital fossae. More widespread than previous eczema (previously arms only). Skin cracked; no bleeding/pus/discharge. Disturbing sleep and work concentration. No identifiable trigger. Tried previous eczema Rx (steroid cream + shower emollient) \u2014 ineffective this episode. Tried OTC steroid cream and OTC antihistamines \u2014 no benefit. PMH: eczema, childhood asthma (resolved). No regular Rx. No allergies stated. SH: lives with flatmates, PM at pharmaceutical company, non-smoker, few beers/week. Remote consult \u2014 rash seen via video, appearance consistent with eczema flare. Imp: eczema flare. Plan: Rx stronger topical steroid + emollient (bath/shower use), fexofenadine. Trigger diary advised. RV 1/52 if no improvement."
+  }
+}

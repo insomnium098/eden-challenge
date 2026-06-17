@@ -1,0 +1,61 @@
+{
+  "cid": "day2_consultation10",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:17:22.465941+00:00",
+  "note": {
+    "presenting_complaint": "Left-sided headache, woke from sleep",
+    "history_of_presenting_complaint": "Ayrton Warren, M, DOB 16/05/1982. Woke at ~0530 (normally rises 0700) with left-sided headache, still present at time of consultation. Rates it as more severe than previous headaches. Previous headaches typically frontal/bilateral and less severe; this episode more prominently left-sided \u2014 a new pattern for him. Mild photosensitivity (eyes a little sore but manageable). Felt dizzy on first getting up this morning; dizziness now resolved. Took paracetamol this morning with minimal effect. Currently under significant work stress for ~2 months \u2014 late nights, large backlog; has been doing a lot of late nights. Anxiety background, on sertraline.",
+    "associated_symptoms": [
+      "Mild photosensitivity \u2014 eyes sore in bright light but tolerable",
+      "Dizziness on waking this morning, now resolved",
+      "No nausea currently",
+      "No neck stiffness",
+      "No fever",
+      "Denied suicidal ideation"
+    ],
+    "past_medical_history": [
+      "Anxiety \u2014 diagnosed approx 2 years ago, on sertraline",
+      "Recurrent headaches \u2014 less severe, typically frontal/bilateral"
+    ],
+    "medications": [
+      "Sertraline (dose not stated)",
+      "Paracetamol \u2014 taken this morning (OTC, self-administered)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Mother: anxiety",
+      "No family history of migraine",
+      "No other significant family medical history"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "",
+      "occupation": "Knowledge/office worker \u2014 significant work stress, late nights, backlog x2/12",
+      "living_situation": "Lives with partner",
+      "other": [
+        "Has a cat",
+        "Runs approx 3x/week",
+        "Diet self-described as unhealthy"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Tension-type headache \u2014 likely precipitated by work stress, poor sleep, possible dehydration/fatigue",
+      "Migraine \u2014 unilateral distribution, photosensitivity supporting feature; no family history of migraine"
+    ],
+    "management_plan": [
+      "Ibuprofen first-line (higher therapeutic dose as per migraine guidelines); more effective than paracetamol for migraine",
+      "Continue paracetamol as adjunct if desired",
+      "Consider 1 week self-certified time off work to reduce stress trigger",
+      "Self-refer to local counselling service \u2014 link to be provided in notes",
+      "Optimise sleep: minimum 7\u20138 hours per night",
+      "Increase fluid intake: minimum 1.5\u20132 litres/day (excluding tea/coffee) \u2014 dehydration as potential contributing factor",
+      "Follow-up appointment in 1 week with Dr Mizzle or colleague",
+      "If not improving at review, consider blood tests and further investigation",
+      "Link to red flag headache symptoms to be included in consultation notes"
+    ],
+    "safety_netting": "F/U in 1/52. Low threshold to contact surgery sooner if headache worsens, changes in character, or new symptoms develop. Red flag headache information to be shared in post-consultation notes for patient reference.",
+    "narrative_note": "Ayrton Warren M 42y. Remote consultation. HPC: Woke 0530 (~1.5h early) with L-sided headache, still present. Hx of frontal headaches previously but less severe and bilateral \u2014 this episode more unilateral, new for him. Mild photosensitivity. Dizzy on waking AM, now resolved. Paracetamol taken this AM, minimal effect. Significant work stress x2/12, late nights, poor sleep. No neck stiffness. No fever. No nausea. Denied SI. PMH: Anxiety x2y. Recurrent headaches (less severe). DH: Sertraline. Paracetamol today. No known allergies (not explicitly stated). FH: Mother \u2014 anxiety. No FH migraine. SH: Lives with partner. Non-smoker. Runs 3x/week. Diet self-described unhealthy. Impression: Tension headache vs migraine (unilateral, photosensitivity; precipitants \u2014 stress, sleep deprivation, possible dehydration). Plan: Ibuprofen 1st line for migraine. Continue paracetamol if desired. Consider 1/52 self-cert. Self-refer counselling (link provided). Optimise sleep 7\u20138h/night, fluids 1.5\u20132L/day. F/U 1/52 \u2014 if no improvement, bloods and further Ix. Red flag headache info shared in notes."
+  }
+}

@@ -1,0 +1,113 @@
+Patient: Hello. Hello, I'm Rehman.
+Doctor: Hello, I'm Dr. Smith from Babylon. Hi there, can you confirm your full name, date
+Doctor: of birth and the first line of your address please?
+Patient: Okay, my name is Rehman and I'm 23 years old.
+Doctor: Okay, can you confirm your date of birth and the first line of your address? Okay, and
+Patient: I was born in 1996.
+Patient: And my address is 60 Sloan.
+Doctor: your address? Yep. Okay, and are you in a private place you can have a consultation?
+Patient: Yes, definitely. Yes.
+Doctor: Okay, what can I do for you today? What can I do for you today? Right, okay, and when
+Patient: Yeah, sorry, I can't hear you.
+Patient: I'm having really bad tummy ache, like at the bottom, at the lower bottom of my belly.
+Doctor: did it start? Okay, and whereabouts in your abdomen do you think it is? Can you just explain
+Patient: A few days ago, I was all well, I was doing well, everything was okay, just started and it's kind of really getting worse with time.
+Doctor: to me whereabouts it is? Okay, and is it in the middle or to one side? And is it around
+Patient: Yeah, it's like lower in my lower abdomen.
+Patient: I know it's in the middle.
+Doctor: your belly button or above or below that? And is it there all the time or does it come
+Patient: Below.
+Patient: Yeah, below.
+Doctor: and go? Okay, and what would you say is on a scale of one to 10 with 10 being the worst
+Patient: It's there all the time.
+Doctor: pain you've ever had? Okay, and are you having any other symptoms with it? Okay, so when
+Patient: Maybe I eat.
+Patient: Yeah, like, as in like, I have like vaginal, sometimes bleeding, but it's like light color and sometimes I'm constipated.
+Doctor: was your last period? Okay, and are you having sexual intercourse regularly? Are you using any
+Patient: Like, last month, two weeks ago, I'm sorry, about two weeks, three weeks ago.
+Patient: Yes, yes, I do. Four weeks ago, four days ago, sorry, I just had.
+Doctor: contraception? Okay, and do you have your periods when you, since you've been using the
+Patient: Yes, I am using from last one year and Implanon, it's called Implanon.
+Doctor: implant on, do you have periods regularly or are they sporadic? Right, okay, and was your last
+Patient: Yes, I do.
+Patient: They are arthritic, like, not the time, it changes, yeah.
+Doctor: period normal? And any problems with nausea or vomiting? Right, and have you been eating and
+Patient: Yeah.
+Patient: Yeah, I feel nauseated, I feel like vomiting, but I don't, I get nauseated, but I don't vomit.
+Doctor: drinking okay? Okay, and have you opened your bowels normally? Have you opened your bowels
+Patient: Yeah, yeah, my regular activities and drinking and other things are okay.
+Patient: Yeah, but it's just very uncomfortable at times.
+Patient: Sorry.
+Patient: Yeah, last week I had problems, but this week it seems to be okay.
+Patient: Like, I was constipated for a week, like, I was having problems.
+Doctor: Okay, and what about this week? Are you going to the toilet every day? And is the stool normal or
+Patient: Yeah, it seems to be okay, it's fine now, yeah.
+Patient: Yeah.
+Patient: It's normal.
+Doctor: diarrhea or hard stool? And you said you'd had some vaginal bleeding, is that since your periods
+Patient: No, it's normal now, yeah, not like last week.
+Patient: Yes, yes, I did.
+Doctor: stopped? Okay, any abnormal discharge, other discharge or just this light bleeding? Okay,
+Patient: Yeah, my period stopped, like, last two weeks ago, and this is different, I can, I can see it, because it's not really, like, dark, it's just light pink color, so I don't know what it is, I cannot say exactly what it is, but I can see it in the...
+Patient: There is no extra other vaginal discharge, just...
+Doctor: any difficulty breathing or pain in your shoulders or anything like that? No? And have you had a
+Doctor: high temperature? Have you got a thermometer? Do you feel feverish? And do you feel faint when you
+Patient: No, I don't, I don't have, it should be okay.
+Patient: Sorry.
+Patient: No.
+Doctor: stand up? What have you been doing for the last few days? Have you been at work as normal or had
+Patient: No.
+Doctor: to stay at home? Okay, but you said the pain's constant there all the time or is it getting worse
+Patient: Yes, I have been, I'm doing my work, doing regular other activities, like, cooking and stuff, everything.
+Patient: It seems okay, just when I get the pain, it's just very bad.
+Doctor: from time to time? Okay, and have you had any other medical problems in the past? Pardon? Okay,
+Patient: It is getting worse, yeah, definitely.
+Patient: Yeah, I have allergy, I have amoxicillin, allergy, amoxicillin, allergy, amoxicillin.
+Doctor: anything else? Have you had any operations? Have you had any pregnancies? Have you taken a pregnancy
+Patient: No.
+Patient: No.
+Doctor: test this time? When was that? Okay, but not since you've had the abdominal pain. Okay, and any surgery
+Patient: Yeah, I did.
+Patient: Yeah, around, like, a month ago.
+Doctor: in the past? And what's your job day to day? Okay, and who do you live with at home? Okay,
+Patient: Yeah, I'm a teacher.
+Patient: My husband and my husband's family.
+Doctor: and do you smoke or drink alcohol? You take any other drugs? Have you been abroad recently? Where
+Patient: Oh, no.
+Patient: No.
+Patient: Yes.
+Patient: About a year.
+Doctor: have you been? Pardon? Oh, a year ago, not recently? No? And any problems passing water?
+Patient: A year ago.
+Patient: No.
+Doctor: Any pain or strong smell or having to go more often than normal? Right, okay,
+Patient: I don't really, I have noticed that I don't really go often, like, before.
+Patient: So, yeah, I do drink a lot, though.
+Doctor: and any weight loss or blood in the stool or urine? Okay, fine. I think with the abdominal
+Patient: No.
+Patient: Yes, I have, as I said, I have some, I can see some discharge and bleeding, but then I don't, other than that, there is no other discharge.
+Doctor: pain as it's getting worse and it's been going on for the last few days, it would be very helpful
+Doctor: to be able to examine you properly. Would you be happy to have an examination with the doctor?
+Doctor: Okay, and so what we can do is we can arrange a face to face examination where they can see you
+Patient: Yes.
+Doctor: in a clinic and do an abdominal examination and advise further from them when we've got more of
+Doctor: an idea what's causing the problem. And would you be happy to call the support line and arrange
+Doctor: that appointment? Okay, that's fine. So we'll do that. In the meantime, if it gets a lot worse,
+Patient: Yes.
+Doctor: or you're not holding any fluids down, then we should see you before then. Did you say your
+Doctor: pregnancy test was a month ago? Okay, and your implanon was just put in a year ago?
+Patient: Yes.
+Patient: Yes.
+Doctor: The other thing we would need to do is to do a pregnancy test today, if possible. So if you
+Patient: Yes.
+Patient: Okay, I would do it.
+Doctor: can do that today, and if it's positive, we need to see you straight away. So give us a call back.
+Patient: Yes.
+Doctor: Okay, have you got any other questions? Right, okay. So if you call the support line and make
+Patient: No.
+Patient: No, that's it.
+Patient: Yes.
+Doctor: an appointment, we'll go from there. Thanks.
+Patient: Thank you.
+Patient: Thank you.
+Patient: Thank you very much.

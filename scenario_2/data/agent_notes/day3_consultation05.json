@@ -1,0 +1,66 @@
+{
+  "consultation_id": "day3_consultation05",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Mary Jane Gray | DOB 1980 | Female\nRemote consultation; identity and secure/confidential location confirmed.\n\nBackground (from prior record): Premature ovarian failure; on HRT.\n\nPresenting complaint: Vertigo + nausea, onset ~2 hours ago.\n\nHistory of presenting complaint:\n- Sudden onset whilst making breakfast - felt \"fuzzy\", dizzy and shaky.\n- Rotational vertigo (room spinning), continuous since onset.\n- Unsteady gait secondary to vertigo; no limb weakness - arms/legs working normally.\n- Bilateral tinnitus (buzzing in ears).\n- Marked nausea; no vomiting.\n- Prior similar episode ~1 month ago, lasted 5-10 min, self-resolved.\n- No recent viral illness; no cold/cough.\n- No ear pain, no ear discharge.\n- No hearing loss/muffling.\n- No fever. No headache.\n\nPast medical history: Premature ovarian failure.\nDrug history: HRT.\nAllergies: No known drug allergies (confirmed in transcript and prior record).\n\nImpression: ?Labyrinthitis / peripheral vestibular cause (e.g. vestibular neuronitis). Differential to consider given recurrent episode + tinnitus: early Meniere's.\n\nPlan:\n- Prochlorperazine 1 tablet three times daily, 10 days - sent to Lloyd Pharmacy (symptomatic relief). May take with or without food. NB: clinician verbalised \"Chemital\" in consult - not a recognised UK drug; recorded as prochlorperazine (\"middle ear sedative, 1 tab three times daily\"); verify before issuing.\n- Face-to-face review with doctor: otoscopy, blood pressure, gait/neurological examination.\n- Safety-net: if limb weakness, sudden headache, or violent vomiting develops -> attend accident and emergency.\n- Patient to call support to book the follow-up appointment.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Clinician verbalised medication as 'Chemital', which is not a recognised UK drug; documented as prochlorperazine based on description ('middle ear sedative', 1 tab three times daily, 10 days) - verify correct drug/name before the prescription is issued."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "Imp",
+      "standard": "impression"
+    },
+    {
+      "term": "Rx",
+      "standard": "treatment/prescription"
+    },
+    {
+      "term": "TDS",
+      "standard": "three times daily"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    },
+    {
+      "term": "buzzing in ears",
+      "standard": "tinnitus"
+    },
+    {
+      "term": "room spinning",
+      "standard": "rotational vertigo"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated against a defined standard; the note was produced from the transcript with terminology standardized. The patient record confirmed premature ovarian failure and HRT with no known allergies, so no conflict with the planned prochlorperazine. Key safety flag: the verbalised drug \"Chemital\" is not a recognised UK medication and should be verified (likely prochlorperazine) before issue. I rejected the standardizer's mapping of \"dizzy/dizziness\" to \"lightheadedness\" as the patient describes true rotational vertigo.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

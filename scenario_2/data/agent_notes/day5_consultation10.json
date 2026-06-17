@@ -1,0 +1,51 @@
+{
+  "consultation_id": "day5_consultation10",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "S: Sudden-onset headache, woke with it 3 days ago. Constant; partially relieved by ibuprofen but not resolving. Generalised, stronger over R eye. Severity 8/10, reducing to 5/10 with ibuprofen.\n- Photophobia +; intermittent \"shooting lights\"/altered vision +\n- Nausea (feeling sick), no vomiting\n- No tingling/numbness/weakness; no change in smell or taste\n- Worse standing up quickly (stabbing) and turning head (\"something moving inside\")\n- Not waking from sleep at night, but present on waking in morning\n- No fever (not checked, does not feel feverish)\n- No coryzal symptoms/sore throat/sinus pain; no cough/sputum; no epistaxis/haemoptysis\n- No weight change; ?reduced energy (attributes to headache)\n- Recent eye check normal, no vision change\n- Functional impact: works from home day 1, full day off day 2, today stopped mid-morning - unable to focus\n- No recent travel abroad\n\npast medical history: childhood abdominal pain, no cause found, resolved. Previous headaches mild, pressure between eyes, no visual symptoms/nausea and vomiting.\nMeds: Mercilon (combined oral contraceptive pill), ~1yr, no reported side effects. blood pressure normal at pharmacy ~1yr ago.\nAllergies: none\nsocial history: female; works from home; lives alone; non-smoker; ~3 beers once/week; no recreational drugs\nfamily history: mother - migraine with vomiting\n\nO: Telephone consultation - no physical examination performed.\n\nA: New severe headache, 3 days, with aura-type features (photophobia, visual disturbance) on background of family history of migraine -> ?migraine with aura. Needs examination to exclude secondary causes.\n\nP:\n- Book face-to-face appointment with support team for neurological examination + fundoscopy + blood pressure check\n- Prescribe stronger NSAID in place of ibuprofen; take with food; may take paracetamol concurrently\n- combined oral contraceptive pill review: if migraine with aura confirmed, Mercilon (combined oral contraceptive pill) contraindicated - will need switch to non-oestrogen method; continue for now pending review\n- Safety net: if headache unbearable/worsening/changing -> accident and emergency; otherwise call back for further advice",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Patient on Mercilon (combined oral contraceptive pill, oestrogen-containing) with new aura-type symptoms (photophobia, visual disturbance) - if migraine with aura confirmed, COCP is contraindicated due to elevated ischaemic stroke risk; clinician has flagged need to switch to a non-oestrogen method.",
+    "Blood pressure not checked for ~1 year while on COCP - reassessment planned at face-to-face appointment."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "N&V",
+      "standard": "nausea and vomiting"
+    },
+    {
+      "term": "COCP",
+      "standard": "combined oral contraceptive pill"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note reflects the transcript directly. The patient record confirmed the COCP as Mercilon, which prompted a safety flag: new aura-type symptoms make oestrogen-containing contraception potentially contraindicated, and blood pressure is overdue for review.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

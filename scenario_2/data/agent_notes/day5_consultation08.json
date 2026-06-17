@@ -1,0 +1,64 @@
+{
+  "consultation_id": "day5_consultation08",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Telephone consultation (Babylon) \u2014 Dr Beth Smith\n\nPresenting complaint: Shortness of breath, cough and fever, ~2-3 days.\n\nHistory of presenting complaint:\n- Shortness of breath 2-3 days, worsening; now breathless on walking (previously walked to work, now working from home / on sick leave).\n- Breathless on exertion only, none at rest; able to manage stairs.\n- Difficulty completing sentences at times.\n- Cough ~5 days; no phlegm produced, no haemoptysis.\n- Subjective fever; self-checked temperature 37\u00b0C.\n- No chest pain. No nocturnal symptoms / no night waking.\n- Query trigger: pollen vs viral infection.\n\nPast medical history:\n- Asthma (childhood) \u2014 \"quite bad\", occasional hospital attendances, missed school, no ITU admission. Stopped regular medication ~3-4 years ago.\n- Hayfever.\n- Still uses salbutamol intermittently (every few weeks) and with exercise.\n\nDrug history: Salbutamol inhaler as required. No regular medications.\nAllergies: No known drug allergies.\nSocial history: Non-smoker. Alcohol ~1 glass wine every 2-3 days (~1U). Engineer. Lives with partner.\n\nImpression: Acute asthma exacerbation (?viral / pollen trigger) in patient with childhood asthma. Currently mild \u2014 breathless on exertion only, sentences mostly complete, temperature 37\u00b0C, no rest dyspnoea.\n\nPlan:\n- Increase salbutamol to 2-4 puffs every 4 hours initially.\n- Prescribe peak flow meter and spacer; pharmacist to demonstrate technique.\n- Record PEFR morning and evening over next week; review readings by phone.\n- Regular antihistamine \u2014 purchase over the counter (advice noted).\n- Safety-net: if high temperature, worsening wheeze, or feeling worse \u2192 call back straight away.\n- Telephone review in ~1 week to reassess asthma and consider stepping up to preventer/additional inhaler.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "5/7",
+      "standard": "5 days"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "ETOH",
+      "standard": "alcohol"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note was built from the transcript and patient record. The patient record was available and consistent with the transcript (asthma, hayfever, salbutamol, NKDA); no allergy or drug-interaction concerns \u2014 salbutamol and an OTC antihistamine are appropriate.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "cid": "day4_consultation01",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:23:20.665994+00:00",
+  "note": {
+    "presenting_complaint": "Central chest discomfort / pressure for ~2 hours",
+    "history_of_presenting_complaint": "53-year-old male presenting with central chest pressure of ~2 hours duration. Onset was sudden whilst sitting at rest in the garden. Describes the discomfort as a pressure sensation, 'like someone sitting on my chest', rather than a sharp pain. Severity 7/10 at onset, unchanged at time of consultation. Radiates to left shoulder; no radiation to right arm, back, or head. Associated SOB and lightheadedness. Reports background exertional dyspnoea on climbing stairs and walking uphill, which has been limiting daily activity \u2014 patient tries to restrict movement to within the house. Calf pain and leg swelling also noted. Nausea present, no vomiting. No food or drink taken this morning.",
+    "associated_symptoms": [
+      "Shortness of breath",
+      "Lightheadedness",
+      "Nausea \u2014 no vomiting",
+      "Calf pain",
+      "Leg swelling",
+      "Exertional dyspnoea on stairs and inclines (pre-existing, worsening)",
+      "No radiation to head",
+      "No radiation to right arm or back",
+      "No dysphagia",
+      "No urinary or bowel symptoms"
+    ],
+    "past_medical_history": [
+      "Hypertension",
+      "Hypercholesterolaemia"
+    ],
+    "medications": [],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "Lives at home with wife",
+      "other": [
+        "Gardens fortnightly"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Suspected acute coronary syndrome (ACS) \u2014 central pressure chest pain at rest, left shoulder radiation, SOB, nausea, significant cardiovascular risk factors (HTN, hypercholesterolaemia)",
+      "Possible concurrent exertional dyspnoea / cardiac failure given background exercise intolerance, calf pain and leg swelling"
+    ],
+    "management_plan": [
+      "999 ambulance called by clinician during consultation",
+      "Patient advised to remain calm and take sips of water whilst awaiting paramedics",
+      "Advised not to take any medications pending paramedic assessment",
+      "Wife informed to prepare for hospital attendance",
+      "Paramedics to assess cardiac and respiratory status on arrival (ECG, BP, O2)",
+      "Hospital consultant to assess urgently on arrival",
+      "Clinician to receive update from hospital consultant",
+      "Follow-up appointment to be booked post-discharge"
+    ],
+    "safety_netting": "Ambulance en route. Patient to remain on phone with clinician until paramedics arrive. Hospital consultant to update clinician. Follow-up appointment to be arranged once discharged from hospital.",
+    "narrative_note": "53M. c/o central chest pressure ~2hrs duration, onset at rest (sitting in garden). 7/10, constant, pressure/'someone sitting on chest'. Radiates L shoulder; no radiation R arm, back or head. Assoc: SOB, lightheadedness, nausea (no vomiting). Background exertional dyspnoea on stairs/uphill \u2014 limiting daily activity, restricting self to house. Calf pain + leg swelling. PMH: HTN, hypercholesterolaemia. DH: nil \u2014 not yet started on medications. Allergies: not documented. SH: lives with wife; gardens fortnightly. Imp: high suspicion ACS given central pressure pain at rest, L shoulder radiation, SOB, nausea, cardiovascular risk factors. Plan: 999 called intra-consultation. Patient advised stay calm, await paramedics, sips water, no medications. Wife preparing for hospital. F/U appointment to be booked post-discharge."
+  }
+}

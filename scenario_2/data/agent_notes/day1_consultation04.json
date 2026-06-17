@@ -1,0 +1,48 @@
+{
+  "consultation_id": "day1_consultation04",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Alex. Accountant. Lives alone.\n\nPresenting complaint: Feeling unwell, 4 days.\n\nHistory of presenting complaint:\n- Started with sore throat + runny nose, now progressing to cough.\n- Sore throat: painful on swallowing ~1 day, now settling. No white spots/redness noted (pt did not examine).\n- Runny nose: clear discharge, congested, difficult to clear.\n- Cough: onset yesterday, dry, constant, not painful, no diurnal variation.\n- Fever at onset, now settling; paracetamol + ibuprofen with good effect.\n- Night sweats - disturbing sleep, fatigue.\n- Headaches: intermittent, generalised.\n- Myalgia/joint aches, last couple of days.\n- Shortness of breath on exertion (not at rest); stopped gym; still working/coping.\n- Likely contact: colleague sneezing (children at kindergarten).\n\nReview of systems:\n- No chest pain. No breathing difficulty at rest.\n- No ear pain/discharge/blockage.\n- No visual disturbance/photophobia.\n- No nausea/vomiting. Bowels normal. Urine normal.\n- Fluid intake increased; appetite slightly reduced.\n- No rash.\n\nBackground (from prior record):\n- Past medical history: Otherwise fit & well. No regular medications.\n- Allergies: No known drug allergies.\n- Family history: Grandmother type 2 diabetes; great-grandfather eczema.\n- Social: Lives alone. Accountant - busy/stressful (year-end), describes as \"good stress\"; mood fine. Occasional smoker (cigars at company events). Occasional/social alcohol.\n\nImpression: Viral upper respiratory tract infection / early influenza-like illness.\n\nPlan:\n- Reassure. Self-limiting, usually 7-10 days.\n- Rest; advise 1-2 days off work; encourage fluids.\n- Continue regular paracetamol + ibuprofen.\n- Safety-net: return if not improving in 1 week, high fever, laboured breathing or chest pain - call sooner.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "URTI",
+      "standard": "upper respiratory tract infection"
+    },
+    {
+      "term": "4/7",
+      "standard": "4 days"
+    },
+    {
+      "term": "10/7",
+      "standard": "10 days"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; the note reflects only transcript-supported information. Prior record was available and corroborated history; no allergy/medication/contraindication concerns identified (NKDA, no regular meds) against the paracetamol + ibuprofen plan.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

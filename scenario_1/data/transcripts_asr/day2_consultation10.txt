@@ -1,0 +1,154 @@
+Doctor: Hello, good afternoon. Hi there, this is Dr. Dean Mizzle from GP at Hand. Hi Anthony, so
+Patient: Hi there, my name is Ayrton.
+Doctor: could I have your, before we start, can I have your full name and date of birth if
+Doctor: that's possible?
+Patient: Sure so it's Ayrton Warren and my date of birth is the 16th of May 1982.
+Doctor: That's great, thank you for that. Are you in a private place where you're okay to
+Doctor: speak? Okay, great. So how can I help you today?
+Patient: I am, yes.
+Patient: So I kind of woke up this morning, I've just got this really horrible pain on the left
+Patient: side of my head, a real kind of headachy feeling.
+Doctor: Okay, and did the pain wake you up? What time do they wake you up?
+Patient: Yeah it woke me up quite early this morning.
+Patient: Probably around 5.30ish.
+Doctor: And what time do you normally get up? Right, okay. Is the headache still present now?
+Patient: I normally get up at about seven o'clock.
+Patient: Yes it is.
+Doctor: Okay, have you had this kind of pain before?
+Patient: I mean I've had a bit of a history with headaches but nothing as severe as this before.
+Doctor: So they were less severe, were they similar in nature in terms of being
+Doctor: one-sided and the type of pain?
+Patient: Not so much on the one side, it tends to be a bit of a cluster at the front of my head
+Patient: in a way but this time it's just kind of more prominent on the left side which I've never
+Patient: really had.
+Patient: Normally they kind of spread across the front of my head.
+Doctor: Okay, alright. And can I just double check, do you have any neck stiffness at all?
+Patient: No.
+Doctor: Okay, and do you have any fever? Alright, and how are you with bright lights at the
+Patient: No.
+Doctor: moment? Do you feel sensitive to bright lights or can you tolerate more? Okay.
+Patient: I'm a little bit sensitive, it just it kind of makes my eyes a little bit sore but nothing
+Patient: that I can't really handle.
+Doctor: Okay, and can I just double check, are you feeling nauseous at all?
+Patient: Not really, like when I first got up this morning my head felt a bit dizzy but that's
+Patient: kind of what I did now and it seems to be fine.
+Doctor: Okay, and can I just double check, does anyone in your family have any migraines or have
+Doctor: they been diagnosed with migraines? Okay, and are you under any particular stress at
+Patient: No they haven't.
+Doctor: the moment?
+Patient: Work's kind of a bit stressful in the moment.
+Patient: I've got a lot going on and yeah I just seem to have like a lot of kind of a backlog of
+Patient: work that I need to go through at the moment.
+Patient: So I've kind of been doing a lot of late nights as well.
+Doctor: Right, okay. And how long has that been the case for? How would you say your mood is?
+Patient: Probably about a couple of months now.
+Patient: I'm not like moody, I'm not angry or I get a bit frustrated during the day but it kind
+Patient: of ebbs and flows every now and then but yeah.
+Doctor: Okay, have you ever been diagnosed with anxiety or depression or stress in the past?
+Patient: I've had, so I had like anxiety for about two years now and I've been on Sertraline
+Patient: for a while.
+Doctor: Okay, are you taking a surgery at the moment? Okay, and how do you feel in terms of anxiety
+Patient: Yes.
+Doctor: at the moment? Do you feel anxious at the moment?
+Patient: No, not necessarily at work.
+Patient: Sometimes I do feel a bit anxious.
+Patient: I kind of just have the panic of not being able to get my work done on time but other
+Patient: than that I don't feel massively anxious.
+Doctor: Okay, alright. Now, sorry to ask this, I just need to ask this for anyone suffering
+Doctor: from brain injury. Have you had any thoughts about harming yourself or hurting yourself?
+Doctor: Good, good. Now, with regards to this headache, is it worse when you lie down or is it better
+Doctor: when you lie down?
+Patient: When I lay down like it kind of feels a little bit sore at first and it takes me a while
+Patient: to get comfortable.
+Patient: So yeah at the beginning it does but then again that just kind of soothes a little bit.
+Doctor: Okay, so would you say ultimately it's better when you lie down or would you not? Okay,
+Patient: Yeah I would say so.
+Doctor: and in terms of this headache since this morning, have you taken anything for it yet?
+Patient: I've taken some paracetamol.
+Doctor: Does that help? Okay, have you taken anything else at all? Okay, do you have any other illnesses
+Patient: Not really, no.
+Patient: No that's it, just paracetamol.
+Doctor: at all? Have you ever been diagnosed with high blood pressure? Have you ever had your
+Patient: None.
+Patient: No.
+Doctor: blood pressure checked? Okay, and are there any illnesses in your family? Okay, alright.
+Patient: No, there's nothing.
+Patient: My parents, my mum's had a history of anxiety as well but no kind of like physical illnesses
+Patient: or anything like that.
+Doctor: And are you on any medication? Do you have any allergies to any medication? Alright,
+Patient: No, other than Sertraline and having taken paracetamol this morning, nothing else.
+Patient: Not that I'm aware of, no.
+Doctor: and are you living by yourself at the moment or are you living with someone else? Okay,
+Patient: I live with my partner, no.
+Doctor: are you a smoker? Okay, and do you have any pets at home? Okay, and can I just double
+Patient: I have a cat.
+Doctor: check, how much exercise would you do normally a week? Okay, and what's your diet like?
+Patient: So normally I try to go running at least three times a week.
+Patient: It's okay, it's nothing really healthy but it's fine.
+Patient: I would say it's unhealthy.
+Doctor: Okay, alright. Now, in terms of this headache, obviously I haven't been able to examine you
+Doctor: or see you directly, but it sounds like it might be one of two things. It could be an
+Patient: Sure.
+Doctor: element of what we call tension headache. That's one possibility, and what makes that
+Patient: Okay.
+Doctor: more likely is the fact that you've been under some pressure and you have a history
+Doctor: of anxiety in the past. The other possibility is migraine as well, and what makes that more
+Patient: Okay.
+Doctor: likely is the fact that it's on one side and that you've got some sensitivity to light.
+Patient: Okay.
+Doctor: So, what I think we can do is I think we can give you some generic pain relief that would
+Doctor: be the appropriate first step for migraine type headaches. Okay, so I'll tell you what
+Patient: Okay.
+Doctor: it is in a second, and the other thing that I was going to suggest is we maybe look, explore
+Doctor: things to try and decrease the stress from work. So, the medication-wise, the thing that
+Patient: Okay.
+Doctor: we'd start off first line if someone had migraine would be to start ibuprofen, and the doses
+Patient: Okay.
+Doctor: of ibuprofen can be a bit more than the normal doses of ibuprofen, so that's one thing we
+Doctor: can start. You can keep on taking paracetamol as well if you like, but the ibuprofen is
+Patient: Okay.
+Doctor: actually more effective for migraine. So, the guidelines have changed. Before that we
+Patient: All right.
+Doctor: used to give paracetamol as the first line, but now it's ibuprofen or aspirin. That's
+Doctor: one thing. The other thing I'd like you to do is maybe consider taking some time off
+Patient: Okay.
+Doctor: work, because if the headache is due to stress from work, maybe having a week off if you're
+Patient: Okay.
+Doctor: self-certified, that might help with things, and I'd also like you to explore counselling
+Doctor: options as well. So, there's a counselling service in your area that I can give you the
+Patient: Okay.
+Doctor: link for, for you to self-refer. I'd like you to try that. What we're going to do is
+Patient: Yeah.
+Patient: Thank you.
+Doctor: we'll have a follow-up in a week's time. As well as those two things, other things I'd
+Doctor: like you to do is to try and ensure that you're having a minimum of 7-8 hours sleep at night,
+Doctor: every night, a minimum of 1.5-2 litres of water or fluids a day, and that's not including
+Patient: Okay.
+Doctor: coffee or tea, because sometimes dehydration and fatigue can be causes of headaches as
+Patient: Okay.
+Doctor: well. So, we need to rule those things out. Let's try that. Let's have a follow-up appointment.
+Patient: Oh, I didn't realize that.
+Doctor: If we're finding that things are not getting better, we might need to arrange some blood
+Doctor: tests or look at other possibilities, but we'll try that in the first instance. If anything
+Doctor: changes in the meantime, or you get worried or things get worse, feel free, have a low
+Doctor: threshold for ringing us back and booking an appointment, and we can reassess the situation.
+Patient: Okay.
+Patient: Yeah.
+Patient: That sounds brilliant.
+Patient: Thank you so much for your help.
+Doctor: Okay, no problem. So, there'll be a summary of all of this in the notes, and I'll also
+Doctor: leave a link to some of the dangerous signs and symptoms of headaches in the notes. If
+Doctor: you can read through that in your own time, that will just help you to have a bit more
+Doctor: control over what's going on and understanding of what kind of things should trigger you
+Doctor: contacting another doctor. No problem. Okay, so we'll touch base in a week's time with
+Patient: Okay.
+Patient: Thank you.
+Doctor: myself or one of the other doctors, and we'll take it from there, okay? Brilliant. Okay,
+Patient: Yeah.
+Patient: I'll book an appointment.
+Patient: Yeah.
+Patient: In that time.
+Doctor: then. All right. Take care, then. All the best. Bye-bye.
+Patient: All right.
+Patient: Thank you, Angie.
+Patient: Bye.

@@ -1,0 +1,135 @@
+Doctor: Hi there, it's Dr. Smith from Babylon. Hi there, could you give me your full name,
+Doctor: date of birth and the first line of your address please.
+Patient: My name is Barbara Kolder, I'm on my date of birth, 4th of October, 1984.
+Doctor: Your full name, date of birth and your address please, okay, okay, okay, are you in a private
+Doctor: place you can have a confidential consultation today. What can I do for you?
+Patient: I've just been stooling for the past couple of days, I've been having the serious diarrhoea
+Patient: and it's really giving me trouble.
+Doctor: Okay, so when did it start?
+Patient: About three days ago now, it's very loose, it started as being very watery, I lost count.
+Doctor: Okay, and when you say diarrhoea, what do you mean by that? Is it watery or just loose?
+Doctor: Okay, and how many times are you going to the toilet?
+Patient: Today alone, I've been at least four times.
+Doctor: Okay, and any high temperatures or are you feeling feverish?
+Patient: Yes, I've been running a serious temperature, I'm literally boiling.
+Doctor: Have you checked your temperature with a thermometer?
+Patient: No, because I've not got one, to the touch, I'm literally roasting.
+Doctor: Okay, and any nausea or vomiting?
+Patient: Yes, I've been throwing up, I can't seem to be able to keep anything in me, not even water,
+Patient: not even my tea, not even any liquid stuff, I've just been throwing up everything.
+Doctor: Okay, and when when were you last sick?
+Patient: I was sick just after trying to have breakfast this morning, so maybe about two hours ago.
+Doctor: Okay, and have you been passing water okay?
+Patient: Yes, I've been urinating, is that what you mean?
+Doctor: Yeah, yeah, any and what sort of colour is the urine?
+Patient: To be honest, I've actually not had a look, so I really couldn't say.
+Doctor: Okay, okay, and when did you last pass urine, do you think?
+Patient: At least an hour ago.
+Doctor: Okay, and any blood in the stool or in the urine that you've noticed?
+Patient: No blood.
+Doctor: Okay, any episodes like this before? How's your bowels normally?
+Patient: Sorry, I didn't catch that.
+Patient: My pulse is normally fine, I would normally go to the toilet every day,
+Doctor: Okay, any episodes of diarrhoea or constipation normally?
+Patient: in the morning just once a year, and that's fine.
+Doctor: And is there anything you think might have triggered this off? Have you been abroad anywhere?
+Patient: No, but then my brother has actually been having similar symptoms
+Patient: for the past few days as well, and he does say everyone in school has got this,
+Patient: so I don't know, that might be from him.
+Doctor: Okay, so you've been in contact with him, have you? Okay, and any other medical problems?
+Patient: Yes.
+Patient: I know that I'm not well.
+Doctor: Have you had any other symptoms at the moment like rash?
+Patient: No, no rush, nothing bad.
+Doctor: Okay, and any surgery before or abdominal problems or any other medical issues?
+Patient: No.
+Patient: Well, apart from the fact that this one is giving me abdominal pains,
+Patient: no previous abdominal pains before.
+Patient: Obviously, I get the odd menstrual cramps and all that, but that comes and goes.
+Doctor: Okay, and whereabouts is the pain that you're getting?
+Patient: It's kind of like, towards my navel area, I can't touch my navel area,
+Patient: it's just so soft, and it gets towards the centre of my navel.
+Doctor: Okay, and does the pain come and go?
+Patient: Yes, it does come, when it comes, I feel the strong urge to go to the loo,
+Patient: and then it sort of releases me and comes again, it comes and goes.
+Doctor: Okay, and do you take any medication regularly?
+Patient: Well, I take my vitamins, I call it vitamin D, every day,
+Doctor: Okay,
+Patient: that's about all that I regularly take.
+Doctor: and have you got a normal diet?
+Patient: Yes, I eat well, normally.
+Doctor: Right, do you smoke or drink alcohol?
+Patient: Well, I don't smoke, but I have a pint from time to time.
+Doctor: And do you take any other drugs?
+Patient: No, like I said, I only take vitamins.
+Patient: For my menstrual cramps, when it comes, maybe I might take an ibuprofen,
+Patient: just to ease the pain.
+Doctor: And when was your last period?
+Patient: Two weeks ago?
+Doctor: Okay, are you on any contraception? Are you having regular sexual intercourse?
+Patient: No.
+Patient: No.
+Doctor: Okay, and what's your job?
+Patient: I'm a graphics designer.
+Doctor: Have you had to miss work because of this problem?
+Patient: Well, yes, I've had to actually walk from home today,
+Patient: I'm walking from home today because I can't be out for work.
+Patient: That's it.
+Doctor: Okay, and who do you live with at home?
+Patient: I live with my brother and my mum.
+Doctor: Okay, and have you tried anything yourself for this problem?
+Patient: Well, I've tried a home remedy.
+Patient: I've tried the ORS, you know, thing, I bought from my local booth.
+Doctor: Okay, can you just repeat that?
+Patient: The ORS, the salt-sugar ORS mix, the salt-sugar mix.
+Doctor: Okay, and how often have you been taking that?
+Patient: I've taken that like three times a day for the past two days.
+Doctor: Okay, and do you feel like your symptoms are easing off or getting worse?
+Patient: To be honest, I'm not getting any better,
+Patient: because like I said, I've been vomiting literally everything I take,
+Patient: so I doubt that even that has had the chance to work.
+Doctor: Okay, and I mean, it sounds like because your brother's had a similar thing, it sounds like it
+Doctor: might be some an infectious gastroenteritis that you've got, which is usually caused by a virus,
+Patient: Hello.
+Doctor: but it can be from something you've eaten. And how often do you go to the doctor?
+Doctor: And if the symptoms they do normally start to settle by themselves with the oral rehydration
+Doctor: salts. And if the symptoms are continuing to get worse, the key thing is that we want to make sure
+Doctor: that you're hydrated enough. And sometimes you do require certain medication to help this if it's
+Doctor: sometimes if it's caused by a bacteria. What I would say probably worth as it's been going on
+Doctor: for a few days and you feel like it's not starting to ease off, I think it's probably
+Doctor: important to get a sample of the stool so we can make sure that you haven't got a nasty
+Patient: All right.
+Doctor: bacterial infection that needs specific treatment. And we should also check that
+Patient: OK.
+Doctor: you're not getting dehydrated. Because if you're if you're not keeping fluid down,
+Doctor: then you can get dehydrated. And so
+Patient: So, how do I get myself hydrated when I'm not able to even, like, drink water, I'm throwing up everything?
+Doctor: yeah, so you need to carry on with your rehydration salts and just have very small
+Doctor: amounts. It's a positive sign that you passed urine an hour ago. So you're obviously still
+Doctor: and hydrated enough to pass urine. But we we should see you say that we can check your hydration
+Patient: OK.
+Doctor: and get that sample sent off as soon as possible. Because if you come into the clinic,
+Doctor: you can send that sample off straight away. Otherwise, we would have to post it out to you,
+Patient: Oh, OK. So when can I come to the clinic to?
+Patient: You have to.
+Doctor: time. So we can we can make you an urgent appointment. And then you can, you can get
+Doctor: the sample sent off and we can check your hydration. But if in the meantime, you're feeling
+Doctor: more unwell, then we would get you seen urgently in A&E. So you could call us back in the meantime.
+Patient: OK.
+Patient: OK.
+Patient: So what I'll do, yeah, if you could please book me
+Patient: the appointment and then, yeah, I'll
+Patient: see how I feel before the end of the day.
+Patient: Hopefully, I don't need to go to A&E and get better.
+Doctor: Yeah, keep drinking, keep going with the rehydration salts, just tiny sips constantly
+Doctor: to say that your stomach doesn't get overfilled and you vomit. So just tiny, tiny sips,
+Doctor: but just keep going with it. And just have very simple food if you're going to have anything like
+Doctor: toast or biscuit or something really light like that. Avoid fruit, vegetables, milk,
+Doctor: anything like that, which might just make it worse. Okay, so you have to book an appointment
+Patient: OK.
+Patient: OK.
+Doctor: through the support line. Right, okay, we'll do that for you. Okay, take care. Thanks. Bye.
+Patient: Yes, please.
+Patient: Go ahead.
+Patient: Thank you.
+Patient: Bye.

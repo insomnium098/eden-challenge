@@ -1,0 +1,60 @@
+{
+  "cid": "day5_consultation10",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:35:48.224778+00:00",
+  "note": {
+    "presenting_complaint": "Blinding headache for 3 days",
+    "history_of_presenting_complaint": "3/7 hx of sudden-onset severe constant headache, starting on waking. Pain generalised but most intense over R eye. Severity 8/10 at worst, partially relieved to ~5/10 with ibuprofen but never fully resolves. Associated photosensitivity and visual disturbance (flashing/shooting lights). Worsens on standing quickly (stabbing pain) and on head movement ('something moving inside'). Able to sleep; not waking at night but wakes with headache in morning. Affecting work \u2014 missed 1 full day, unable to concentrate on 2 further days. Previous headaches occasional, pressure-type between eyes, lasting <2/7, fully resolved with ibuprofen, no aura or nausea. Recent eye check \u2014 no change in vision.",
+    "associated_symptoms": [
+      "Photosensitivity",
+      "Visual disturbance \u2014 flashing/shooting lights",
+      "Mild nausea \u2014 no vomiting",
+      "No tingling, numbness or weakness",
+      "No change in smell or taste",
+      "No fever (does not feel feverish, temperature not checked)",
+      "No cold symptoms, sore throat, ear pain or sinus pain",
+      "No cough or phlegm",
+      "No nosebleeds or haemoptysis",
+      "Reduced energy (attributed to headache)",
+      "No weight change"
+    ],
+    "past_medical_history": [
+      "Non-specific abdominal pain in childhood \u2014 no cause found, resolved spontaneously"
+    ],
+    "medications": [
+      "Combined oral contraceptive pill \u2014 commenced ~1 year ago",
+      "Ibuprofen OTC PRN for headaches"
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "family_history": [
+      "Mother \u2014 migraines (with vomiting)"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "~3 beers once a week",
+      "occupation": "Works from home",
+      "living_situation": "Lives alone",
+      "other": [
+        "No recent travel abroad",
+        "No recreational drug use"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Possible migraine with aura (first severe episode \u2014 photophobia, flashing lights, unilateral predominance)",
+      "Other causes of new severe headache to be excluded on examination"
+    ],
+    "management_plan": [
+      "Book face-to-face appointment for full neurological examination including fundoscopy",
+      "Blood pressure check at appointment \u2014 review suitability of OCP if migraine with aura confirmed (COC relatively contraindicated in migraine with aura)",
+      "Prescribe stronger NSAID (similar to ibuprofen) \u2014 take with food",
+      "Paracetamol can be taken concurrently",
+      "Continue OCP for now pending review"
+    ],
+    "safety_netting": "If headache becomes unbearable or worsens before appointment, attend A&E. Otherwise can call Babylon for further advice. F2F appointment to be booked via support team; can cancel if headache settles in interim.",
+    "narrative_note": "F (age not confirmed) c/o 3/7 severe constant HA, sudden onset on waking. Generalised, R periorbital predominance. 8/10; partially \u2193 to 5/10 with ibuprofen. Photophobia + visual aura (flashing/shooting lights). Mild nausea, no vomiting. Worsens on rapid standing and head movement. Sleeping OK; not waking at night. Impacting WFH. Previous HA episodes: pressure-type, <2/7, no aura, resolved with ibuprofen. Recent eye check normal. No fever, no neuro deficit (no weakness/tingling/numbness), no URT sx, no weight loss. No recent travel. PMHx: childhood non-specific abdo pain (resolved). DH: COC x 1yr (BP checked pharmacy 1yr ago \u2014 normal), ibuprofen PRN. NKDA. FHx: mother \u2014 migraines with vomiting. SH: lives alone, WFH, non-smoker, ~3 beers/wk, no drugs. // Impression: Possible migraine with aura (1st severe episode). // Plan: F2F for neuro exam + fundoscopy + BP check. Prescribe stronger NSAID + paracetamol. Review COC suitability if migraine with aura confirmed. Safety net: A&E if worsening/unbearable before appt."
+  }
+}

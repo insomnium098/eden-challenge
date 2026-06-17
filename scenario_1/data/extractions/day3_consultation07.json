@@ -1,0 +1,54 @@
+{
+  "cid": "day3_consultation07",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:20:51.434158+00:00",
+  "note": {
+    "presenting_complaint": "Sore, red, itchy and dry skin \u2014 eczema flare",
+    "history_of_presenting_complaint": "Known eczema presenting with worsening flare over the past few days. Widespread erythema, dryness and itch affecting chest, hands, arms, and especially the antecubital fossae bilaterally (worst area). Some cracking of affected skin. No weeping. No thickened or lichenified skin noted. No visible scratch marks. Has been using Dermal emollient/soap substitute regularly with no change in routine. Tried OTC hydrocortisone cream \u2014 not helping. Has also previously tried OTC antihistamines (cetirizine) \u2014 no benefit. Patient feels the current flare is worse than usual.",
+    "associated_symptoms": [
+      "No weeping from skin lesions",
+      "Cracking of affected areas",
+      "No thickened or darkened (lichenified) skin",
+      "No scratch marks",
+      "No fever",
+      "No joint pains"
+    ],
+    "past_medical_history": [
+      "Eczema",
+      "Asthma"
+    ],
+    "medications": [
+      "Dermal (emollient/soap substitute) \u2014 used regularly",
+      "Hydrocortisone cream (OTC topical steroid)",
+      "Salbutamol inhaler (blue, PRN \u2014 used only during asthma flares)"
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "family_history": [
+      "Mother: migraine",
+      "Mother: hypothyroidism"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Extensive eczema flare"
+    ],
+    "management_plan": [
+      "Prescribe Fexofenadine (antihistamine)",
+      "Prescribe Betnovate (betamethasone valerate) topical steroid \u2014 apply BD x 2/52; fingertip unit guidance given (one fingertip unit covers both palms and dorsum of hands)",
+      "Continue Dermal emollient and soap substitute throughout",
+      "Prescription to be sent electronically to Boots pharmacy",
+      "Review if no improvement at 2 weeks or sooner if deteriorating"
+    ],
+    "safety_netting": "If no improvement after 2 weeks of treatment, contact the practice. If worsening before 2 weeks, call sooner. Seek advice promptly if any adverse or allergic reaction to new medications (though unlikely).",
+    "narrative_note": "28F (DOB 17/01/1987) with known eczema presenting with worsening flare x few days. Widespread erythema, dryness, itch \u2014 chest, hands, arms, worst in antecubital fossae bilaterally. Some cracking. No weeping, no lichenification, no scratch marks. Using Dermal emollient regularly \u2014 no change in routine. OTC hydrocortisone tried \u2014 unhelpful. OTC cetirizine tried previously \u2014 unhelpful. Systemically well; no fever, no joint pains. PMH: eczema, asthma. DH: Dermal, OTC hydrocortisone, salbutamol inhaler PRN. NKDA. FH: mother \u2014 migraine, hypothyroidism. SH: not discussed. // Impression: Extensive eczema flare. // Plan: Rx Fexofenadine + Betnovate BD x 2/52 (FTU guidance given). Continue Dermal emollient. eRx to Boots. Review at 2/52 if no improvement; sooner if worsening or adverse reaction."
+  }
+}

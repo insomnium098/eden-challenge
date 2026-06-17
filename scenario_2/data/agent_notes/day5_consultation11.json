@@ -1,0 +1,47 @@
+{
+  "consultation_id": "day5_consultation11",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Telephone consultation \u2014 Dr Smith (Babylon)\nPt: Mary Jo, DOB 01/01/1980. ID confirmed. Private setting confirmed.\n\nPresenting complaint: R knee pain + clicking, 2 weeks. Tingling R toes (once).\n\nHistory of presenting complaint:\n- R knee pain, ~2 weeks onset. Pain central, radiating slightly laterally.\n- Onset assoc w/ increased training load \u2014 marathon training (June). Recently inc to 7-8 mile runs; gym ~3x/week.\n- Pain comes on ~20 min into run (~2.5-3 miles); now having to stop as worsening.\n- Clicking on flexion/extension (noticed during gym/abs). No pain/clicking at rest now.\n- Initial mild swelling after 1st run, settled w/ ice. Not swollen now. ? fluid (pt self-Googled).\n- No giving way/instability. No locking. No problems w/ stairs/walking/standing.\n- Full range of movement \u2014 able to fully flex + extend.\n- L knee asymptomatic.\n- Tingling R toes x1 after run, lasted a while, now resolved.\n- Intermittent dependent leg/ankle swelling (sock indentation) \u2014 no pitting, no calf pain, no colour/temp change.\n- Prev ice hockey fall a few months ago \u2014 large bruise, no ongoing problem.\n\nBackground (from prior record):\n- Past medical history: LASIK (laser eye surgery); ? kidney stones (prev ER attendance, morphine declined per GP advice). No prior joint problems. No gastrointestinal/asthma/reflux.\n- Medications: Vitamin D; Melatonin (as required, sleep); Ibuprofen 400mg (as required, joint pain); Xanax (occasionally, sleep). Also reports Aleve (naproxen, as required) \u2014 NB this is an NSAID, not acetaminophen as pt thought.\n- Social: occasional cannabis.\n- Allergies: none recorded.\n\nImpression: Likely overuse-related R knee pain (training load increase) \u2014 internal derangement / cartilage pathology to exclude. Pt anxious re ACL injury; no instability/locking reported and full ROM, but examination not possible by telephone.\n\nPlan:\n- Continue ice therapy.\n- Ease up on running; stop if painful (advised not to run through pain).\n- Prescribe stronger regular anti-inflammatory (NSAID) \u2014 take WITH food, NOT alongside ibuprofen/Aleve. Sent to pharmacy.\n- Referral to physiotherapy for assessment +/- imaging; can offer doctor review if wait long.\n- Safety net: persistent swelling/heat/redness, fever/feeling unwell, or locking/unable to bend & straighten \u2192 urgent review.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "NSAID stacking risk: patient already uses ibuprofen 400mg PRN AND Aleve (naproxen, also an NSAID) PRN. New stronger anti-inflammatory is another NSAID \u2014 must not be combined with ibuprofen OR Aleve. Doctor advised not to combine with ibuprofen but did not address Aleve; patient mistakenly believed Aleve was acetaminophen. Confirm with patient and consider gastric protection given concurrent NSAID use.",
+    "Possible NSAID-related renal caution: history of ?kidney stones/prior ER attendance \u2014 monitor with regular NSAID use."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "UTI",
+      "standard": "urinary tract infection"
+    },
+    {
+      "term": "GI",
+      "standard": "gastrointestinal"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated and no items were guessed. The patient record (available) added prior context (LASIK, ?kidney stones, medications, social history) and flagged a key NSAID-stacking concern: the patient takes both ibuprofen and Aleve (naproxen) and the new prescribed anti-inflammatory must not be combined with either \u2014 the clinician addressed ibuprofen but not the Aleve.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

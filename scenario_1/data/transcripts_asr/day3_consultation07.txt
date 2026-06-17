@@ -1,0 +1,123 @@
+Doctor: Hi, my name is Dr. Jacob and welcome to Babylon. How are you?
+Patient: Hello, thank you.
+Patient: I'm, I'm, I'm good. I mean, I'm so I'm bad.
+Patient: Hello.
+Doctor: You're so so, okay. Right, so just before we start, is it alright if you could confirm your name for me please?
+Doctor: And your date of birth?
+Patient: 17 of January 1987.
+Doctor: And your address for me please?
+Patient: 60 and over steps.
+Doctor: That's correct. And just to confirm that you're in a secure location and we can have a confidential conversation.
+Patient: London.
+Patient: Yes.
+Doctor: Okay, so you mentioned in our notes that you've got a skin problem. If you can tell me a bit more about it please?
+Patient: Yes, over the past few days, I had, I've noticed my skin is sore and red.
+Doctor: Okay, so where is it sore and red?
+Patient: It's all over my chest, my hands and arms, especially inside of the elbows.
+Doctor: There in the elbows?
+Patient: And on the, on the inside of the album, which is the worst area.
+Doctor: Okay, inside of the elbows, yeah.
+Doctor: Alright, worst area. Is it very itchy?
+Doctor: Itchy and dry, okay. Have you had something like this in the past?
+Patient: It's very itchy and dry over my body.
+Patient: Yes, yes, I have it in the past.
+Doctor: Okay, do you think this is similar to your usual eczema or is it worse?
+Patient: I think it's, yeah, it's gotten worse like the past few days.
+Doctor: Yeah, but it could be like something similar. So on your skin, is there any, you know, any of the patches, sore areas? You mentioned it's quite sore.
+Doctor: Is it weeping? Is it like watery liquid coming from that area? Weeping?
+Patient: No, no.
+Doctor: Nothing that you've noticed? Okay, right.
+Patient: But some of the areas are cracked.
+Doctor: Yeah, so you have cracks over there, okay.
+Doctor: And is there any scratch marks on your, on any of the, you know, areas? Any scratch marks?
+Patient: I mean, it's very easy to scratch myself, but there's no scratch mark.
+Doctor: No? Okay. Is there any thickened skin? Like, you know, where the skin's very thick and darkened areas?
+Patient: No, no, I don't think I don't think so.
+Doctor: Okay, right here. So you've mentioned you've got a history of eczema. So what do you do about it? How do you keep it under control?
+Patient: Yeah, usually I use the cream or the probate in the shower. I use something called thermal.
+Doctor: Dermal, alright. And have you been using them recently or not?
+Patient: Yes, yes, I use them.
+Doctor: You use them every day?
+Patient: Yes, there's no change in that. I didn't change any.
+Doctor: Okay.
+Doctor: Okay. Have you ever used steroids in the past for your eczema?
+Patient: I'm not sure.
+Patient: Ah, yes, yes, yes, I remember now.
+Doctor: Have you used steroids in the past?
+Patient: But it's not helping.
+Doctor: Yeah, so you're still using the steroids?
+Patient: Yeah, I tried. I tried.
+Doctor: Which one are you using the steroids? What's the name?
+Patient: I'm not sure.
+Patient: It's not there.
+Doctor: Okay, so is it like the over-the-counter ones?
+Patient: Sorry.
+Doctor: Over-the-counter, hydrocortisone, does that ring a bell? Yeah, so you're using the hydrocortisone, yeah?
+Patient: Yes.
+Patient: Yeah.
+Doctor: Are you using any antihistamines at all?
+Patient: No.
+Doctor: No, no antihistamines, okay. Right, fine. Otherwise, other than there's rash, you're feeling well in yourself, there's no temperature, no joint pains, yeah?
+Patient: No.
+Patient: But I have tried those. I mean, it didn't work.
+Doctor: You've tried the antihistamines and didn't work? Okay, which one did you try?
+Patient: The one over the counter.
+Doctor: Okay, so like Cetrazine, yeah?
+Doctor: Yeah, okay, that's fine.
+Doctor: Right, okay, so from what you're describing, it looks like, you know, it is quite widespread, your eczema, yeah?
+Patient: Yeah.
+Doctor: Because you're having it all over your chest and hands and things like that.
+Patient: Yeah.
+Patient: Mm hmm.
+Doctor: So, do you have any allergies to any medication at all?
+Patient: No, no allergies.
+Doctor: No allergies, okay. And you don't, other than eczema, you don't have any other medical condition?
+Patient: I have asthma, and in my family, there is hypothyroidism and migraine.
+Patient: My mother has migraine.
+Doctor: Mother has migraine and what was the other one? I didn't understand.
+Patient: Hypothyroidism.
+Doctor: Who has hypothyroidism? Okay, so she has hypothyroidism, okay, that's fine.
+Patient: My mother.
+Patient: Mm hmm.
+Doctor: Right, you mentioned you have asthma, so what medications are you using for asthma?
+Patient: You know, probably later.
+Doctor: The blue inhaler, so you don't use it every day, so you just use it on and off, yeah?
+Patient: Yeah, yeah.
+Doctor: Blue inhalers, but your breathing is all okay, yeah?
+Patient: Okay, yeah, yeah. It's only when I have a flare.
+Doctor: Sure.
+Patient: Yeah.
+Doctor: So what we need to do is, obviously, you've got extensive, as I've mentioned, so extensive eczema.
+Patient: Yeah.
+Doctor: What we'll do, you need a couple of things, because to keep you a bit comfortable, you would probably need some antihistamines, which I'm going to prescribe.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: Also, hydrocortisone is a baby steroid that you use for young children, you might probably need a bit more stronger one, like Betonavate or something like that.
+Patient: Yeah.
+Doctor: Okay, so we'll try that first, so I'm going to give you, it's called, the antihistamine is called Fexofenadine, and then we'll try with some Betonavate first.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: So, it's like a very small amount, it's like one fingertip, yeah, this much is enough to cover your palms and the back of your hands, yeah?
+Patient: Yeah.
+Patient: Yeah.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: So it's a very small amount, so that, if you can imagine, you can cover with a very small amount the whole body, yeah?
+Doctor: So use that, you have to use it twice a day for the next couple of weeks, okay?
+Patient: Okay.
+Doctor: If there's no improvement, you need to get back to us, or if you have any kind of adverse reaction, like an allergic reaction, which is unlikely, but if it still happens, you need to get in touch with us, okay?
+Patient: Okay.
+Patient: Okay. Thank you very much.
+Doctor: Alright, so what we're going to do is, we are going to send off the prescription to your pharmacy, it looks like Boots on the Systems, is that correct?
+Patient: Thank you.
+Patient: Okay.
+Doctor: Yeah? Yes, so I'll send it across to Boots, and it will be there for collecting.
+Patient: Yes.
+Doctor: If things are getting worse in the next two weeks, call us beforehand, otherwise wait for two weeks, take the medication and the cream.
+Doctor: You still need to continue on your emollients, like the dermal soap and as well as the deprivation, yeah, so you still need to use those in the interim.
+Doctor: Any questions at all?
+Doctor: No.
+Patient: Thank you.
+Doctor: Okay, you take care then, bye-bye now.
+Patient: Thank you.
+Doctor: Bye.

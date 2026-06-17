@@ -1,0 +1,53 @@
+{
+  "consultation_id": "day2_consultation09",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Telephone consultation \u2014 Jack Armani, date of birth 12/08/1958\n\nPresenting complaint: Sudden-onset left arm weakness \u2014 woke ~1 hour ago unable to move left arm.\n\nHistory of presenting complaint:\n- Woke ~1 hour ago, unable to move L arm. No pain. No discolouration of hand, hand not cold.\n- First episode ever; no prior similar episodes.\n- No awkward sleeping position / no new bed last night.\n- No left leg symptoms.\n- Tingling left side of face since onset (~1 hour ago).\n- Facial asymmetry: none obvious reported (telephone consult \u2014 unable to visualise).\n- Difficulty swallowing \u2014 dribbled when drinking earlier.\n- Speech harder, slower, more effortful.\n- Symptoms ongoing and progressing \u2014 speech worsening during call.\n\nBackground (from patient record):\n- Past medical history: Type 2 diabetes mellitus; hypertension.\n- Regular meds: metformin, losartan, amlodipine (per record; pt verbalised meds indistinctly as 'melt form, low certain, low the pain' \u2014 reconcile on admission).\n- Allergies: penicillin.\n- Family history: father \u2014 'heart disease' (no further detail).\n- Social history: lives alone; ex-smoker; alcohol \u2014 few pints at weekends + a couple midweek.\n\nImpression: Acute stroke \u2014 FAST positive (Arm weakness, Speech disturbance), with additional facial tingling and dysphagia, sudden onset within last hour. Vascular risk factors: T2DM, hypertension, ex-smoker, family history cardiovascular disease.\n\nPlan:\n- EMERGENCY \u2014 999 ambulance to accident and emergency; prealert acute stroke team for assessment +/- thrombolysis (onset <1h, within window).\n- Patient lives alone, no one at home \u2014 advised to leave front door unlocked and sit in hallway by door to allow ambulance access.\n- Clinician to remain on the line until ambulance arrives.\n- No medication prescribed this consultation. Penicillin allergy flagged for handover.\n- For receiving team: confirm precise last-known-well time; check blood glucose (hypoglycaemia is a stroke mimic in diabetic pt); clarify anticoagulant/antiplatelet status; reconcile medications.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Penicillin allergy on record \u2014 flag for receiving team to avoid penicillin-based antibiotics.",
+    "Medication discrepancy: patient verbalised meds indistinctly ('melt form, low certain, low the pain'); record lists metformin, losartan, amlodipine \u2014 reconcile on admission.",
+    "Diabetic patient presenting with stroke-like symptoms \u2014 check blood glucose, as hypoglycaemia is a stroke mimic.",
+    "Anticoagulant/antiplatelet status not established \u2014 relevant to thrombolysis decision; clarify on admission."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available, so coverage was validated against the transcript directly; the consultation correctly identifies an acute stroke (FAST positive) with emergency 999 referral and stroke-team prealert. The patient record corrected the third medication from a guessed atorvastatin to amlodipine and confirmed penicillin allergy; safety flags raised re: medication reconciliation, blood glucose check (stroke mimic in a diabetic), and anticoagulant status for the receiving team.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

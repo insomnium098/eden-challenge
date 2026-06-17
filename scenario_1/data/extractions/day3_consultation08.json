@@ -1,0 +1,55 @@
+{
+  "cid": "day3_consultation08",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:21:15.372553+00:00",
+  "note": {
+    "presenting_complaint": "Cough and cold for approximately 5 days",
+    "history_of_presenting_complaint": "43M presenting with ~5/7 history of dry, hacking cough and rhinorrhoea starting at the weekend. Associated myalgia and hot/cold chills. No sputum production. Has been taking paracetamol for symptom relief in addition to regular medications.",
+    "associated_symptoms": [
+      "Rhinorrhoea",
+      "Myalgia",
+      "Hot and cold chills",
+      "Dry hacking cough \u2014 no sputum",
+      "No haemoptysis",
+      "No shortness of breath",
+      "No wheeze or chest rattling"
+    ],
+    "past_medical_history": [
+      "Type 2 diabetes mellitus \u2014 diagnosed ~5\u20136 years ago",
+      "Hypertension"
+    ],
+    "medications": [
+      "Metformin",
+      "Lisinopril",
+      "Paracetamol (OTC, taken for current symptoms)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": []
+    },
+    "examination_findings": [
+      "Virtual/hypothetical examination performed",
+      "Mild erythema at posterior pharynx",
+      "No tonsillar enlargement",
+      "No palpable cervical lymphadenopathy (patient self-reported)",
+      "Home BP checked this morning \u2014 patient reports within normal range",
+      "Home blood glucose monitoring \u2014 no recent out-of-range readings"
+    ],
+    "impression": [
+      "Viral upper respiratory tract infection (URTI)"
+    ],
+    "management_plan": [
+      "No prescription required",
+      "OTC Day Nurse / Night Nurse advised \u2014 confirmed safe with current medications (metformin, lisinopril)",
+      "Continue paracetamol as needed"
+    ],
+    "safety_netting": "Advised to re-contact if: develops shortness of breath or wheeze, symptoms persist beyond 3 weeks, or general deterioration \u2014 chest examination would be warranted at that point.",
+    "narrative_note": "John Jones, DOB 29/09/1980. HPC: ~5/7 hx dry hacking cough, rhinorrhoea, myalgia, hot/cold chills. No sputum, no haemoptysis, no SOB, no wheeze. PMH: T2DM (~5\u20136yr), hypertension. DH: metformin, lisinopril; paracetamol OTC for current illness (no ibuprofen). Virtual Ox: mild posterior pharyngeal erythema, no tonsillar enlargement, no cervical lymphadenopathy. Home BP this AM \u2014 within normal range. BMs stable. Impression: viral URTI. Plan: OTC Day Nurse/Night Nurse (safe with current DH); no Rx required. Safety net: return if SOB, wheeze, sx >3/52 or clinical deterioration \u2014 chest examination to be arranged."
+  }
+}

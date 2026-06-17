@@ -1,0 +1,1684 @@
+{
+  "summary": {
+    "combined": {
+      "hits": 70630,
+      "substitutions": 5045,
+      "insertions": 1537,
+      "deletions": 9618,
+      "ref_words": 85293,
+      "wer": 0.1899335232668566
+    },
+    "doctor": {
+      "hits": 43319,
+      "substitutions": 3145,
+      "insertions": 841,
+      "deletions": 4916,
+      "ref_words": 51380,
+      "wer": 0.17325807707279098
+    },
+    "patient": {
+      "hits": 27311,
+      "substitutions": 1900,
+      "insertions": 696,
+      "deletions": 4702,
+      "ref_words": 33913,
+      "wer": 0.2151977117919382
+    },
+    "n_consultations": 57
+  },
+  "per_consultation": [
+    {
+      "cid": "day1_consultation01",
+      "speakers": {
+        "doctor": {
+          "hits": 728,
+          "substitutions": 43,
+          "insertions": 10,
+          "deletions": 158,
+          "ref_words": 929,
+          "wer": 0.2271259418729817
+        },
+        "patient": {
+          "hits": 399,
+          "substitutions": 24,
+          "insertions": 5,
+          "deletions": 65,
+          "ref_words": 488,
+          "wer": 0.19262295081967212
+        }
+      },
+      "combined": {
+        "hits": 1127,
+        "substitutions": 67,
+        "insertions": 15,
+        "deletions": 223,
+        "ref_words": 1417,
+        "wer": 0.21524347212420608
+      }
+    },
+    {
+      "cid": "day1_consultation02",
+      "speakers": {
+        "doctor": {
+          "hits": 807,
+          "substitutions": 75,
+          "insertions": 11,
+          "deletions": 78,
+          "ref_words": 960,
+          "wer": 0.17083333333333334
+        },
+        "patient": {
+          "hits": 576,
+          "substitutions": 41,
+          "insertions": 9,
+          "deletions": 94,
+          "ref_words": 711,
+          "wer": 0.20253164556962025
+        }
+      },
+      "combined": {
+        "hits": 1383,
+        "substitutions": 116,
+        "insertions": 20,
+        "deletions": 172,
+        "ref_words": 1671,
+        "wer": 0.1843207660083782
+      }
+    },
+    {
+      "cid": "day1_consultation03",
+      "speakers": {
+        "doctor": {
+          "hits": 792,
+          "substitutions": 89,
+          "insertions": 14,
+          "deletions": 204,
+          "ref_words": 1085,
+          "wer": 0.28294930875576035
+        },
+        "patient": {
+          "hits": 420,
+          "substitutions": 30,
+          "insertions": 17,
+          "deletions": 32,
+          "ref_words": 482,
+          "wer": 0.16390041493775934
+        }
+      },
+      "combined": {
+        "hits": 1212,
+        "substitutions": 119,
+        "insertions": 31,
+        "deletions": 236,
+        "ref_words": 1567,
+        "wer": 0.24633056796426292
+      }
+    },
+    {
+      "cid": "day1_consultation04",
+      "speakers": {
+        "doctor": {
+          "hits": 808,
+          "substitutions": 85,
+          "insertions": 22,
+          "deletions": 108,
+          "ref_words": 1001,
+          "wer": 0.21478521478521478
+        },
+        "patient": {
+          "hits": 514,
+          "substitutions": 32,
+          "insertions": 17,
+          "deletions": 134,
+          "ref_words": 680,
+          "wer": 0.2691176470588235
+        }
+      },
+      "combined": {
+        "hits": 1322,
+        "substitutions": 117,
+        "insertions": 39,
+        "deletions": 242,
+        "ref_words": 1681,
+        "wer": 0.23676383105294468
+      }
+    },
+    {
+      "cid": "day1_consultation05",
+      "speakers": {
+        "doctor": {
+          "hits": 798,
+          "substitutions": 99,
+          "insertions": 7,
+          "deletions": 131,
+          "ref_words": 1028,
+          "wer": 0.23054474708171208
+        },
+        "patient": {
+          "hits": 518,
+          "substitutions": 15,
+          "insertions": 14,
+          "deletions": 67,
+          "ref_words": 600,
+          "wer": 0.16
+        }
+      },
+      "combined": {
+        "hits": 1316,
+        "substitutions": 114,
+        "insertions": 21,
+        "deletions": 198,
+        "ref_words": 1628,
+        "wer": 0.20454545454545456
+      }
+    },
+    {
+      "cid": "day1_consultation06",
+      "speakers": {
+        "doctor": {
+          "hits": 917,
+          "substitutions": 117,
+          "insertions": 15,
+          "deletions": 155,
+          "ref_words": 1189,
+          "wer": 0.2413793103448276
+        },
+        "patient": {
+          "hits": 496,
+          "substitutions": 39,
+          "insertions": 3,
+          "deletions": 129,
+          "ref_words": 664,
+          "wer": 0.2575301204819277
+        }
+      },
+      "combined": {
+        "hits": 1413,
+        "substitutions": 156,
+        "insertions": 18,
+        "deletions": 284,
+        "ref_words": 1853,
+        "wer": 0.24716675661090123
+      }
+    },
+    {
+      "cid": "day1_consultation07",
+      "speakers": {
+        "doctor": {
+          "hits": 788,
+          "substitutions": 55,
+          "insertions": 44,
+          "deletions": 170,
+          "ref_words": 1013,
+          "wer": 0.26554787759131293
+        },
+        "patient": {
+          "hits": 1272,
+          "substitutions": 68,
+          "insertions": 37,
+          "deletions": 355,
+          "ref_words": 1695,
+          "wer": 0.2713864306784661
+        }
+      },
+      "combined": {
+        "hits": 2060,
+        "substitutions": 123,
+        "insertions": 81,
+        "deletions": 525,
+        "ref_words": 2708,
+        "wer": 0.2692023633677991
+      }
+    },
+    {
+      "cid": "day1_consultation08",
+      "speakers": {
+        "doctor": {
+          "hits": 742,
+          "substitutions": 66,
+          "insertions": 9,
+          "deletions": 111,
+          "ref_words": 919,
+          "wer": 0.20239390642002175
+        },
+        "patient": {
+          "hits": 202,
+          "substitutions": 28,
+          "insertions": 7,
+          "deletions": 34,
+          "ref_words": 264,
+          "wer": 0.26136363636363635
+        }
+      },
+      "combined": {
+        "hits": 944,
+        "substitutions": 94,
+        "insertions": 16,
+        "deletions": 145,
+        "ref_words": 1183,
+        "wer": 0.21555367709213863
+      }
+    },
+    {
+      "cid": "day1_consultation09",
+      "speakers": {
+        "doctor": {
+          "hits": 799,
+          "substitutions": 67,
+          "insertions": 14,
+          "deletions": 113,
+          "ref_words": 979,
+          "wer": 0.19816138917262513
+        },
+        "patient": {
+          "hits": 552,
+          "substitutions": 22,
+          "insertions": 16,
+          "deletions": 31,
+          "ref_words": 605,
+          "wer": 0.1140495867768595
+        }
+      },
+      "combined": {
+        "hits": 1351,
+        "substitutions": 89,
+        "insertions": 30,
+        "deletions": 144,
+        "ref_words": 1584,
+        "wer": 0.16603535353535354
+      }
+    },
+    {
+      "cid": "day1_consultation10",
+      "speakers": {
+        "doctor": {
+          "hits": 836,
+          "substitutions": 78,
+          "insertions": 22,
+          "deletions": 158,
+          "ref_words": 1072,
+          "wer": 0.24067164179104478
+        },
+        "patient": {
+          "hits": 642,
+          "substitutions": 56,
+          "insertions": 30,
+          "deletions": 119,
+          "ref_words": 817,
+          "wer": 0.25091799265605874
+        }
+      },
+      "combined": {
+        "hits": 1478,
+        "substitutions": 134,
+        "insertions": 52,
+        "deletions": 277,
+        "ref_words": 1889,
+        "wer": 0.2451032292218105
+      }
+    },
+    {
+      "cid": "day1_consultation11",
+      "speakers": {
+        "doctor": {
+          "hits": 734,
+          "substitutions": 80,
+          "insertions": 26,
+          "deletions": 118,
+          "ref_words": 932,
+          "wer": 0.24034334763948498
+        },
+        "patient": {
+          "hits": 1270,
+          "substitutions": 46,
+          "insertions": 27,
+          "deletions": 84,
+          "ref_words": 1400,
+          "wer": 0.11214285714285714
+        }
+      },
+      "combined": {
+        "hits": 2004,
+        "substitutions": 126,
+        "insertions": 53,
+        "deletions": 202,
+        "ref_words": 2332,
+        "wer": 0.16337907375643224
+      }
+    },
+    {
+      "cid": "day1_consultation12",
+      "speakers": {
+        "doctor": {
+          "hits": 522,
+          "substitutions": 61,
+          "insertions": 20,
+          "deletions": 55,
+          "ref_words": 638,
+          "wer": 0.21316614420062696
+        },
+        "patient": {
+          "hits": 413,
+          "substitutions": 25,
+          "insertions": 3,
+          "deletions": 104,
+          "ref_words": 542,
+          "wer": 0.24354243542435425
+        }
+      },
+      "combined": {
+        "hits": 935,
+        "substitutions": 86,
+        "insertions": 23,
+        "deletions": 159,
+        "ref_words": 1180,
+        "wer": 0.2271186440677966
+      }
+    },
+    {
+      "cid": "day1_consultation13",
+      "speakers": {
+        "doctor": {
+          "hits": 836,
+          "substitutions": 53,
+          "insertions": 10,
+          "deletions": 123,
+          "ref_words": 1012,
+          "wer": 0.18379446640316205
+        },
+        "patient": {
+          "hits": 624,
+          "substitutions": 22,
+          "insertions": 14,
+          "deletions": 49,
+          "ref_words": 695,
+          "wer": 0.1223021582733813
+        }
+      },
+      "combined": {
+        "hits": 1460,
+        "substitutions": 75,
+        "insertions": 24,
+        "deletions": 172,
+        "ref_words": 1707,
+        "wer": 0.15875805506736965
+      }
+    },
+    {
+      "cid": "day1_consultation14",
+      "speakers": {
+        "doctor": {
+          "hits": 812,
+          "substitutions": 28,
+          "insertions": 11,
+          "deletions": 170,
+          "ref_words": 1010,
+          "wer": 0.20693069306930692
+        },
+        "patient": {
+          "hits": 808,
+          "substitutions": 34,
+          "insertions": 14,
+          "deletions": 69,
+          "ref_words": 911,
+          "wer": 0.12843029637760703
+        }
+      },
+      "combined": {
+        "hits": 1620,
+        "substitutions": 62,
+        "insertions": 25,
+        "deletions": 239,
+        "ref_words": 1921,
+        "wer": 0.16970327954190526
+      }
+    },
+    {
+      "cid": "day1_consultation15",
+      "speakers": {
+        "doctor": {
+          "hits": 691,
+          "substitutions": 69,
+          "insertions": 25,
+          "deletions": 84,
+          "ref_words": 844,
+          "wer": 0.2109004739336493
+        },
+        "patient": {
+          "hits": 332,
+          "substitutions": 34,
+          "insertions": 11,
+          "deletions": 58,
+          "ref_words": 424,
+          "wer": 0.2429245283018868
+        }
+      },
+      "combined": {
+        "hits": 1023,
+        "substitutions": 103,
+        "insertions": 36,
+        "deletions": 142,
+        "ref_words": 1268,
+        "wer": 0.221608832807571
+      }
+    },
+    {
+      "cid": "day2_consultation01",
+      "speakers": {
+        "doctor": {
+          "hits": 788,
+          "substitutions": 58,
+          "insertions": 26,
+          "deletions": 57,
+          "ref_words": 903,
+          "wer": 0.15614617940199335
+        },
+        "patient": {
+          "hits": 176,
+          "substitutions": 14,
+          "insertions": 5,
+          "deletions": 69,
+          "ref_words": 259,
+          "wer": 0.33976833976833976
+        }
+      },
+      "combined": {
+        "hits": 964,
+        "substitutions": 72,
+        "insertions": 31,
+        "deletions": 126,
+        "ref_words": 1162,
+        "wer": 0.19707401032702238
+      }
+    },
+    {
+      "cid": "day2_consultation02",
+      "speakers": {
+        "doctor": {
+          "hits": 1056,
+          "substitutions": 65,
+          "insertions": 16,
+          "deletions": 115,
+          "ref_words": 1236,
+          "wer": 0.15857605177993528
+        },
+        "patient": {
+          "hits": 349,
+          "substitutions": 28,
+          "insertions": 7,
+          "deletions": 86,
+          "ref_words": 463,
+          "wer": 0.2613390928725702
+        }
+      },
+      "combined": {
+        "hits": 1405,
+        "substitutions": 93,
+        "insertions": 23,
+        "deletions": 201,
+        "ref_words": 1699,
+        "wer": 0.18658034137728075
+      }
+    },
+    {
+      "cid": "day2_consultation03",
+      "speakers": {
+        "doctor": {
+          "hits": 681,
+          "substitutions": 72,
+          "insertions": 17,
+          "deletions": 82,
+          "ref_words": 835,
+          "wer": 0.20479041916167665
+        },
+        "patient": {
+          "hits": 415,
+          "substitutions": 36,
+          "insertions": 11,
+          "deletions": 126,
+          "ref_words": 577,
+          "wer": 0.29982668977469673
+        }
+      },
+      "combined": {
+        "hits": 1096,
+        "substitutions": 108,
+        "insertions": 28,
+        "deletions": 208,
+        "ref_words": 1412,
+        "wer": 0.24362606232294617
+      }
+    },
+    {
+      "cid": "day2_consultation04",
+      "speakers": {
+        "doctor": {
+          "hits": 1243,
+          "substitutions": 105,
+          "insertions": 16,
+          "deletions": 137,
+          "ref_words": 1485,
+          "wer": 0.17373737373737375
+        },
+        "patient": {
+          "hits": 259,
+          "substitutions": 15,
+          "insertions": 6,
+          "deletions": 66,
+          "ref_words": 340,
+          "wer": 0.25588235294117645
+        }
+      },
+      "combined": {
+        "hits": 1502,
+        "substitutions": 120,
+        "insertions": 22,
+        "deletions": 203,
+        "ref_words": 1825,
+        "wer": 0.18904109589041096
+      }
+    },
+    {
+      "cid": "day2_consultation05",
+      "speakers": {
+        "doctor": {
+          "hits": 1191,
+          "substitutions": 74,
+          "insertions": 19,
+          "deletions": 107,
+          "ref_words": 1372,
+          "wer": 0.1457725947521866
+        },
+        "patient": {
+          "hits": 435,
+          "substitutions": 18,
+          "insertions": 7,
+          "deletions": 63,
+          "ref_words": 516,
+          "wer": 0.17054263565891473
+        }
+      },
+      "combined": {
+        "hits": 1626,
+        "substitutions": 92,
+        "insertions": 26,
+        "deletions": 170,
+        "ref_words": 1888,
+        "wer": 0.15254237288135594
+      }
+    },
+    {
+      "cid": "day2_consultation06",
+      "speakers": {
+        "doctor": {
+          "hits": 1275,
+          "substitutions": 74,
+          "insertions": 19,
+          "deletions": 102,
+          "ref_words": 1451,
+          "wer": 0.13439007580978635
+        },
+        "patient": {
+          "hits": 358,
+          "substitutions": 22,
+          "insertions": 2,
+          "deletions": 84,
+          "ref_words": 464,
+          "wer": 0.23275862068965517
+        }
+      },
+      "combined": {
+        "hits": 1633,
+        "substitutions": 96,
+        "insertions": 21,
+        "deletions": 186,
+        "ref_words": 1915,
+        "wer": 0.15822454308093994
+      }
+    },
+    {
+      "cid": "day2_consultation07",
+      "speakers": {
+        "doctor": {
+          "hits": 646,
+          "substitutions": 62,
+          "insertions": 17,
+          "deletions": 106,
+          "ref_words": 814,
+          "wer": 0.22727272727272727
+        },
+        "patient": {
+          "hits": 401,
+          "substitutions": 37,
+          "insertions": 3,
+          "deletions": 86,
+          "ref_words": 524,
+          "wer": 0.24045801526717558
+        }
+      },
+      "combined": {
+        "hits": 1047,
+        "substitutions": 99,
+        "insertions": 20,
+        "deletions": 192,
+        "ref_words": 1338,
+        "wer": 0.23243647234678624
+      }
+    },
+    {
+      "cid": "day2_consultation08",
+      "speakers": {
+        "doctor": {
+          "hits": 908,
+          "substitutions": 84,
+          "insertions": 31,
+          "deletions": 75,
+          "ref_words": 1067,
+          "wer": 0.1780693533270853
+        },
+        "patient": {
+          "hits": 624,
+          "substitutions": 25,
+          "insertions": 4,
+          "deletions": 82,
+          "ref_words": 731,
+          "wer": 0.1518467852257182
+        }
+      },
+      "combined": {
+        "hits": 1532,
+        "substitutions": 109,
+        "insertions": 35,
+        "deletions": 157,
+        "ref_words": 1798,
+        "wer": 0.16740823136818686
+      }
+    },
+    {
+      "cid": "day2_consultation09",
+      "speakers": {
+        "doctor": {
+          "hits": 518,
+          "substitutions": 55,
+          "insertions": 8,
+          "deletions": 101,
+          "ref_words": 674,
+          "wer": 0.2433234421364985
+        },
+        "patient": {
+          "hits": 280,
+          "substitutions": 26,
+          "insertions": 9,
+          "deletions": 58,
+          "ref_words": 364,
+          "wer": 0.2554945054945055
+        }
+      },
+      "combined": {
+        "hits": 798,
+        "substitutions": 81,
+        "insertions": 17,
+        "deletions": 159,
+        "ref_words": 1038,
+        "wer": 0.24759152215799615
+      }
+    },
+    {
+      "cid": "day2_consultation10",
+      "speakers": {
+        "doctor": {
+          "hits": 994,
+          "substitutions": 65,
+          "insertions": 17,
+          "deletions": 139,
+          "ref_words": 1198,
+          "wer": 0.18447412353923207
+        },
+        "patient": {
+          "hits": 510,
+          "substitutions": 30,
+          "insertions": 6,
+          "deletions": 88,
+          "ref_words": 628,
+          "wer": 0.19745222929936307
+        }
+      },
+      "combined": {
+        "hits": 1504,
+        "substitutions": 95,
+        "insertions": 23,
+        "deletions": 227,
+        "ref_words": 1826,
+        "wer": 0.18893756845564075
+      }
+    },
+    {
+      "cid": "day3_consultation01",
+      "speakers": {
+        "doctor": {
+          "hits": 499,
+          "substitutions": 42,
+          "insertions": 3,
+          "deletions": 90,
+          "ref_words": 631,
+          "wer": 0.21394611727416799
+        },
+        "patient": {
+          "hits": 529,
+          "substitutions": 32,
+          "insertions": 12,
+          "deletions": 66,
+          "ref_words": 627,
+          "wer": 0.17543859649122806
+        }
+      },
+      "combined": {
+        "hits": 1028,
+        "substitutions": 74,
+        "insertions": 15,
+        "deletions": 156,
+        "ref_words": 1258,
+        "wer": 0.19475357710651828
+      }
+    },
+    {
+      "cid": "day3_consultation02",
+      "speakers": {
+        "doctor": {
+          "hits": 704,
+          "substitutions": 21,
+          "insertions": 20,
+          "deletions": 43,
+          "ref_words": 768,
+          "wer": 0.109375
+        },
+        "patient": {
+          "hits": 280,
+          "substitutions": 18,
+          "insertions": 5,
+          "deletions": 94,
+          "ref_words": 392,
+          "wer": 0.29846938775510207
+        }
+      },
+      "combined": {
+        "hits": 984,
+        "substitutions": 39,
+        "insertions": 25,
+        "deletions": 137,
+        "ref_words": 1160,
+        "wer": 0.17327586206896553
+      }
+    },
+    {
+      "cid": "day3_consultation03",
+      "speakers": {
+        "doctor": {
+          "hits": 928,
+          "substitutions": 62,
+          "insertions": 25,
+          "deletions": 83,
+          "ref_words": 1073,
+          "wer": 0.15843429636533085
+        },
+        "patient": {
+          "hits": 545,
+          "substitutions": 63,
+          "insertions": 16,
+          "deletions": 127,
+          "ref_words": 735,
+          "wer": 0.2802721088435374
+        }
+      },
+      "combined": {
+        "hits": 1473,
+        "substitutions": 125,
+        "insertions": 41,
+        "deletions": 210,
+        "ref_words": 1808,
+        "wer": 0.2079646017699115
+      }
+    },
+    {
+      "cid": "day3_consultation04",
+      "speakers": {
+        "doctor": {
+          "hits": 674,
+          "substitutions": 66,
+          "insertions": 28,
+          "deletions": 37,
+          "ref_words": 777,
+          "wer": 0.16859716859716858
+        },
+        "patient": {
+          "hits": 237,
+          "substitutions": 40,
+          "insertions": 6,
+          "deletions": 42,
+          "ref_words": 319,
+          "wer": 0.27586206896551724
+        }
+      },
+      "combined": {
+        "hits": 911,
+        "substitutions": 106,
+        "insertions": 34,
+        "deletions": 79,
+        "ref_words": 1096,
+        "wer": 0.19981751824817517
+      }
+    },
+    {
+      "cid": "day3_consultation05",
+      "speakers": {
+        "doctor": {
+          "hits": 664,
+          "substitutions": 62,
+          "insertions": 24,
+          "deletions": 39,
+          "ref_words": 765,
+          "wer": 0.16339869281045752
+        },
+        "patient": {
+          "hits": 252,
+          "substitutions": 21,
+          "insertions": 2,
+          "deletions": 46,
+          "ref_words": 319,
+          "wer": 0.21630094043887146
+        }
+      },
+      "combined": {
+        "hits": 916,
+        "substitutions": 83,
+        "insertions": 26,
+        "deletions": 85,
+        "ref_words": 1084,
+        "wer": 0.17896678966789667
+      }
+    },
+    {
+      "cid": "day3_consultation06",
+      "speakers": {
+        "doctor": {
+          "hits": 342,
+          "substitutions": 20,
+          "insertions": 4,
+          "deletions": 27,
+          "ref_words": 389,
+          "wer": 0.13110539845758354
+        },
+        "patient": {
+          "hits": 152,
+          "substitutions": 9,
+          "insertions": 9,
+          "deletions": 39,
+          "ref_words": 200,
+          "wer": 0.285
+        }
+      },
+      "combined": {
+        "hits": 494,
+        "substitutions": 29,
+        "insertions": 13,
+        "deletions": 66,
+        "ref_words": 589,
+        "wer": 0.1833616298811545
+      }
+    },
+    {
+      "cid": "day3_consultation07",
+      "speakers": {
+        "doctor": {
+          "hits": 757,
+          "substitutions": 56,
+          "insertions": 25,
+          "deletions": 25,
+          "ref_words": 838,
+          "wer": 0.12649164677804295
+        },
+        "patient": {
+          "hits": 211,
+          "substitutions": 32,
+          "insertions": 3,
+          "deletions": 59,
+          "ref_words": 302,
+          "wer": 0.31125827814569534
+        }
+      },
+      "combined": {
+        "hits": 968,
+        "substitutions": 88,
+        "insertions": 28,
+        "deletions": 84,
+        "ref_words": 1140,
+        "wer": 0.17543859649122806
+      }
+    },
+    {
+      "cid": "day3_consultation08",
+      "speakers": {
+        "doctor": {
+          "hits": 527,
+          "substitutions": 44,
+          "insertions": 8,
+          "deletions": 33,
+          "ref_words": 604,
+          "wer": 0.14072847682119205
+        },
+        "patient": {
+          "hits": 224,
+          "substitutions": 23,
+          "insertions": 10,
+          "deletions": 53,
+          "ref_words": 300,
+          "wer": 0.2866666666666667
+        }
+      },
+      "combined": {
+        "hits": 751,
+        "substitutions": 67,
+        "insertions": 18,
+        "deletions": 86,
+        "ref_words": 904,
+        "wer": 0.18915929203539822
+      }
+    },
+    {
+      "cid": "day3_consultation09",
+      "speakers": {
+        "doctor": {
+          "hits": 777,
+          "substitutions": 43,
+          "insertions": 20,
+          "deletions": 56,
+          "ref_words": 876,
+          "wer": 0.1358447488584475
+        },
+        "patient": {
+          "hits": 1109,
+          "substitutions": 40,
+          "insertions": 36,
+          "deletions": 53,
+          "ref_words": 1202,
+          "wer": 0.10732113144758736
+        }
+      },
+      "combined": {
+        "hits": 1886,
+        "substitutions": 83,
+        "insertions": 56,
+        "deletions": 109,
+        "ref_words": 2078,
+        "wer": 0.11934552454282965
+      }
+    },
+    {
+      "cid": "day3_consultation10",
+      "speakers": {
+        "doctor": {
+          "hits": 884,
+          "substitutions": 55,
+          "insertions": 16,
+          "deletions": 40,
+          "ref_words": 979,
+          "wer": 0.11338100102145046
+        },
+        "patient": {
+          "hits": 290,
+          "substitutions": 31,
+          "insertions": 3,
+          "deletions": 37,
+          "ref_words": 358,
+          "wer": 0.19832402234636873
+        }
+      },
+      "combined": {
+        "hits": 1174,
+        "substitutions": 86,
+        "insertions": 19,
+        "deletions": 77,
+        "ref_words": 1337,
+        "wer": 0.13612565445026178
+      }
+    },
+    {
+      "cid": "day4_consultation01",
+      "speakers": {
+        "doctor": {
+          "hits": 756,
+          "substitutions": 24,
+          "insertions": 3,
+          "deletions": 26,
+          "ref_words": 806,
+          "wer": 0.06575682382133995
+        },
+        "patient": {
+          "hits": 304,
+          "substitutions": 48,
+          "insertions": 10,
+          "deletions": 94,
+          "ref_words": 446,
+          "wer": 0.34080717488789236
+        }
+      },
+      "combined": {
+        "hits": 1060,
+        "substitutions": 72,
+        "insertions": 13,
+        "deletions": 120,
+        "ref_words": 1252,
+        "wer": 0.16373801916932906
+      }
+    },
+    {
+      "cid": "day4_consultation02",
+      "speakers": {
+        "doctor": {
+          "hits": 727,
+          "substitutions": 36,
+          "insertions": 15,
+          "deletions": 11,
+          "ref_words": 774,
+          "wer": 0.08010335917312661
+        },
+        "patient": {
+          "hits": 361,
+          "substitutions": 23,
+          "insertions": 12,
+          "deletions": 67,
+          "ref_words": 451,
+          "wer": 0.2261640798226164
+        }
+      },
+      "combined": {
+        "hits": 1088,
+        "substitutions": 59,
+        "insertions": 27,
+        "deletions": 78,
+        "ref_words": 1225,
+        "wer": 0.13387755102040816
+      }
+    },
+    {
+      "cid": "day4_consultation03",
+      "speakers": {
+        "doctor": {
+          "hits": 658,
+          "substitutions": 23,
+          "insertions": 4,
+          "deletions": 19,
+          "ref_words": 700,
+          "wer": 0.06571428571428571
+        },
+        "patient": {
+          "hits": 230,
+          "substitutions": 18,
+          "insertions": 7,
+          "deletions": 78,
+          "ref_words": 326,
+          "wer": 0.3159509202453988
+        }
+      },
+      "combined": {
+        "hits": 888,
+        "substitutions": 41,
+        "insertions": 11,
+        "deletions": 97,
+        "ref_words": 1026,
+        "wer": 0.145224171539961
+      }
+    },
+    {
+      "cid": "day4_consultation04",
+      "speakers": {
+        "doctor": {
+          "hits": 515,
+          "substitutions": 27,
+          "insertions": 3,
+          "deletions": 20,
+          "ref_words": 562,
+          "wer": 0.08896797153024912
+        },
+        "patient": {
+          "hits": 329,
+          "substitutions": 34,
+          "insertions": 7,
+          "deletions": 71,
+          "ref_words": 434,
+          "wer": 0.25806451612903225
+        }
+      },
+      "combined": {
+        "hits": 844,
+        "substitutions": 61,
+        "insertions": 10,
+        "deletions": 91,
+        "ref_words": 996,
+        "wer": 0.16265060240963855
+      }
+    },
+    {
+      "cid": "day4_consultation05",
+      "speakers": {
+        "doctor": {
+          "hits": 504,
+          "substitutions": 39,
+          "insertions": 14,
+          "deletions": 49,
+          "ref_words": 592,
+          "wer": 0.17229729729729729
+        },
+        "patient": {
+          "hits": 756,
+          "substitutions": 67,
+          "insertions": 10,
+          "deletions": 149,
+          "ref_words": 972,
+          "wer": 0.23251028806584362
+        }
+      },
+      "combined": {
+        "hits": 1260,
+        "substitutions": 106,
+        "insertions": 24,
+        "deletions": 198,
+        "ref_words": 1564,
+        "wer": 0.20971867007672634
+      }
+    },
+    {
+      "cid": "day4_consultation06",
+      "speakers": {
+        "doctor": {
+          "hits": 807,
+          "substitutions": 56,
+          "insertions": 8,
+          "deletions": 131,
+          "ref_words": 994,
+          "wer": 0.19617706237424548
+        },
+        "patient": {
+          "hits": 564,
+          "substitutions": 26,
+          "insertions": 4,
+          "deletions": 71,
+          "ref_words": 661,
+          "wer": 0.15279878971255673
+        }
+      },
+      "combined": {
+        "hits": 1371,
+        "substitutions": 82,
+        "insertions": 12,
+        "deletions": 202,
+        "ref_words": 1655,
+        "wer": 0.17885196374622356
+      }
+    },
+    {
+      "cid": "day4_consultation07",
+      "speakers": {
+        "doctor": {
+          "hits": 907,
+          "substitutions": 67,
+          "insertions": 21,
+          "deletions": 158,
+          "ref_words": 1132,
+          "wer": 0.21731448763250882
+        },
+        "patient": {
+          "hits": 442,
+          "substitutions": 32,
+          "insertions": 18,
+          "deletions": 165,
+          "ref_words": 639,
+          "wer": 0.3364632237871675
+        }
+      },
+      "combined": {
+        "hits": 1349,
+        "substitutions": 99,
+        "insertions": 39,
+        "deletions": 323,
+        "ref_words": 1771,
+        "wer": 0.26030491247882553
+      }
+    },
+    {
+      "cid": "day4_consultation08",
+      "speakers": {
+        "doctor": {
+          "hits": 868,
+          "substitutions": 75,
+          "insertions": 15,
+          "deletions": 138,
+          "ref_words": 1081,
+          "wer": 0.21091581868640147
+        },
+        "patient": {
+          "hits": 566,
+          "substitutions": 32,
+          "insertions": 14,
+          "deletions": 70,
+          "ref_words": 668,
+          "wer": 0.17365269461077845
+        }
+      },
+      "combined": {
+        "hits": 1434,
+        "substitutions": 107,
+        "insertions": 29,
+        "deletions": 208,
+        "ref_words": 1749,
+        "wer": 0.19668381932532875
+      }
+    },
+    {
+      "cid": "day4_consultation09",
+      "speakers": {
+        "doctor": {
+          "hits": 914,
+          "substitutions": 42,
+          "insertions": 13,
+          "deletions": 162,
+          "ref_words": 1118,
+          "wer": 0.19409660107334525
+        },
+        "patient": {
+          "hits": 547,
+          "substitutions": 35,
+          "insertions": 12,
+          "deletions": 37,
+          "ref_words": 619,
+          "wer": 0.13570274636510501
+        }
+      },
+      "combined": {
+        "hits": 1461,
+        "substitutions": 77,
+        "insertions": 25,
+        "deletions": 199,
+        "ref_words": 1737,
+        "wer": 0.1732872769142199
+      }
+    },
+    {
+      "cid": "day4_consultation10",
+      "speakers": {
+        "doctor": {
+          "hits": 808,
+          "substitutions": 55,
+          "insertions": 10,
+          "deletions": 149,
+          "ref_words": 1012,
+          "wer": 0.21146245059288538
+        },
+        "patient": {
+          "hits": 567,
+          "substitutions": 40,
+          "insertions": 12,
+          "deletions": 83,
+          "ref_words": 690,
+          "wer": 0.1956521739130435
+        }
+      },
+      "combined": {
+        "hits": 1375,
+        "substitutions": 95,
+        "insertions": 22,
+        "deletions": 232,
+        "ref_words": 1702,
+        "wer": 0.20505287896592245
+      }
+    },
+    {
+      "cid": "day5_consultation01",
+      "speakers": {
+        "doctor": {
+          "hits": 673,
+          "substitutions": 40,
+          "insertions": 14,
+          "deletions": 68,
+          "ref_words": 781,
+          "wer": 0.15620998719590268
+        },
+        "patient": {
+          "hits": 369,
+          "substitutions": 33,
+          "insertions": 8,
+          "deletions": 71,
+          "ref_words": 473,
+          "wer": 0.23678646934460887
+        }
+      },
+      "combined": {
+        "hits": 1042,
+        "substitutions": 73,
+        "insertions": 22,
+        "deletions": 139,
+        "ref_words": 1254,
+        "wer": 0.18660287081339713
+      }
+    },
+    {
+      "cid": "day5_consultation02",
+      "speakers": {
+        "doctor": {
+          "hits": 738,
+          "substitutions": 29,
+          "insertions": 4,
+          "deletions": 75,
+          "ref_words": 842,
+          "wer": 0.12826603325415678
+        },
+        "patient": {
+          "hits": 169,
+          "substitutions": 33,
+          "insertions": 8,
+          "deletions": 46,
+          "ref_words": 248,
+          "wer": 0.35080645161290325
+        }
+      },
+      "combined": {
+        "hits": 907,
+        "substitutions": 62,
+        "insertions": 12,
+        "deletions": 121,
+        "ref_words": 1090,
+        "wer": 0.17889908256880735
+      }
+    },
+    {
+      "cid": "day5_consultation03",
+      "speakers": {
+        "doctor": {
+          "hits": 801,
+          "substitutions": 61,
+          "insertions": 18,
+          "deletions": 48,
+          "ref_words": 910,
+          "wer": 0.13956043956043956
+        },
+        "patient": {
+          "hits": 1264,
+          "substitutions": 59,
+          "insertions": 23,
+          "deletions": 149,
+          "ref_words": 1472,
+          "wer": 0.15692934782608695
+        }
+      },
+      "combined": {
+        "hits": 2065,
+        "substitutions": 120,
+        "insertions": 41,
+        "deletions": 197,
+        "ref_words": 2382,
+        "wer": 0.15029387069689337
+      }
+    },
+    {
+      "cid": "day5_consultation04",
+      "speakers": {
+        "doctor": {
+          "hits": 663,
+          "substitutions": 48,
+          "insertions": 5,
+          "deletions": 60,
+          "ref_words": 771,
+          "wer": 0.14656290531776914
+        },
+        "patient": {
+          "hits": 381,
+          "substitutions": 49,
+          "insertions": 42,
+          "deletions": 44,
+          "ref_words": 474,
+          "wer": 0.2848101265822785
+        }
+      },
+      "combined": {
+        "hits": 1044,
+        "substitutions": 97,
+        "insertions": 47,
+        "deletions": 104,
+        "ref_words": 1245,
+        "wer": 0.19919678714859437
+      }
+    },
+    {
+      "cid": "day5_consultation05",
+      "speakers": {
+        "doctor": {
+          "hits": 529,
+          "substitutions": 34,
+          "insertions": 7,
+          "deletions": 30,
+          "ref_words": 593,
+          "wer": 0.11973018549747048
+        },
+        "patient": {
+          "hits": 255,
+          "substitutions": 25,
+          "insertions": 18,
+          "deletions": 57,
+          "ref_words": 337,
+          "wer": 0.29673590504451036
+        }
+      },
+      "combined": {
+        "hits": 784,
+        "substitutions": 59,
+        "insertions": 25,
+        "deletions": 87,
+        "ref_words": 930,
+        "wer": 0.18387096774193548
+      }
+    },
+    {
+      "cid": "day5_consultation06",
+      "speakers": {
+        "doctor": {
+          "hits": 733,
+          "substitutions": 49,
+          "insertions": 12,
+          "deletions": 49,
+          "ref_words": 831,
+          "wer": 0.13237063778580024
+        },
+        "patient": {
+          "hits": 522,
+          "substitutions": 48,
+          "insertions": 18,
+          "deletions": 120,
+          "ref_words": 690,
+          "wer": 0.26956521739130435
+        }
+      },
+      "combined": {
+        "hits": 1255,
+        "substitutions": 97,
+        "insertions": 30,
+        "deletions": 169,
+        "ref_words": 1521,
+        "wer": 0.1946088099934254
+      }
+    },
+    {
+      "cid": "day5_consultation07",
+      "speakers": {
+        "doctor": {
+          "hits": 705,
+          "substitutions": 44,
+          "insertions": 19,
+          "deletions": 54,
+          "ref_words": 803,
+          "wer": 0.14570361145703611
+        },
+        "patient": {
+          "hits": 351,
+          "substitutions": 15,
+          "insertions": 6,
+          "deletions": 72,
+          "ref_words": 438,
+          "wer": 0.21232876712328766
+        }
+      },
+      "combined": {
+        "hits": 1056,
+        "substitutions": 59,
+        "insertions": 25,
+        "deletions": 126,
+        "ref_words": 1241,
+        "wer": 0.16921837228041903
+      }
+    },
+    {
+      "cid": "day5_consultation08",
+      "speakers": {
+        "doctor": {
+          "hits": 808,
+          "substitutions": 33,
+          "insertions": 4,
+          "deletions": 47,
+          "ref_words": 888,
+          "wer": 0.0945945945945946
+        },
+        "patient": {
+          "hits": 323,
+          "substitutions": 31,
+          "insertions": 13,
+          "deletions": 53,
+          "ref_words": 407,
+          "wer": 0.23832923832923833
+        }
+      },
+      "combined": {
+        "hits": 1131,
+        "substitutions": 64,
+        "insertions": 17,
+        "deletions": 100,
+        "ref_words": 1295,
+        "wer": 0.13976833976833977
+      }
+    },
+    {
+      "cid": "day5_consultation09",
+      "speakers": {
+        "doctor": {
+          "hits": 580,
+          "substitutions": 27,
+          "insertions": 3,
+          "deletions": 39,
+          "ref_words": 646,
+          "wer": 0.10681114551083591
+        },
+        "patient": {
+          "hits": 585,
+          "substitutions": 52,
+          "insertions": 16,
+          "deletions": 90,
+          "ref_words": 727,
+          "wer": 0.2173314993122421
+        }
+      },
+      "combined": {
+        "hits": 1165,
+        "substitutions": 79,
+        "insertions": 19,
+        "deletions": 129,
+        "ref_words": 1373,
+        "wer": 0.16533139111434814
+      }
+    },
+    {
+      "cid": "day5_consultation10",
+      "speakers": {
+        "doctor": {
+          "hits": 763,
+          "substitutions": 33,
+          "insertions": 7,
+          "deletions": 56,
+          "ref_words": 852,
+          "wer": 0.11267605633802817
+        },
+        "patient": {
+          "hits": 571,
+          "substitutions": 72,
+          "insertions": 18,
+          "deletions": 68,
+          "ref_words": 711,
+          "wer": 0.2222222222222222
+        }
+      },
+      "combined": {
+        "hits": 1334,
+        "substitutions": 105,
+        "insertions": 25,
+        "deletions": 124,
+        "ref_words": 1563,
+        "wer": 0.16250799744081892
+      }
+    },
+    {
+      "cid": "day5_consultation11",
+      "speakers": {
+        "doctor": {
+          "hits": 689,
+          "substitutions": 30,
+          "insertions": 12,
+          "deletions": 61,
+          "ref_words": 780,
+          "wer": 0.13205128205128205
+        },
+        "patient": {
+          "hits": 987,
+          "substitutions": 45,
+          "insertions": 24,
+          "deletions": 170,
+          "ref_words": 1202,
+          "wer": 0.19883527454242927
+        }
+      },
+      "combined": {
+        "hits": 1676,
+        "substitutions": 75,
+        "insertions": 36,
+        "deletions": 231,
+        "ref_words": 1982,
+        "wer": 0.17255297679112008
+      }
+    },
+    {
+      "cid": "day5_consultation12",
+      "speakers": {
+        "doctor": {
+          "hits": 507,
+          "substitutions": 23,
+          "insertions": 11,
+          "deletions": 36,
+          "ref_words": 566,
+          "wer": 0.12367491166077739
+        },
+        "patient": {
+          "hits": 194,
+          "substitutions": 7,
+          "insertions": 10,
+          "deletions": 29,
+          "ref_words": 230,
+          "wer": 0.2
+        }
+      },
+      "combined": {
+        "hits": 701,
+        "substitutions": 30,
+        "insertions": 21,
+        "deletions": 65,
+        "ref_words": 796,
+        "wer": 0.1457286432160804
+      }
+    }
+  ]
+}

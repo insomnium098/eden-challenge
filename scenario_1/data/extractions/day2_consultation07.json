@@ -1,0 +1,56 @@
+{
+  "cid": "day2_consultation07",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:15:15.596887+00:00",
+  "note": {
+    "presenting_complaint": "Chest pressure/discomfort with radiation to left arm and shoulder, ongoing at time of consultation",
+    "history_of_presenting_complaint": "66M presenting via remote consultation with ~2hr history of central, diffuse chest pressure described as 'someone sitting on my chest'. Onset during light gardening (kneeling, not strenuous exertion). Radiates to left arm and left shoulder. Symptoms remain present throughout consultation. No prior similar episodes. Generally sedentary lifestyle.",
+    "associated_symptoms": [
+      "Nausea \u2014 no vomiting",
+      "Diaphoresis",
+      "Shortness of breath",
+      "Left arm pain",
+      "Left shoulder pain",
+      "Palpitations / tachycardia (patient attributes to anxiety about situation)"
+    ],
+    "past_medical_history": [
+      "Hypertension",
+      "Overweight",
+      "Cholesterol not previously checked",
+      "No diabetes"
+    ],
+    "medications": [],
+    "allergies": [
+      "Aspirin \u2014 mild allergic reaction (swelling, not anaphylactic / not life-threatening); patient has occasionally taken it despite allergy"
+    ],
+    "family_history": [
+      "Father died of MI aged approximately 60",
+      "Mother had cardiac problems"
+    ],
+    "social_history": {
+      "smoking": "10 cigarettes/day for approximately 15 years",
+      "alcohol": "Approximately 7\u20138 pints per week",
+      "occupation": "Restaurant owner (sushi restaurant)",
+      "living_situation": "Lives alone; no one else in the house at time of consultation",
+      "other": [
+        "Overweight (self-reported)",
+        "Generally physically inactive"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Suspected acute coronary syndrome / MI \u2014 to be excluded as number one priority"
+    ],
+    "management_plan": [
+      "999 called and ambulance dispatched during consultation",
+      "Patient advised to open front door to allow emergency access",
+      "Doctor remaining on line with patient until ambulance crew arrive",
+      "Paramedics to perform ECG on arrival and determine destination hospital",
+      "Aspirin allergy (mild) to be clearly communicated to ambulance crew and receiving hospital \u2014 team to weigh up risks/benefits of aspirin use despite allergy",
+      "Handover to ambulance crew planned"
+    ],
+    "safety_netting": "Ambulance en route; Dr Meza staying on line until crew arrive and will hand over directly to paramedics on arrival.",
+    "narrative_note": "66M Tim Gowers (DOB 08/08/1958). Remote consult. HPC: ~2hr hx central diffuse chest pressure ('someone sitting on chest'), onset during light gardening. Radiates to L arm and L shoulder. Symptoms ongoing at time of consult. First episode. Assoc: nausea (no vomiting), diaphoresis, SOB, palpitations (patient attributes to anxiety). PMH: hypertension. No DM. Cholesterol never checked. DH: nil documented. Allergy: aspirin \u2014 mild allergic reaction (not anaphylactic); informed to flag to hospital. FHx: father died MI ~age 60; mother cardiac hx. SH: smoker 10/day x15yrs; ETOH ~7-8 pints/week; overweight; sedentary; lives alone; restaurant owner. O/E: nil (remote). Impression: suspected ACS/MI until proven otherwise. Plan: 999 called intra-consult, ambulance en route. Pt advised to open front door. Dr on line until crew arrive. ECG by paramedics on arrival. Aspirin allergy to be communicated to receiving team. Handover to crew planned."
+  }
+}

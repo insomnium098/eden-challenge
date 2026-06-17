@@ -1,0 +1,89 @@
+Doctor: Hi there, good morning, or good afternoon, sorry. Hi, good afternoon. Hi, this is Dr. Dean
+Patient: Hello there. Good afternoon. This is Jack.
+Doctor: Mirza from GP at HUD. Hi, so before we start your appointment, could I please
+Patient: Hi there.
+Doctor: confirm your full name and date of birth?
+Patient: Yes, my name is Jack Armani.
+Patient: And my date of birth is 12 August 1958.
+Doctor: That's great, thank you.
+Doctor: That's great, thank you for that. Are you in a private place where you're okay to
+Doctor: speak at the moment? Okay, so how can I help you today?
+Patient: Yes, I am.
+Patient: I am. So I woke up this morning and
+Patient: Hello.
+Doctor: Yeah, I'm still here.
+Patient: So I'm a bit worried because I woke up this morning about an hour ago and I couldn't move my left arm anymore.
+Doctor: Okay, and how is your arm right now?
+Patient: Well, like, I feel no pain, but just can't move it.
+Doctor: So you still can't move, and what time did you wake up? You said it was an hour,
+Doctor: are you sure about that? Okay, now can I just double-check, has this ever happened
+Patient: Yes.
+Doctor: before? Okay, and did you sleep anything in an awkward position or in a different
+Patient: No, no, it's really the first time.
+Doctor: bed or anything like that last night? Okay, and is there any discolouration in
+Patient: No, everything as usual.
+Doctor: your hand? Does your hand feel cold?
+Patient: No.
+Patient: No, really, the arm feels fine apart from me not being able to move it.
+Doctor: Okay, and on your left side, have you had any symptoms in your left leg at all?
+Patient: No, but I feel a bit of tingling on the left side of my face.
+Doctor: Right, okay, and how long has that tingling been there for?
+Patient: Since I woke up, since I started to feel the thing that since the arm really stopped moving. So an hour ago.
+Doctor: Okay, now I can't see you, it's a telephone appointment, but have you
+Doctor: noticed any kind of asymmetry in your face or did your face expression look
+Doctor: different on one side compared to the other, or anything different at all?
+Patient: No, not really.
+Patient: Just having like a bit of issues like I was trying to drink earlier and I dribbled a bit and and tingling on the left side.
+Doctor: Okay, so you have some difficulty swallowing, is that right?
+Patient: Yeah.
+Doctor: Any problems with your speech, is your speech different to how it sounds normally?
+Patient: Yeah, it feels a bit hard. It's more complicated. Maybe I'll be more slow. I need to think more about it.
+Doctor: Okay, is anyone at home with you? Okay, well I'm concerned that some of the symptoms you've
+Patient: No.
+Patient: This is something I should be worried about.
+Doctor: got may be symptoms of a stroke. Okay, so that's something that can be dealt with,
+Patient: Wow.
+Doctor: but it needs to be dealt with as an emergency in the hospital. I'm happy to
+Patient: Okay.
+Patient: Should I call it? Would you be able to call the ambulance for me?
+Doctor: do that. What we need to do is to make sure that they've got access to you when
+Doctor: you come, so maybe you could leave the front door unlocked to sit in the
+Patient: Okay.
+Patient: Okay. Okay. Thank you.
+Doctor: waiting for that, I'm just going to ask you a few more questions, is that okay?
+Doctor: Okay, do you have any other illnesses at all?
+Patient: Sure.
+Patient: I have type two diabetes and high blood pressure.
+Doctor: Okay, and are you on any medication for that?
+Patient: I'm taking melt form in low certain and I'm low the pain.
+Doctor: Okay, do you have any allergies to any medication? Okay, are there any illnesses
+Patient: Only penicillin, I believe.
+Doctor: in your family at all? Okay, anyone else? And are you normally living alone? Okay,
+Patient: My dad has got heart disease.
+Patient: But I don't know more detail.
+Patient: Not really.
+Patient: Yes.
+Doctor: smoke at all? Okay, how much alcohol do you drink? So what drinks are we talking about?
+Patient: I used to.
+Patient: I will have a few drinks over the weekend. Maybe a couple more during the week.
+Patient: Beers like pints.
+Doctor: Okay, all right, how are you feeling now? Have you got the symptoms right now still?
+Patient: Yes, yes. The arm so can't move. And I think the speech is getting a bit harder.
+Patient: Yeah.
+Doctor: Okay, all right, so the ambulance is on its way, all right, and what they're going to do
+Doctor: is they'll probably take you down to the local hospital A&E and they will ring through for the
+Doctor: stroke doctor to assess you to see whether they can give you any kind of treatment for that,
+Patient: Okay.
+Doctor: okay? So don't worry, they're on their way and what I'm going to do is I'm going to stay on
+Patient: Okay.
+Doctor: the line until they reach there just to make sure that you're okay. Not at the moment,
+Patient: Okay. Is there anything I should be doing now?
+Doctor: not at the moment, just make sure that the front door's open, sit in the hallway by the front door
+Doctor: so that they've got access if need be, if for any reason you can't open the front door, okay?
+Patient: Okay.
+Doctor: All right then, so I'm just going to stay on the line and we'll wait until the ambulance comes.
+Patient: Okay.
+Patient: I'm going to go to the door.
+Doctor: Okay then, all right, thank you.
+Patient: Thank you.
+Patient: Bye.

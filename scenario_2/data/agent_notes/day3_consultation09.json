@@ -1,0 +1,64 @@
+{
+  "consultation_id": "day3_consultation09",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Mary Smith \u2014 DOB 16/08/1976. Setting: Remote/video consultation (Babylon).\n\nPresenting complaint: Numbness of left arm + tingling in left fingertips. (Initial typed complaint of jaw pain \u2014 incidental, not main concern.)\n\nHistory of presenting complaint:\n- Numbness/tingling left arm ~2 weeks, progressively worsening. Onset coincided with starting boxing class a few weeks ago.\n- Distribution: elbow down to hand; intermittent shoulder pain on movement (boxing). At rest \u2014 persistent numbness + tingling.\n- Tingling/numbness in 2nd, 3rd and 4th fingers, palmar (volar) aspect.\n- Mild weakness left hand \u2014 difficulty playing piano/getting notes; can still grasp a glass. Patient clear weakness is NOT due to pain (no pain, just numb).\n- Self-management: massage and warm baths \u2014 no improvement. Ibuprofen for sore muscles/knuckles (right hand, boxing).\n- No neck pain. Walking normal. No leg weakness.\n\nOther relevant history:\n- ~1 month ago: heavy alcohol intake at work event, followed by flu-like illness ~2 weeks, off at home.\n- A few weeks ago: transient loss of left eye peripheral vision lasting ~20 min, resolved spontaneously after sleep.\n- Occasional headaches, attributed to tiredness/overwork; fatigue (notably this morning).\n- No glasses/contact lenses. No seizures/fits. No vomiting.\n\nPast medical history: States generally healthy, no known medical problems. Exercises regularly. (EHR: no prior conditions recorded.)\n\nDrug history: Ibuprofen as required, Vitamin D, melatonin as required. Iron tablets advised by GP but not currently taking (cost/forgetfulness). (Consistent with EHR medication list.)\n\nAllergies: None recorded in EHR. (Not explicitly asked during consultation.)\n\nFamily history: Father \u2014 hypothyroidism/autoimmune disease. Mother \u2014 type 2 diabetes, hypertension, hypercholesterolaemia. No neurological conditions reported.\n\nImpression: Transient monocular visual loss + left arm numbness/tingling + mild weakness, with antecedent viral illness. Constellation raises concern for a demyelinating/central neurological cause (?multiple sclerosis) rather than a peripheral boxing injury alone.\n\nPlan:\n- Urgent neurology referral; likely MRI brain/neuroimaging.\n- No new medications started today; corticosteroids only considered after firm diagnosis (acute relapse).\n- Safety net: attend accident and emergency if progressive weakness/spread to legs, new headaches, vomiting, fits, or worsening visual symptoms.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "1/12",
+      "standard": "1 month"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "dx",
+      "standard": "diagnosis"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    },
+    {
+      "term": "palmar",
+      "standard": "palmar (volar)"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note was built from the transcript and standardized terminology. The patient record confirmed the medication list, recent boxing, and family history; with no allergies recorded and no new drug prescribed (steroids deferred until firm diagnosis), no safety flags were identified.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

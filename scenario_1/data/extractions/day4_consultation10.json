@@ -1,0 +1,51 @@
+{
+  "cid": "day4_consultation10",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:29:07.600454+00:00",
+  "note": {
+    "presenting_complaint": "Lower tummy ache with nausea and fever for 2 days",
+    "history_of_presenting_complaint": "29F (DOB 23/07/1995) presenting with 2/7 hx of constant dull ache below the umbilicus, associated nausea (no vomiting), and pyrexia with hot/sweaty feeling. Onset gradual. Constipation ~1/52 ago, now resolved, BOs regular last few days. Increased urinary frequency over past week \u2014 no dysuria, no urgency, no offensive smell. Noticed pink-tinged urine/possible spotting over last couple of days; thinks may be related to period being due. LMP ~3-4/52 ago. Sexually active with one male partner (boyfriend); on contraceptive implant (Implanon). No vaginal discharge. Not lightheaded. Does not think she is pregnant but cannot be certain.",
+    "associated_symptoms": [
+      "Nausea \u2014 no vomiting",
+      "Pyrexia \u2014 hot and sweaty",
+      "Increased urinary frequency \u2014 no dysuria, no urgency, no offensive smell",
+      "Pink-tinged urine / possible intermenstrual spotting",
+      "Constipation ~1/52 ago \u2014 now resolved, BOs regular",
+      "No vaginal discharge",
+      "No lightheadedness / presyncope"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Contraceptive implant (Implanon/etonogestrel)"
+    ],
+    "allergies": [
+      "Amoxicillin"
+    ],
+    "family_history": [
+      "Brother \u2014 type 1 diabetes mellitus"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "Lives with boyfriend",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Pelvic inflammatory disease (PID)",
+      "Urinary tract infection",
+      "Ectopic pregnancy \u2014 to exclude",
+      "Resolving constipation"
+    ],
+    "management_plan": [
+      "Urgent face-to-face GP review for physical examination",
+      "Pregnancy test to exclude ectopic pregnancy",
+      "Urine dipstick \u00b1 further investigations as indicated",
+      "Further investigations / swabs as appropriate at face-to-face review"
+    ],
+    "safety_netting": "Advised: if symptoms worsen, develops lightheadedness, presyncope, or any other concerning features before being seen face-to-face, to seek more urgent medical attention promptly.",
+    "narrative_note": "29F (Lizzie Irvine, 23/07/1995). HPC: 2/7 constant dull lower abdominal ache (below umbilicus), nausea (no vomiting), pyrexia \u2014 hot/sweaty. Increased urinary frequency ~1/52; no dysuria, no urgency, no offensive smell. Pink-tinged urine / possible spotting last couple of days \u2014 period due soon, LMP ~3-4/52 ago. Constipation ~1/52 ago, now resolved. No vaginal discharge. Not lightheaded. Sexually active, one partner, on Implanon. // PMH: Nil. DH: Implanon. Allergies: amoxicillin. FH: Brother T1DM. SH: non-smoker, lives with boyfriend. // Imp: DDx \u2014 PID, UTI, ectopic pregnancy (to exclude), resolving constipation. // Plan: urgent F2F GP for examination, pregnancy test, urine dip \u00b1 bloods/swabs. Safety-netted re worsening sx / lightheadedness \u2192 seek urgent care."
+  }
+}

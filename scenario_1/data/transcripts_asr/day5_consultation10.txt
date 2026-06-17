@@ -1,0 +1,163 @@
+Doctor: Hi there, it's Dr. Smith from Babylon.
+Doctor: Can you confirm your name, date of birth and your home address please?
+Patient: It's Thursday, 12th of March, 2016, and that's the situation.
+Doctor: I can't hear you at the moment actually, could you turn up the volume?
+Patient: Can you give me a sign up?
+Doctor: That's better, thank you.
+Patient: Okay, sorry about that.
+Doctor: Are you in a private place so you can have a consultation?
+Patient: Yes.
+Doctor: What can I do for you today?
+Patient: I've been having this blinding headache for a few days and it's like really bothering me and I find it very hard to focus or like I can't even go to work.
+Doctor: Okay, and any headaches in the past before this?
+Patient: Not really, just on and off. I recently had one for like two days, but it just went away with ibuprofen, so nothing like for longer than two days.
+Doctor: No.
+Doctor: So how did this start?
+Patient: It just started all of a sudden. I woke up one morning with a headache and that was three days ago and I just keep having it. It doesn't really go away without ibuprofen either. I try that, but it just, it gets a little bit better, but it doesn't go away.
+Doctor: Okay, and whereabouts in your head is the pain?
+Patient: It's kind of all over, but I feel like over my right eye it's a bit stronger.
+Doctor: Okay, any problems with your vision or any problems tolerating the light?
+Patient: Lights definitely make me more sensitive, like I don't really like strong lights and yeah, vision I think I get is shooting lights sometimes. I'm not sure how to explain it, just a bit of a weird kind of vision.
+Doctor: Okay, and any nausea or vomiting?
+Patient: No, I'm feeling a bit sick, but no, I'm vomiting.
+Doctor: Any tingling or numbness or weakness anywhere?
+Patient: No.
+Doctor: Any change in your smell or taste?
+Patient: No, not at all.
+Doctor: And in the past, when you've had headaches, what have they been like?
+Patient: I would say quite normal headaches, just a bit of a pressure in between my eyes, but nothing major.
+Doctor: Okay.
+Doctor: Okay, and with this, has it been there all the time or is it coming and going?
+Patient: Kind of all the time, so when I take ibuprofen it gets a bit better, so it's a bit like less, it bothers me less, but then I still have it, it's still there.
+Doctor: And what would you say the severity is?
+Doctor: If 10 is the worst pain you've ever had and 0 is nothing, what would you say the pain is like?
+Doctor: Nothing.
+Patient: I guess it's mostly eight and then it kind of comes down to maybe a five.
+Doctor: Okay, and what about at night time, are you able to fall asleep?
+Patient: Yeah, I'm sleeping well.
+Doctor: Is it waking you up in the night time?
+Patient: No, no, no, but I can wake up with it in the morning.
+Doctor: Okay, any worse when you change position or bend over or cough or anything like that?
+Patient: Sometimes when I stand up quickly I get a bit of a stabbing pain, or if I turn my head, I kind of feel like something is moving inside.
+Doctor: No.
+Doctor: Okay, and have you had any eye checks recently?
+Patient: Yeah, I actually had one recently and nothing changed my vision.
+Doctor: Okay, and have you had any cold symptoms, sore throat, sore ears or pain over the sinuses?
+Patient: No, not at all.
+Doctor: Any cough or phlegm?
+Doctor: Okay, any nosebleeds or coughing up any blood or anything?
+Patient: No.
+Doctor: And just recently, have you been well or have you had any general problems?
+Doctor: Any change in your weight or tiredness, lack of energy, anything like that?
+Patient: No change of weight, maybe lack of energy, but it might be because I'm just having this headache, so I find it quite difficult to go through my daily activities when you have this constant headache.
+Doctor: Okay.
+Doctor: Have you been at work recently?
+Patient: I work from home, but I couldn't really manage to do it all the time, so sometimes I just do the day off.
+Doctor: So, you've been, you've had a headache for three days, how many days have you missed off work?
+Patient: So I work from home all these three days, and the first day I worked from home and then the second day I just took the whole day off, and today I just tried to work from home the first half of the day, but I just stopped in the morning because I couldn't focus.
+Doctor: Okay.
+Doctor: Okay, and any other medical problems in the past?
+Patient: I think I only had abdominal pain when I was younger, but no cause was found and that went away, but that's the only thing I know.
+Doctor: Okay.
+Doctor: Okay, have you been abroad recently at all?
+Patient: No.
+Doctor: Do you take any medications?
+Patient: Just the build.
+Doctor: Which one?
+Doctor: And when did you start that?
+Patient: About a year ago.
+Doctor: Any side effects with that?
+Patient: No, I don't think so.
+Doctor: Have you noticed any increased frequency of headaches since you started that?
+Patient: No, because this headache is just very recent, it's been three years ago, but nothing really changes.
+Doctor: Okay, and when you've had, when you described your headaches in the past,
+Doctor: you said they were just general, did you have any visual symptoms, flashlights, nausea, vomiting with them?
+Patient: No.
+Patient: No, no.
+Patient: No, nothing, none of those.
+Doctor: And have you had your blood pressure checked recently with your pill?
+Patient: Yeah, I had a check in the pharmacy when I got the pill and they said it was normal.
+Doctor: And when was that?
+Patient: About a year ago.
+Doctor: Okay.
+Doctor: And any allergies to anything?
+Patient: No.
+Doctor: And who do you live with at home?
+Patient: Sorry?
+Patient: Just by myself.
+Doctor: Okay.
+Doctor: And do you smoke?
+Patient: No.
+Doctor: Do you drink any alcohol regularly?
+Patient: Yeah.
+Doctor: How much in a normal week do you think?
+Patient: Probably like three beers once a week.
+Doctor: Okay.
+Doctor: And do you take any other drugs at all?
+Patient: No, apart from the epidural and the headache, sometimes the headache gets really bad.
+Doctor: Okay.
+Doctor: So, I mean, it's obviously the first time you've had such a bad headache,
+Patient: Nothing else.
+Doctor: and you said you'd had some altered light in front of your eyes as well.
+Patient: Yeah.
+Doctor: But you haven't had a high temperature, have you checked your temperature?
+Patient: No, I didn't.
+Patient: I don't really feel feverish or anything.
+Doctor: Okay.
+Doctor: I mean, it could possibly be a migraine-type headache,
+Patient: No.
+Doctor: but in fact, it's still ongoing for three days.
+Doctor: We probably should book you into an appointment to get an examination.
+Doctor: Obviously, if it settles in the meantime, then we can cancel that,
+Doctor: but we should do a neurological examination, look at the back of your eyes as well.
+Patient: Okay.
+Doctor: In terms of medication, I can prescribe you something similar to ibuprofen,
+Doctor: but a bit stronger, which you can take instead of ibuprofen,
+Doctor: and you can also take paracetamol at the same time.
+Patient: Okay.
+Doctor: So, if you're happy to book an appointment with the support line
+Patient: Okay.
+Doctor: for us to do a full examination,
+Doctor: and start the medication which I've prescribed you, take it with food.
+Doctor: You said that when you go to bed, your headache's okay,
+Doctor: and not waking you up in the nighttime.
+Patient: Yeah, it's not, but you mentioned migraine and that reminded me that my mum suffers from,
+Patient: like she has migraines.
+Doctor: Okay.
+Doctor: Any other family history of medical problems?
+Patient: No, I think that's it, but I know that my mum, like, she has quite bad migraine.
+Patient: She's like, has vomiting and everything.
+Doctor: Okay, that's fine.
+Doctor: I mean, if in the meantime, before your appointment,
+Patient: Yeah.
+Doctor: your headache is getting unbearable, getting worse or changing,
+Doctor: then if it's that bad, then you should go to A&E and have an examination.
+Patient: Okay.
+Doctor: Otherwise, you can call us for further advice on that.
+Patient: Okay.
+Doctor: And when you have an examination with us, we'll check your blood pressure as well,
+Doctor: just to make sure your pill is still appropriate for you,
+Patient: Okay.
+Doctor: because sometimes if we do think it's a migraine,
+Patient: Okay.
+Doctor: then you would have to change your pill,
+Doctor: if you've had these flashing lights and things like that.
+Patient: Is there anything in the pill that can close it, or is it?
+Patient: No.
+Doctor: Well, so that pill, if you were having regular migraines
+Doctor: with flashing lights or other symptoms,
+Doctor: it wouldn't be suitable to stay on that pill, particularly.
+Doctor: You'd have to change it to something else.
+Patient: All right.
+Doctor: But you can carry on with that for the moment.
+Patient: Okay.
+Doctor: Have you got any other questions?
+Patient: So, will you, like, send me a referral to a specialist, or do I have to go to the board to get an appointment?
+Doctor: Yeah, if you book an appointment with the support team,
+Doctor: then we can do a full examination then.
+Patient: Okay.
+Patient: Perfect.
+Doctor: All right then, take care.
+Patient: Thank you very much.
+Doctor: Bye.
+Patient: Bye.

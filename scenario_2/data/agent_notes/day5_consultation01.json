@@ -1,0 +1,322 @@
+{
+  "consultation_id": "day5_consultation01",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Pt: Gemma Smith \u2014 DOB 20/04/1990 | Female | Lives with flatmates\n(3-point ID confirmed; in private place for confidential consultation)\n\nBackground (from record): No prior headache history. Regular med: Microgynon (COC, started ~6 yrs ago, no side effects). FH: mother \u2014 hypertension + migraines.\n\nPC: Headache x1/7\n\nHPC:\n- Onset yesterday morning on waking; throbbing, left-sided, intense\n- Comes and goes \u2014 fades but still there a little; today still pretty bad, still throbbing\n- Photophobia/light sensitive \u2014 worse in lit room / sunlight; staying at home, avoiding going out\n- Better lying down; no positional change (not worse on lying flat/bending forward)\n- No worse on cough or sneeze\n- No visual change/disturbance, no abnormal smell or taste, no aura\n- No nausea, no vomiting; eating & drinking OK\n- No cold/coryza symptoms, no runny nose, no ear pain; felt OK day before\n- No skin changes/rash; no fever (temp not checked \u2014 no thermometer at home)\n- No weakness, tingling or numbness in arms/legs\n- Period ~1 week ago; not cyclical/menstrual-related\n- Does not normally get headaches \u2014 new symptom\n- Cannot identify trigger; some stress at work recently\n- Taking painkillers (paracetamol) so far\n\nPMH: No significant medical problems; no hospital admissions\n\nDH/Allergies:\n- Microgynon (contraception), ~6 yrs, no side effects; no other medications\n- Allergic to aspirin \u2014 feels really sick with it\n- Has taken NSAIDs (ibuprofen) in past; none in last few days\n- Tried paracetamol for this episode\n\nFH: Mother \u2014 hypertension and migraines\n\nSH: Lives with flatmates/friends. Alcohol \u2014 few drinks at weekends. Non-smoker. No recreational drugs.\n\nObs/BP: No recent BP check (last ~6 months ago, for repeat prescription, reportedly always fine)\n\nImpression: New-onset left-sided throbbing headache with photophobia \u2014 features consistent with ?migraine (strong FH). No red flags elicited.\n\nPlan:\n1. NSAID + paracetamol regularly (\u26a0 confirm NSAID tolerance given aspirin allergy)\n2. Maintain good hydration\n3. Arrange BP check (not done recently)\n4. Obtain thermometer; monitor temperature\n5. Safety-net: seek urgent review if not settling, worsening, high temperature, rash, or any new/changed neurological symptoms\n6. Follow-up for longer-term management if headaches become persistent/recurrent, menstrual-related, or with identifiable triggers",
+  "critical_coverage": [
+    {
+      "item": "Headache",
+      "covered": true,
+      "evidence": "PC: Headache x1/7"
+    },
+    {
+      "item": "*1 day",
+      "covered": true,
+      "evidence": "Headache x1/7"
+    },
+    {
+      "item": "*yesterday morning",
+      "covered": true,
+      "evidence": "Onset yesterday morning on waking"
+    },
+    {
+      "item": "*on waking up",
+      "covered": true,
+      "evidence": "Onset yesterday morning on waking"
+    },
+    {
+      "item": "*throbbing",
+      "covered": true,
+      "evidence": "throbbing, left-sided, intense"
+    },
+    {
+      "item": "*left side",
+      "covered": true,
+      "evidence": "throbbing, left-sided"
+    },
+    {
+      "item": "*intense",
+      "covered": true,
+      "evidence": "throbbing, left-sided, intense"
+    },
+    {
+      "item": "*comes and goes",
+      "covered": true,
+      "evidence": "Comes and goes \u2014 fades but still there a little"
+    },
+    {
+      "item": "*light sensitive",
+      "covered": true,
+      "evidence": "Photophobia/light sensitive \u2014 worse in lit room / sunlight"
+    },
+    {
+      "item": "*quite painful",
+      "covered": true,
+      "evidence": "intense"
+    },
+    {
+      "item": "*fades",
+      "covered": true,
+      "evidence": "fades but still there a little"
+    },
+    {
+      "item": "**but still there a little bit",
+      "covered": true,
+      "evidence": "fades but still there a little"
+    },
+    {
+      "item": "No other symptoms",
+      "covered": true,
+      "evidence": "No visual change/disturbance, no abnormal smell or taste, no aura"
+    },
+    {
+      "item": "*no change to eyesight",
+      "covered": true,
+      "evidence": "No visual change/disturbance"
+    },
+    {
+      "item": "*no change to smell",
+      "covered": true,
+      "evidence": "no abnormal smell or taste"
+    },
+    {
+      "item": "**or taste",
+      "covered": true,
+      "evidence": "no abnormal smell or taste"
+    },
+    {
+      "item": "*no Nausea",
+      "covered": true,
+      "evidence": "No nausea, no vomiting"
+    },
+    {
+      "item": "*no vomiting",
+      "covered": true,
+      "evidence": "No nausea, no vomiting"
+    },
+    {
+      "item": "E+D ok",
+      "covered": true,
+      "evidence": "eating & drinking OK"
+    },
+    {
+      "item": "Do not normally get headaches",
+      "covered": true,
+      "evidence": "Does not normally get headaches \u2014 new symptom"
+    },
+    {
+      "item": "Had period",
+      "covered": true,
+      "evidence": "Period ~1 week ago; not cyclical/menstrual-related"
+    },
+    {
+      "item": "*no cold symptoms",
+      "covered": true,
+      "evidence": "No cold/coryza symptoms"
+    },
+    {
+      "item": "*no runny nose",
+      "covered": true,
+      "evidence": "no runny nose"
+    },
+    {
+      "item": "*no ear pain",
+      "covered": true,
+      "evidence": "no ear pain"
+    },
+    {
+      "item": "Today it is still pretty bad",
+      "covered": true,
+      "evidence": "today still pretty bad, still throbbing"
+    },
+    {
+      "item": "*throbbing",
+      "covered": true,
+      "evidence": "today still pretty bad, still throbbing"
+    },
+    {
+      "item": "No change to skin",
+      "covered": true,
+      "evidence": "No skin changes/rash"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "no fever (temp not checked \u2014 no thermometer at home)"
+    },
+    {
+      "item": "No weakness",
+      "covered": true,
+      "evidence": "No weakness, tingling or numbness in arms/legs"
+    },
+    {
+      "item": "No tingling",
+      "covered": true,
+      "evidence": "No weakness, tingling or numbness in arms/legs"
+    },
+    {
+      "item": "*or numbness",
+      "covered": true,
+      "evidence": "No weakness, tingling or numbness in arms/legs"
+    },
+    {
+      "item": "Taking pain killers",
+      "covered": true,
+      "evidence": "Taking painkillers (paracetamol) so far"
+    },
+    {
+      "item": "It is worse in light room",
+      "covered": true,
+      "evidence": "worse in lit room / sunlight"
+    },
+    {
+      "item": "*or in sunlight",
+      "covered": true,
+      "evidence": "worse in lit room / sunlight"
+    },
+    {
+      "item": "*is mainly lying down",
+      "covered": true,
+      "evidence": "Better lying down"
+    },
+    {
+      "item": "No problems with cough",
+      "covered": true,
+      "evidence": "No worse on cough or sneeze"
+    },
+    {
+      "item": "*or sneeze",
+      "covered": true,
+      "evidence": "No worse on cough or sneeze"
+    },
+    {
+      "item": "No significant medical problems",
+      "covered": true,
+      "evidence": "PMH: No significant medical problems"
+    },
+    {
+      "item": "On contraception",
+      "covered": true,
+      "evidence": "Microgynon (contraception), ~6 yrs"
+    },
+    {
+      "item": "*microgynon",
+      "covered": true,
+      "evidence": "Microgynon (contraception)"
+    },
+    {
+      "item": "**started 6 years ago",
+      "covered": true,
+      "evidence": "Microgynon (COC, started ~6 yrs ago"
+    },
+    {
+      "item": "No other medcations",
+      "covered": true,
+      "evidence": "no other medications"
+    },
+    {
+      "item": "Patients mother has hypertension",
+      "covered": true,
+      "evidence": "FH: Mother \u2014 hypertension and migraines"
+    },
+    {
+      "item": "* and migraines",
+      "covered": true,
+      "evidence": "FH: Mother \u2014 hypertension and migraines"
+    },
+    {
+      "item": "No BP check recently",
+      "covered": true,
+      "evidence": "No recent BP check"
+    },
+    {
+      "item": "*last 6 months ago",
+      "covered": true,
+      "evidence": "last ~6 months ago, for repeat prescription"
+    },
+    {
+      "item": "Drinks Alcohol",
+      "covered": true,
+      "evidence": "Alcohol \u2014 few drinks at weekends"
+    },
+    {
+      "item": "Non smoker",
+      "covered": true,
+      "evidence": "Non-smoker"
+    },
+    {
+      "item": "No drugs",
+      "covered": true,
+      "evidence": "No recreational drugs"
+    },
+    {
+      "item": "taken paracetamol for this",
+      "covered": true,
+      "evidence": "Tried paracetamol for this episode"
+    },
+    {
+      "item": "allergic to aspirin",
+      "covered": true,
+      "evidence": "Allergic to aspirin \u2014 feels really sick with it"
+    },
+    {
+      "item": "*feels sick with it",
+      "covered": true,
+      "evidence": "Allergic to aspirin \u2014 feels really sick with it"
+    },
+    {
+      "item": "Previously took nsaids",
+      "covered": true,
+      "evidence": "Has taken NSAIDs (ibuprofen) in past; none in last few days"
+    },
+    {
+      "item": "*stress at work",
+      "covered": true,
+      "evidence": "some stress at work recently"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Plan is NSAID + paracetamol but patient reports aspirin allergy ('feels really sick'). Reaction sounds like intolerance/nausea rather than true hypersensitivity, and she has tolerated ibuprofen previously \u2014 confirm NSAID (ibuprofen/naproxen) tolerance and document distinction before advising NSAIDs.",
+    "Microgynon (combined oral contraceptive) + new-onset migraine: no aura reported currently so COC appropriate now, but if migraine WITH AURA develops the COC is contraindicated (stroke risk) \u2014 counsel patient and re-assess."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "N&V",
+      "standard": "nausea and vomiting"
+    },
+    {
+      "term": "hx",
+      "standard": "history"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "6/12",
+      "standard": "6 months"
+    },
+    {
+      "term": "coryza",
+      "standard": "cold symptoms"
+    }
+  ],
+  "summary": "Checklist was available and all 54 critical items are transcript-supported and covered in the note; no genuine gaps. Patient record confirmed Microgynon as the regular contraceptive and corroborated FH/SH; cross-referencing the NSAID+paracetamol plan against the reported aspirin allergy and the COC-vs-new-onset-migraine interaction raised two safety flags to confirm before proceeding.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

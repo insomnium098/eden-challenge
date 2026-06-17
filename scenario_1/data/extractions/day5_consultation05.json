@@ -1,0 +1,53 @@
+{
+  "cid": "day5_consultation05",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:32:06.157584+00:00",
+  "note": {
+    "presenting_complaint": "Lower tummy pain and feeling hot and sweaty for 2 days",
+    "history_of_presenting_complaint": "2/7 history of central lower abdominal pain. Associated sensation of feeling hot and sweaty. Temperature measured ~1 hour prior to consultation, reportedly normal (~37\u00b0C). Slight pink discolouration noted in urine (haematuria). Increased urinary frequency, attributed in part to increased fluid intake. Reports increased thirst. Constipated for ~1 week prior to consultation but bowel now opened normally (~2 hours ago). No dysuria. No back pain. No vaginal discharge. No recent travel abroad.",
+    "associated_symptoms": [
+      "Mild nausea",
+      "No vomiting",
+      "Haematuria \u2014 slight pink discolouration of urine",
+      "Increased urinary frequency",
+      "Polydipsia / increased thirst",
+      "Hot and sweaty",
+      "Constipation over past week, now resolved",
+      "No dysuria",
+      "No back pain",
+      "No vaginal discharge",
+      "No intermenstrual or post-coital bleeding",
+      "No acid reflux / heartburn",
+      "No rigors"
+    ],
+    "past_medical_history": [
+      "No significant PMH \u2014 minor illnesses only (colds, flu)",
+      "Previous contraceptive implant, removed approximately 1 year ago"
+    ],
+    "medications": [],
+    "allergies": [
+      "Amoxicillin"
+    ],
+    "family_history": [
+      "Mother: breast cancer (diagnosed and treated early, cured)"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "~4 units/week (approx. 1 beer on 4 occasions per week)",
+      "occupation": "",
+      "living_situation": "Lives with parents in Italy",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Urinary tract infection (UTI) \u2014 most likely diagnosis given central lower abdominal pain, haematuria, increased urinary frequency, and constitutional symptoms"
+    ],
+    "management_plan": [
+      "3-day course of oral antibiotics prescribed BD (note: amoxicillin allergy \u2014 alternative agent required e.g. trimethoprim or nitrofurantoin) \u2014 sent electronically to allocated Babylon pharmacy",
+      "Advised to commence antibiotics as soon as collected"
+    ],
+    "safety_netting": "Advised to re-contact if pain worsens, high temperature develops, back pain arises, new symptoms develop, or symptoms fail to improve. May require face-to-face examination if not settling. Also to re-contact if recurrence of same symptoms.",
+    "narrative_note": "Nicola, living in Italy. PC: 2/7 central lower abdominal pain, hot and sweaty. HPC: Pain central lower abdomen onset 2/7. Haematuria \u2014 slight pink urine. \u2191 urinary frequency; \u2191 thirst and fluid intake. Constipated ~1/52, now resolved. Mild nausea, no vomiting. No dysuria, no back pain, no vaginal discharge. No IMB/PCB. Regular periods. Temp measured 1 hour ago \u2014 normal (~37\u00b0C). No recent travel. PMH: nil significant. Previous contraceptive implant ~1 year ago, now removed. No current medications. Allergy: amoxicillin. FH: maternal breast cancer (treated early, cured). SH: lives with parents, non-smoker, ~4 beers/week. Remote consultation \u2014 no examination. Impression: UTI. Plan: 3/7 antibiotics BD to pharmacy (amoxicillin allergy noted). SN: re-contact if worsening, high temp, back pain, new sx, or no improvement; face-to-face if needed."
+  }
+}

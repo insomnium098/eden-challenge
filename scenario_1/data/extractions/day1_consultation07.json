@@ -1,0 +1,57 @@
+{
+  "cid": "day1_consultation07",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:06:53.479990+00:00",
+  "note": {
+    "presenting_complaint": "Feeling unwell \u2014 cough, cold, runny nose, 'run down' for a few days",
+    "history_of_presenting_complaint": "50M presenting with ~5/7 history of viral illness onset Saturday evening (noticed whilst at restaurant with wife). Reports mostly dry cough, worse in AM with small amount of productive sputum. Associated coryza/runny nose, sore throat, and some shortness of breath. Experiencing night sweats with hot/cold sweats disturbing sleep. Generalised myalgia and stiffness particularly in elbows and knees. Loose stool on day 1 now resolved. Appetite maintained; keeping fluid intake up. No clear precipitant identified; no recent travel abroad.",
+    "associated_symptoms": [
+      "Dry cough, worse in mornings with small amount of phlegm",
+      "Coryzal symptoms / runny nose",
+      "Sore throat",
+      "Shortness of breath",
+      "Fever / night sweats / chills (temperature not formally measured)",
+      "Generalised myalgia and joint stiffness (elbows, knees)",
+      "Diarrhoea day 1 \u2014 now resolved",
+      "Mild ear fullness / dullness (possibly age-related per patient)",
+      "No chest pain",
+      "No nausea or vomiting",
+      "No abdominal pain"
+    ],
+    "past_medical_history": [
+      "Type 2 diabetes mellitus",
+      "Hypertension",
+      "Obesity"
+    ],
+    "medications": [
+      "Metformin",
+      "Lisinopril",
+      "Aspirin (occasional OTC)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Occasional cigarettes; currently cutting down using e-cigarette/vape",
+      "alcohol": "~9 pints/week (approx. 4 pints Saturday, similar Sunday); previous GP advised re: excess intake",
+      "occupation": "Works at local factory manufacturing steel parts",
+      "living_situation": "Lives with wife; adult children have left home",
+      "other": [
+        "Age 50"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Viral illness / influenza-like illness",
+      "Possible early lower respiratory tract infection given shortness of breath (though chest infection not felt likely)"
+    ],
+    "management_plan": [
+      "Rest and maintain good fluid intake",
+      "Regular paracetamol for fever and myalgia",
+      "Delayed antibiotic prescription issued \u2014 amoxicillin 1 tablet TDS \u2014 to be commenced if no improvement in 24\u201348 hours",
+      "Review in surgery if not better within 1 week"
+    ],
+    "safety_netting": "Advised to start amoxicillin if symptoms (particularly breathlessness and general unwellness) not improving within 24\u201348 hours. To return for face-to-face review if not better by next week.",
+    "narrative_note": "50M / T2DM, HTN, obesity. 5/7 Hx viral illness onset Sat eve. Dry cough (worse AM, small productive element), coryza, sore throat, SOB (no chest pain), fever/night sweats/chills, generalised myalgia & stiffness (elbows, knees). D&V: loose stool day 1 \u2014 resolved. Appetite OK, fluids maintained. No recent travel. No known precipitant. DH: metformin, lisinopril, occasional OTC aspirin. NKDA. SH: works in steel factory; lives with wife (empty nest); smoking \u2014 occasional cigs, cutting down with vape; ETOH ~9 pints/wk (prev GP advised reduction). Imp: influenza-like / viral URTI. Plan: rest, fluids, regular paracetamol. Delayed Abx script \u2014 amoxicillin 1 TDS \u2014 commence if no improvement 24\u201348h. Review if not better in 1/52."
+  }
+}

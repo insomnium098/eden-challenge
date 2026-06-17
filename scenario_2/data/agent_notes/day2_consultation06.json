@@ -1,0 +1,63 @@
+{
+  "consultation_id": "day2_consultation06",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Juan Do, 27y (date of birth 17/11/1991), Male. Software engineer / computer scientist. Lives alone; cat at home. Remote/video consultation.\n\nBackground (from record): History of anxiety. No regular medications. No prior anaphylaxis, never given EpiPen. No relevant family history.\n\nPresenting complaint: Insect sting (?wasp/?bee) to arm a few minutes ago; anxious re possible allergic reaction.\n\nHistory of presenting complaint:\n- Stung on arm a few minutes ago; unsure whether bee or wasp.\n- Reports feeling shortness of breath + ?swelling of lips/tongue - describes as not acute, mainly anxious it may worsen.\n- Rash at sting site: slightly red, blotchy, visible puncture mark, mild soreness; no significant swelling.\n- Subjective R-sided lip soreness, no visible swelling.\n- No antihistamines/medications taken yet.\n\nPast medical history: Eczema; occasional anxiety/panic attacks (no medication). No prior anaphylaxis; never prescribed EpiPen.\nAllergies: Penicillin (per patient). No known food or animal allergies. [Discrepancy: EHR records no allergies - update record to add penicillin allergy.]\nFamily history: No relevant illness or acute allergy.\n\nOn examination (video):\n- Talking in full sentences, breathing normal, no respiratory distress.\n- Lips: no visible swelling.\n- Mouth/throat: examined (\"ah\") - no soft-tissue/airway swelling.\n- No stridor.\n- Arm: mild redness, blotchy rash, puncture mark; no swelling.\n\nImpression: Localised allergic/inflammatory reaction to insect sting. No features of anaphylaxis.\n\nPlan:\n- Antihistamine over the counter - chlorphenamine (Piriton) 4mg up to 6x/day, or a once-daily non-sedating preparation; no prescription required (cheaper over the counter).\n- Safety-net: warned re signs of anaphylaxis (lip/tongue swelling, shortness of breath, stridor). If deterioration - especially rapid - go straight to accident and emergency rather than wait for a booked appointment; book appointment for non-urgent changes.\n- If arm redness spreads / becomes hot / signs of local infection -> review, may need antibiotics (avoid penicillin-class given allergy).\n- No allergy testing indicated currently; consider blood testing if recurrent reactions/non-specific rashes.\n- Information link on anaphylaxis provided. Reassurance given. Low threshold to re-contact.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Patient reports penicillin allergy but EHR records no allergies - record should be updated; ensure any future antibiotic (e.g. if arm becomes infected) avoids penicillin-class agents.",
+    "Recommended antihistamine (chlorphenamine) is appropriate - no interaction with the patient's recorded medications (none) and no conflict with penicillin allergy."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "O/E",
+      "standard": "on examination"
+    },
+    {
+      "term": "Imp",
+      "standard": "impression"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "OD",
+      "standard": "once daily"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note captures the key red-flag assessment (anaphylaxis/airway/breathing) and safety-netting. The patient record confirmed prior anxiety and no current medications but listed no allergies, contradicting the patient's stated penicillin allergy - flagged for record update and against any future antibiotic decision.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

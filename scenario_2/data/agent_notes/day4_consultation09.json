@@ -1,0 +1,64 @@
+{
+  "consultation_id": "day4_consultation09",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Daniel Rapp | DOB 11/05/1992 (26M)\n\nPRESENTING COMPLAINT:\nChest tightness, 3 hours' duration.\n\nHISTORY OF PRESENTING COMPLAINT:\n- Chest tightness x3 hours; describes as tightness, NOT pain. Sensation of being unable to take a full breath.\n- Mild shortness of breath - not at rest, but on climbing stairs. Wheeze present.\n- Cough: non-productive, persistent, worse at night.\n- Preceding coryzal illness ~1 week ago (sore throat, runny nose) - coryzal symptoms improving but cough has persisted; reports feeling worse overall now.\n- Background asthma: ran out of both inhalers ~1 week ago whilst away at university, not using Ventolin or Clenil for the past week.\n\nIDEAS / CONCERNS / EXPECTATIONS:\n- Believes asthma is contributing; wants inhaler prescriptions.\n- Frightened - has not felt this \"tight\" in a long time; keen to avoid further intubation; seeking reassurance he is safe.\n\nPAST MEDICAL HISTORY (corroborated by prior record):\n- Asthma (longstanding). Childhood eczema. Cow's milk protein allergy as a child.\n- PREVIOUS SEVERE ASTHMA EXACERBATION aged ~16-17 requiring hospital admission and intubation (ITU). [Record confirms previous exacerbation aged 16.]\n- Hayfever / dust allergy.\n\nREGULAR MEDICATIONS (per record):\n- Salbutamol (Ventolin) inhaler - as required.\n- Clenil Modulite (beclometasone) inhaler.\n- NB: currently has NEITHER inhaler - ran out ~1 week ago.\n\nALLERGIES: NKDA (no known drug allergies). Environmental: dust; hayfever.\n\nFAMILY HISTORY: Mother - eczema; Father - asthma.\n\nEXAMINATION:\n- Remote consultation: no peak flow available (could not be measured).\n- By history: not short of breath at rest; no chest pain.\n- NOTE: no objective examination (auscultation, respiratory rate, O2 sats, peak flow, heart rate) was performed/documented - see gaps.\n\nIMPRESSION:\nAcute asthma exacerbation, likely viral-triggered, on a background of poorly-controlled asthma due to non-adherence (out of preventer and reliever for ~1 week). Significant high-risk history: previous near-fatal exacerbation requiring ITU/intubation.\n\nPLAN:\n- Prescribe Salbutamol (Ventolin) as required + Clenil Modulite once daily inhalers (ongoing). Delivery within the hour.\n- Provide spacer + instructions (prime with couple of puffs; 5-10 breaths).\n- Oral prednisolone 5 days (2 tablets each morning). Counselled re side effects: mood change, hyperglycaemia, rash, nausea, headache; advised generally well tolerated.\n- Safety-net: if using Ventolin more often than every 3 hours, worsening shortness of breath, chest pain/tightness, or lightheadedness -> seek urgent medical attention.\n- Self-certify sick leave up to 7 days; advised rest until improved.\n\nSAFETY CHECK (prior record cross-checked):\n- NKDA confirmed; prednisolone, salbutamol and beclometasone all safe to prescribe - no documented allergy or interaction. No safety concerns identified.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "1/52",
+      "standard": "1 week"
+    },
+    {
+      "term": "ICE",
+      "standard": "ideas, concerns and expectations"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "PRN",
+      "standard": "as required"
+    },
+    {
+      "term": "O/E",
+      "standard": "on examination"
+    },
+    {
+      "term": "Imp",
+      "standard": "impression"
+    },
+    {
+      "term": "Hx",
+      "standard": "history"
+    },
+    {
+      "term": "OD",
+      "standard": "once daily"
+    },
+    {
+      "term": "5/7",
+      "standard": "5 days"
+    }
+  ],
+  "summary": "No checklist was available for this consultation, so critical-item coverage could not be formally validated; the note was built directly from the transcript. The patient record was available and corroborated the asthma history, previous exacerbation aged 16, regular Ventolin/Clenil Modulite, and NKDA, allowing brief enrichment. Cross-referencing the prednisolone/inhaler plan against documented NKDA and current medications revealed no allergy or interaction concerns, so no safety flags were raised. Note: as a high-risk asthmatic (prior ITU/intubation) managed remotely, no objective severity assessment (peak flow, sats, respiratory rate, auscultation) was obtained.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "consultation_id": "day2_consultation05",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Telephone consultation (video lost mid-call). Dr Dean Miller, UKIM.\nPatient: John Smith, 32M. Medical doctor (plastic surgery). Lives with wife.\n\nPRESENTING COMPLAINT\n~1.5-2 month history of intermittent episodic neurological symptoms (\"weird symptoms\"), self-investigated, no cause found.\n\nHISTORY OF PRESENTING COMPLAINT\n- Episodes begin with marked tiredness for a couple of days, then resolve.\n- Episodic numbness + pins and needles in R hand.\n- R arm subjective weakness during episodes.\n- Altered gait noted by colleague during episodes; R leg also feels weaker at same time as arm symptoms.\n- Last few days: difficulty holding cup / drinking coffee - during episodes only.\n- Sensation of \"something in throat\"; NO difficulty swallowing, NO speech difficulty, NO visual problems during episodes (wears glasses at baseline).\n- Associated: tiredness, weakness, nausea, low motivation.\n- Episodes last ~3-4 days then resolve fully; normally fit and well between.\n- Frequency increasing - from ~once/week-once/month initially to a couple of times/day now.\n- Asymptomatic at time of consultation.\n\nPAST MEDICAL HISTORY\nNormally fit and well. No prior history of CVA/TIA.\nPrevious bloods (a few years ago, after father's surgery): cholesterol, blood pressure, diabetes all normal.\n\nFAMILY HISTORY\nFather - CVA; carotid endarterectomy (neck operation to reduce stroke risk).\n\nDRUG HISTORY\nSelf-medicating Aspirin 75 mg once daily - started on own initiative after father's operation (from internet reading), NOT GP-advised; never previously disclosed to general practitioner.\n\nALLERGIES\nPenicillin. (Note: patient-record allergy field empty; penicillin allergy taken from transcript - record should be updated.)\n\nSOCIAL HISTORY\nNon-smoker. Plastic surgery doctor. Lives with wife.\n\nIMPRESSION\nEpisodic focal neurological symptoms (R arm/leg weakness + sensory disturbance, ?bulbar/dysphagia element) - concern re transient ischaemic attack (TIA). Young patient but positive FHx of stroke.\n\nPLAN\n- Urgent referral to TIA/stroke clinic - expect patient to be contacted within 1-2 days (by Thu/Fri).\n- Clinic to perform carotid ultrasound +/- brain imaging and range of tests.\n- Safety-net: if symptoms return and persist/are prolonged -> attend accident and emergency (concern re evolving stroke).\n- PALS / TIA clinic number left in consultation notes - patient to chase appointment today/tomorrow.\n- Contact surgery if any delay, missed call, or further episodes - can advise/assess by phone.\n- Note: no objective neuro exam/observations possible (telephone, video lost) - to be addressed at urgent clinic.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Penicillin allergy stated by patient in transcript but EHR allergy field is empty - record should be updated. No penicillin-class drug prescribed today, so no immediate prescribing risk.",
+    "Patient self-medicating Aspirin 75mg daily, unsupervised, not previously disclosed to GP and not clinically indicated by any documented condition - warrants formal review (bleeding risk; also relevant to working TIA diagnosis)."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "2/12",
+      "standard": "2 months"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "OD",
+      "standard": "once daily"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "TIA",
+      "standard": "transient ischaemic attack"
+    },
+    {
+      "term": "A&E",
+      "standard": "accident and emergency"
+    }
+  ],
+  "summary": "No checklist was available for this consultation, so critical-item coverage could not be validated; the note was produced from the transcript as ground truth. The patient record confirmed prior context (plastic surgeon, non-smoker, normal prior bloods, father's CVA/endarterectomy, self-medicated aspirin) and surfaced two safety concerns: a penicillin allergy missing from the EHR, and unsupervised daily aspirin use not previously disclosed to the GP.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

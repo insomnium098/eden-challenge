@@ -1,0 +1,54 @@
+{
+  "consultation_id": "day4_consultation10",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Lizzie Irvine, DOB 23/07/1995 (female, 23)\n\nPresenting complaint: Lower abdominal ache + nausea, feeling hot/sweaty - 2 days\n\nHistory of presenting complaint:\n- Dull, constant ache below umbilicus; gradual onset; 2 days; provokes nausea\n- Feels hot and sweaty, ?febrile (not objectively measured)\n- Nausea, no vomiting\n- Urinary frequency (notes high baseline water intake); no dysuria, no urgency, no foul-smelling urine\n- Pink/blood-tinged urine noted\n- Constipation ~1 week ago, now resolved; bowels normal/regular since\n- No diarrhoea\n- No per vagina discharge\n- No lightheadedness / presyncope\n\nGynae / sexual history:\n- Last menstrual period ~3.5 weeks ago; due on soon\n- Some pink-tinged urine/possible spotting over last week - ?inter-menstrual vs urinary\n- Sexually active, regular partner (boyfriend); contraception: subdermal implant (Implanon)\n- Pregnancy: patient feels unlikely but cannot be excluded\n\nBackground:\n- Past medical history: nil known\n- Allergies: Amoxicillin\n- Medications: nil regular; contraceptive implant (Implanon)\n- Social history: lives with boyfriend; non-smoker\n- Family history: brother Type 1 diabetes\n\nICE: Distressed by the ache, hot/sweaty; unsure of cause; wishes to return to normal.\n\nImpression: Lower abdominal pain + nausea +/- fever in a woman of childbearing age.\nDifferential: UTI; resolving constipation (less likely as resolved); gynaecological cause incl. PID; ectopic pregnancy must be excluded given abdo pain + possible spotting + sexually active.\n\nPlan:\n- Face-to-face same-day general practitioner review for examination + investigations - patient agreeable\n- Rule out pregnancy (urine bHCG) - priority\n- Urinalysis +/- MSU; abdominal/pelvic examination; consider observations (temperature)\n- Allergy: amoxicillin - avoid penicillin-class antibiotics if treatment indicated\n- Safety-net: return urgently if symptoms worsen, lightheaded/faint, or any new concerning symptoms",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Allergy to amoxicillin documented - if antibiotics are considered at face-to-face review (e.g. for suspected UTI/PID), avoid penicillin-class agents"
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "2/7",
+      "standard": "2 days"
+    },
+    {
+      "term": "PV",
+      "standard": "per vagina"
+    },
+    {
+      "term": "LMP",
+      "standard": "last menstrual period"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note reflects only transcript-supported content. The patient record was available and consistent with the transcript, confirming an amoxicillin allergy which is flagged so any antibiotic chosen at face-to-face review avoids penicillin-class agents.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

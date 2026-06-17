@@ -1,0 +1,51 @@
+{
+  "consultation_id": "day1_consultation09",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: Jessica Smith, 19F. Student (Biology). Lives in flat near college with friends.\n\nPresenting complaint: Dysuria, several days.\n\nHistory of presenting complaint:\n- Stinging pain on micturition, few days, not severe but bothersome\n- Lower abdominal crampy pain on voiding; distinct from period cramps\n- Haematuria - small amount earlier today\n- Abnormal-smelling urine\n- No increased urinary frequency\n- No loin/flank/back pain; no radiation\n- No nausea/vomiting\n- No fever\n- Bowels normal; no diarrhoea\n- No vaginal discharge\n\nSexual history: Sexually active; regular partner (boyfriend ~2 months); uses condoms. No previous sexually transmitted disease screen. Last menstrual period ~2 weeks ago; pregnancy unlikely.\n\nPast medical history: Irritable bowel syndrome.\nDrug history: No regular medications. Tried over-the-counter sodium bicarbonate - no benefit.\nAllergies: Clindamycin - swelling (?severe reaction).\nFamily history: Nil relevant (kidney/bladder/bowel/gut).\nSocial history: Non-smoker; social alcohol at weekends.\n\nImpression: Simple uncomplicated lower urinary tract infection.\n\nPlan:\n- Antibiotics: nitrofurantoin OR trimethoprim, 3-day course, one tablet twice daily\n- Increase fluids; cranberry juice may help symptoms\n- Advise pregnancy test if symptoms persist\n- Advise avoiding intercourse until symptoms settle\n- Safety net: return/call if no improvement by end of week, OR if fever, back pain, or systemically unwell (?ascending infection/pyelonephritis)",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Documented clindamycin allergy (swelling, ?severe) - ensure clindamycin and other lincosamides avoided; proposed nitrofurantoin/trimethoprim are different classes, so no direct cross-reactivity concern",
+    "Trimethoprim is contraindicated in pregnancy - confirm not pregnant (LMP ~2 weeks ago, pregnancy unlikely) before prescribing; advise pregnancy test if any doubt"
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "tummy",
+      "standard": "abdomen"
+    },
+    {
+      "term": "STD",
+      "standard": "sexually transmitted disease"
+    },
+    {
+      "term": "LMP",
+      "standard": "last menstrual period"
+    },
+    {
+      "term": "IBS",
+      "standard": "irritable bowel syndrome"
+    },
+    {
+      "term": "OTC",
+      "standard": "over-the-counter"
+    },
+    {
+      "term": "UTI",
+      "standard": "urinary tract infection"
+    },
+    {
+      "term": "BD",
+      "standard": "twice daily"
+    },
+    {
+      "term": "bicarbonate",
+      "standard": "sodium bicarbonate"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be formally validated; the note reflects the transcript as ground truth. The patient record confirmed IBS, social history, and the clindamycin allergy. Safety flags raised: the clindamycin allergy (no cross-reactivity with the proposed antibiotics) and the need to confirm non-pregnancy before trimethoprim (contraindicated in pregnancy).",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

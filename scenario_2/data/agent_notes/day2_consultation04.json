@@ -1,0 +1,186 @@
+{
+  "consultation_id": "day2_consultation04",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Patient: Tracy Chaplin, 45F. Works in an office (desk job). Lives alone in a flat with a pet cat. (NB: gave name as \"Tracy Chaplin\" at start but \"Doris\" later \u2014 verify identity.) Setting: Remote video consultation, limited remote examination only.\n\nPresenting complaint: Shortness of breath + right-sided back pain on deep inspiration, 1 day.\n\nHistory of presenting complaint:\n- Breathless recently; onset ~1 day. Pleuritic-type catching pain, right side of back, on breathing deeply.\n- Slight fever \u2014 not measured (self-assessed with back of hand only).\n- Cough with haemoptysis on 2 occasions.\n- Awareness of heartbeat / palpitations.\n- Yesterday felt largely fine except could feel heart beating.\n- Fatigue, reduced exercise tolerance and difficulty with activities of daily living \u2014 ~2 weeks.\n- No recent long-haul flight. No previous blood clots (DVT/pulmonary embolism). No family history of blood clots/VTE.\n\nPast medical history: SLE. No other medical problems.\n\nDrug history: Methotrexate (for SLE) \u2014 last dose this morning.\n\nAllergies: No known drug allergies; no antibiotic allergy.\n\nSocial history: Non-smoker. Office/desk job. Lives alone in a flat with a pet cat.\n\nIdeas/Concerns/Expectations: Worried she may have lung cancer (prompted by haemoptysis).\n\nOn examination (remote, limited):\n- HR ~66\u201374 bpm, regular (patient self-counted pulse).\n- Capillary refill normal (\"good circulation\").\n- Throat \u2014 no abnormality detected on inspection.\n- No palpable cervical lymphadenopathy (glands feel normal).\n- Does not appear acutely unstable.\n\nImpression: Likely chest infection / ?pneumonia (acute fever, pleuritic pain, haemoptysis). Differentials to actively exclude: pulmonary embolism (haemoptysis, pleuritic pain, palpitations \u2014 immunosuppressed on methotrexate for SLE raises concern). Lung malignancy less likely given acute presentation, but noted given haemoptysis + patient concern; age 45.\n\nPlan:\n- Same-day face-to-face GP review: auscultate chest, check blood pressure, repeat pulse, measure temperature.\n- Patient to call support team (number left in notes) to book today.\n- May require antibiotic \u2014 not prescribed now, pending in-person assessment.\n- Consider chest X-ray / further investigations if not settling or if examination findings warrant (incl. to exclude malignancy).\n- Safety-net: explained acute presentation not typical of lung cancer; advised to seek urgent review if deteriorating. Note immunosuppression on methotrexate \u2014 lower threshold for concern re infection/sepsis.",
+  "critical_coverage": [
+    {
+      "item": "Breathless",
+      "covered": true,
+      "evidence": "Shortness of breath + right-sided back pain on deep inspiration"
+    },
+    {
+      "item": "*recently",
+      "covered": true,
+      "evidence": "Breathless recently; onset ~1 day"
+    },
+    {
+      "item": "*when breathing deeply",
+      "covered": true,
+      "evidence": "Pleuritic-type catching pain ... on breathing deeply"
+    },
+    {
+      "item": "**catching in back",
+      "covered": true,
+      "evidence": "Pleuritic-type catching pain, right side of back"
+    },
+    {
+      "item": "***right side",
+      "covered": true,
+      "evidence": "right side of back, on breathing deeply"
+    },
+    {
+      "item": "*1 day",
+      "covered": true,
+      "evidence": "right-sided back pain on deep inspiration, 1 day"
+    },
+    {
+      "item": "Fever",
+      "covered": true,
+      "evidence": "Slight fever \u2014 not measured (self-assessed with back of hand only)"
+    },
+    {
+      "item": "Cough",
+      "covered": true,
+      "evidence": "Cough with haemoptysis on 2 occasions"
+    },
+    {
+      "item": "*blood",
+      "covered": true,
+      "evidence": "Cough with haemoptysis on 2 occasions"
+    },
+    {
+      "item": "**2 occasions",
+      "covered": true,
+      "evidence": "haemoptysis on 2 occasions"
+    },
+    {
+      "item": "Yesterday",
+      "covered": true,
+      "evidence": "Yesterday felt largely fine"
+    },
+    {
+      "item": "*felt fine",
+      "covered": true,
+      "evidence": "Yesterday felt largely fine except could feel heart beating"
+    },
+    {
+      "item": "*but could feel heart beating",
+      "covered": true,
+      "evidence": "Yesterday felt largely fine except could feel heart beating"
+    },
+    {
+      "item": "Non smoker",
+      "covered": true,
+      "evidence": "Non-smoker"
+    },
+    {
+      "item": "No recent long haul flights",
+      "covered": true,
+      "evidence": "No recent long-haul flight"
+    },
+    {
+      "item": "Methotrexate",
+      "covered": true,
+      "evidence": "Methotrexate (for SLE) \u2014 last dose this morning"
+    },
+    {
+      "item": "*last had it this morning",
+      "covered": true,
+      "evidence": "last dose this morning"
+    },
+    {
+      "item": "*for SLE",
+      "covered": true,
+      "evidence": "Methotrexate (for SLE)"
+    },
+    {
+      "item": "NKDA",
+      "covered": true,
+      "evidence": "No known drug allergies; no antibiotic allergy"
+    },
+    {
+      "item": "SLE",
+      "covered": true,
+      "evidence": "Past medical history: SLE"
+    },
+    {
+      "item": "nil other medical problems",
+      "covered": true,
+      "evidence": "SLE. No other medical problems"
+    },
+    {
+      "item": "No previous blood clots",
+      "covered": true,
+      "evidence": "No previous blood clots (DVT/pulmonary embolism)"
+    },
+    {
+      "item": "no blood clots in family",
+      "covered": true,
+      "evidence": "No family history of blood clots/VTE"
+    },
+    {
+      "item": "Glands feel normal",
+      "covered": true,
+      "evidence": "No palpable cervical lymphadenopathy (glands feel normal)"
+    },
+    {
+      "item": "worried if has lung cancer",
+      "covered": true,
+      "evidence": "Worried she may have lung cancer (prompted by haemoptysis)"
+    },
+    {
+      "item": "age 45",
+      "covered": true,
+      "evidence": "Tracy Chaplin, 45F ... age 45"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Patient is immunosuppressed on methotrexate for SLE \u2014 lowers threshold for serious infection/sepsis; ensure urgent in-person review and consider holding methotrexate if significant infection confirmed.",
+    "Any antibiotic chosen at face-to-face review should be checked for methotrexate interaction (e.g. avoid trimethoprim/co-trimoxazole due to risk of additive bone marrow suppression). No allergies recorded; NKDA per transcript and record."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "1/7",
+      "standard": "1 day"
+    },
+    {
+      "term": "2/52",
+      "standard": "2 weeks"
+    },
+    {
+      "term": "ADLs",
+      "standard": "activities of daily living"
+    },
+    {
+      "term": "PE",
+      "standard": "pulmonary embolism"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "NAD",
+      "standard": "no abnormality detected"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "cap refill",
+      "standard": "capillary refill"
+    }
+  ],
+  "summary": "All 26 critical checklist items are supported by the transcript and covered in the note, with no genuine gaps. The patient record (SLE, methotrexate, lives alone with a cat, office work, no VTE history/FHx, no allergies) is consistent with the transcript and was incorporated. Although no medication was prescribed at this consultation, methotrexate immunosuppression was flagged as a safety consideration for the proposed plan (urgency of review and antibiotic choice/interaction at the face-to-face assessment).",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

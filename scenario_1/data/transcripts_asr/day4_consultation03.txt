@@ -1,0 +1,83 @@
+Doctor: Hi.
+Patient: Hey, yeah I can hear you. Okay, my name is Sarah Smith and my date of birth is the 20th
+Doctor: Hi, can you hear me?
+Doctor: Good. My name is Dr. Gohil. I'm one of the physicians that works here at Babylon.
+Doctor: Can I confirm your name and date of birth, please?
+Patient: of the 4th, 1983. Yeah, yeah. Yeah, yeah. Yeah, I was watching TV and just like over
+Doctor: 1983.
+Doctor: And are you in a space that's private and quiet and you can talk?
+Doctor: Good. So it says, I've got a note to say it says you're feeling short of breath. Is that correct?
+Doctor: Okay. Are you able to tell me a little bit more about that?
+Patient: the last hour I've started to feel like a bit short of breath. Yeah. No. So I started
+Doctor: This is while you're sitting watching TV.
+Doctor: Okay. And have you noticed anything like this before?
+Doctor: Okay. And apart from the shortness of breath, have you noticed anything else?
+Patient: with a cough yesterday. Yeah, I don't know if it's relevant but I had a C-section a few
+Doctor: Okay.
+Doctor: Okay. And how long ago was that? Just a few weeks?
+Doctor: Okay. And are you with baby at the moment?
+Doctor: And how is baby doing?
+Doctor: Okay. Any coughs or colds with them?
+Doctor: Okay. So you've noticed shortness of breath for just an hour while sitting watching TV and you had your C-section a couple of weeks ago.
+Patient: months ago. Yeah. Yes. Yeah. No, I haven't, no. You know, I get coughs and colds quite
+Doctor: And yesterday you noticed a cough. So talk to me about the cough. Have you brought anything up?
+Doctor: And when was the last time you were ill with flu or symptoms like this?
+Patient: a lot but probably a good few months ago. No, I mean, I don't know, I feel like I'm
+Doctor: Okay. And this shortness of breath you're having, is it getting worse?
+Doctor: Okay. So you're feeling your heart more than normal.
+Doctor: And the shortness of breath, does it cause any pain in your chest?
+Patient: No. I mean, yeah, my chest feels sore but so does my C-section scar, you know, it's all tender.
+Doctor: How about when you take a very deep breath in?
+Doctor: Okay. And since your C-section, did you have to take any medications?
+Patient: No, just some pinkness. They gave me some codeine. Yeah, I've been taking that fairly,
+Doctor: And can you remember what the name of those were?
+Doctor: And have you had to use that regularly?
+Patient: fairly regularly but probably haven't taken it for a week. Yeah. No. I'm allergic to ibuprofen
+Doctor: Okay. And apart from the C-section and the shortness of breath, have you got any other medical problems I should know about?
+Doctor: And are you allergic?
+Patient: though. I don't know. Yes. No, I haven't, no.
+Doctor: Okay. And what happens when you take ibuprofen?
+Doctor: Okay. So I need you to do something for me. Have you measured the rate of your heart before?
+Doctor: Have you measured it recently, either with an iWatch or something similar?
+Doctor: Okay. We might need to do that over the phone.
+Doctor: So are you able to put your right hand on your left wrist, just underneath your thumb, and see if you can feel your heartbeat?
+Doctor: So what I want you to do is when I count to three, count down from three, just count the number of beats you've noticed, and I'll tell you when to stop. Is that okay?
+Patient: Yep. Yep.
+Patient: Yep.
+Doctor: So we'll start in three, two, one, go.
+Doctor: Great. That should be enough. How many did you count?
+Patient: Yeah, I counted 30.
+Doctor: Good. So your heart is running slightly fast at the moment, which is probably because of your shortness of breath and some of the pain that you're under.
+Patient: Can you hear me OK?
+Doctor: Given that you've had a C-section and you're short of breath, which has come on quite recently and quite quickly, it might be worth you going into the hospital to get checked out a bit further.
+Patient: OK OK.
+Doctor: So there's two ways of us doing this. The first is I can call an ambulance, or you can take yourself to the hospital with baby. Which one would you prefer?
+Patient: It feels a bit dramatic to call an ambulance.
+Patient: I'll go.
+Patient: I'll take myself.
+Doctor: Sure. And what I would suggest is go fairly quickly and take some bits for baby at the same time.
+Doctor: And if you're taking any medications like codeine, don't take them for the time being. Is anyone else with you at home?
+Patient: OK.
+Patient: OK.
+Patient: No, my partner's at work.
+Patient: OK.
+Doctor: So I think that's the best thing to do for the time being. So what I'm worried about at the moment is given that you've had a C-section, some people can suffer with clots, and those can either be found in the legs or your chest, so in your lungs.
+Patient: Yeah.
+Doctor: It's quite a common thing to happen, and it's not something to worry about, but needs to be checked out in the hospital first. And if that does become the case, they can give you something to reduce the clot.
+Patient: OK.
+Patient: All right.
+Patient: OK.
+Doctor: It's a fairly quick process.
+Patient: That makes sense.
+Patient: OK.
+Patient: Yeah.
+Patient: I'll call an ambulance.
+Patient: I mean, my mum's had clots in her legs before, so I guess, you know, yeah, that makes sense.
+Patient: I know what they are.
+Doctor: Good. Are you particularly worried about anything, or do you want to ask me anything before we go?
+Patient: No, no, I'm fine.
+Patient: I'll just take myself to the hospital.
+Doctor: Great. Thank you so much.
+Patient: All right.
+Patient: Thank you.
+Patient: Bye.

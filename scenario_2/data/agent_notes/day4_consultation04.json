@@ -1,0 +1,189 @@
+{
+  "consultation_id": "day4_consultation04",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Patient: Tina Smith, 40F\nConsultation type: Remote (telephone/video; video signal dropped mid-call). Pt in quiet, private space.\n\nBackground (prior record): Known childhood asthma; hay fever. No regular medications or recorded allergies on file.\n\nPC: Wheeze, 2 days\n\nHPC:\n- Wheeze onset ~2 days ago whilst cleaning house - dust from carpet; pt suspects dust allergy\n- Not improving over 2 days; worsening; worried about it today\n- Worse at night\n- Shortness of breath; unable to complete sentences when talking to friends; \"can get really bad\"\n- No chest pain on deep inspiration\n- No dizziness\n- Eating & drinking well; ~4-5 glasses water/day\n- Has not taken anything for it\n\nPMH:\n- Asthma as a child - mostly resolved; flares with prolonged running\n- Hay fever (summer; doesn't usually take medication for it)\n- Not under regular GP review for asthma\n\nDH:\n- Asthma inhaler - has one from a couple of months ago\n- No antihistamine at home\n- Previously taken oral steroids for asthma\n- NKDA\n\nO/E: Remote consultation - no examination performed. Pt ~1-2 min drive from GP surgery.\n\nImpression: Acute wheeze - ?asthma exacerbation vs allergic (dust) trigger.\n\nPlan:\n- Attend clinic for assessment incl. pulse oximetry (SpO2) to help differentiate asthma vs other cause\n- Antihistamine advised (available OTC ~\u00a34-6; or GP can prescribe) - none at home\n- May require steroids pending test results\n- Letter to GP sent via app; in-person GP review (~10 min)",
+  "critical_coverage": [
+    {
+      "item": "Wheezy",
+      "covered": true,
+      "evidence": "PC: Wheeze, 2 days"
+    },
+    {
+      "item": "*started 2 days ago",
+      "covered": true,
+      "evidence": "Wheeze onset ~2 days ago whilst cleaning house"
+    },
+    {
+      "item": "*was cleaning house",
+      "covered": true,
+      "evidence": "onset ~2 days ago whilst cleaning house"
+    },
+    {
+      "item": "**dust came out of carpet",
+      "covered": true,
+      "evidence": "dust from carpet"
+    },
+    {
+      "item": "***maybe allergy to dust",
+      "covered": true,
+      "evidence": "pt suspects dust allergy"
+    },
+    {
+      "item": "*not got any better",
+      "covered": true,
+      "evidence": "Not improving over 2 days"
+    },
+    {
+      "item": "**started 1hour after cleaning",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "*worse at night",
+      "covered": true,
+      "evidence": "Worse at night"
+    },
+    {
+      "item": "*not taken anything for it",
+      "covered": true,
+      "evidence": "Has not taken anything for it"
+    },
+    {
+      "item": "*getting worse",
+      "covered": true,
+      "evidence": "worsening"
+    },
+    {
+      "item": "worried about it today",
+      "covered": true,
+      "evidence": "worried about it today"
+    },
+    {
+      "item": "*as feeling sob",
+      "covered": true,
+      "evidence": "Shortness of breath"
+    },
+    {
+      "item": "*unable to complete sentences talking to friends",
+      "covered": true,
+      "evidence": "unable to complete sentences when talking to friends"
+    },
+    {
+      "item": "**it can get really bad",
+      "covered": true,
+      "evidence": "\"can get really bad\""
+    },
+    {
+      "item": "No pain on taking a deep breath",
+      "covered": true,
+      "evidence": "No chest pain on deep inspiration"
+    },
+    {
+      "item": "E+D well",
+      "covered": true,
+      "evidence": "Eating & drinking well; ~4-5 glasses water/day"
+    },
+    {
+      "item": "asthma as child",
+      "covered": true,
+      "evidence": "Asthma as a child"
+    },
+    {
+      "item": "*sometimes when running long periods it can start abit",
+      "covered": true,
+      "evidence": "flares with prolonged running"
+    },
+    {
+      "item": "**you have an inhaler that you can take",
+      "covered": true,
+      "evidence": "Asthma inhaler - has one from a couple of months ago"
+    },
+    {
+      "item": "*mostly resolved as a child",
+      "covered": true,
+      "evidence": "mostly resolved"
+    },
+    {
+      "item": "hayfever",
+      "covered": true,
+      "evidence": "Hay fever (summer; doesn't usually take medication for it)"
+    },
+    {
+      "item": "ashtma inhaler",
+      "covered": true,
+      "evidence": "Asthma inhaler"
+    },
+    {
+      "item": "*have one from couple of months ago",
+      "covered": true,
+      "evidence": "has one from a couple of months ago"
+    },
+    {
+      "item": "no antihistamine in the house",
+      "covered": true,
+      "evidence": "No antihistamine at home"
+    },
+    {
+      "item": "NKDA",
+      "covered": true,
+      "evidence": "NKDA"
+    },
+    {
+      "item": "You have taken steroids before for asthma",
+      "covered": true,
+      "evidence": "Previously taken oral steroids for asthma"
+    }
+  ],
+  "gaps": [
+    "Timing detail '*started 1 hour after cleaning' is not supported by the transcript - patient only stated onset whilst/around cleaning ~2 days ago, with no 1-hour interval. Consider clarifying onset timing with patient."
+  ],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "2/7",
+      "standard": "2 days"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "O/E",
+      "standard": "on examination"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "SpO2",
+      "standard": "pulse oximetry (oxygen saturation)"
+    }
+  ],
+  "summary": "Checklist validation confirmed 25 of 26 critical items are supported and captured in the note; one item (\"started 1 hour after cleaning\") is not supported by the transcript and was flagged as a gap rather than fabricated. The patient record confirmed childhood asthma and hay fever as consistent prior context, and with no recorded allergies or current medications, the antihistamine/possible steroid plan raised no safety flags.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

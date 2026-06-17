@@ -1,0 +1,83 @@
+Doctor: Hi there, good morning. I'm Dr Dean Miller from UKIM. Nice to see you.
+Doctor: Okay, so before we start your appointment, could I confirm your full name and date of birth, please?
+Patient: I'm John Smith and I am 32 years old, I'm 32 years old, it's Four Park Avenue and it's
+Doctor: Sorry, I didn't catch your date of birth.
+Doctor: 32 years old, okay. Could you tell me the first line of your address and your postcode, please?
+Doctor: That's great, thank you so much for that. Are you in a private place where you're okay to speak at the moment?
+Doctor: Okay, so how can I help you today? You've been having some problems with your asthma, is that right?
+Patient: four o'clock in the morning and I've been experiencing very weird symptoms over the
+Doctor: How can I help you today?
+Patient: last month or so and I don't know what's causing them. I have googled it and nothing's coming
+Doctor: Okay.
+Patient: up so I thought I'd come and speak to you about it. So it started with feeling very
+Doctor: Okay, so tell me a bit more about these weird symptoms you've been having.
+Patient: tired for a couple of days and then I get back to normal and then I started losing feeling
+Patient: in my right hand and arm. I get a weird sensation like I get between the needles and yeah that's
+Doctor: Right. Just to say again, the connection is not so great. You've been getting pins and needles in the hand, is that right?
+Doctor: Okay, is that the right or left hand? Is it always the right?
+Doctor: Okay. We've lost video now. Maybe is there a button you can press?
+Doctor: Okay. Are you happy for us to carry on without the video? I can't see you at the moment.
+Doctor: All right. So, you've been having these pins and needles and episodes of numbness in the right hand. Is it just the hand or does it go up the arm as well?
+Patient: The pins and needles are in the hand but I feel like my arm is getting weaker but it only lasts
+Patient: three days and then goes back to normal so it's very weird. My colleague said I'm walking slightly
+Doctor: Right, okay. Is there any involvement of your leg at all?
+Patient: differently to normal and again it's only for three days or three or four days. I generally
+Doctor: Okay. You said you've been having weird symptoms for about a month. So, what has been happening from the beginning of the month? What else has been happening?
+Doctor: Okay.
+Patient: feel tired and weak and sometimes I feel nauseous and I don't feel like I want to do anything.
+Doctor: Right, okay. And, you know, your colleague said you've not been walking normally. Do you feel anything different on either side in terms of your legs? Have you noticed anything different?
+Patient: Yes, yes so at the same time I get my arm symptoms, my leg feels weaker.
+Doctor: Right, okay. And, you know, the abnormal gait, has that been present outside of these episodes?
+Patient: No, it has not. So normally I'm fit and well actually.
+Doctor: All right, okay. And these episodes, how often have they been happening?
+Patient: They have been getting more regular so at the start it would be maybe once a week to every
+Patient: once a month but now it's getting a couple of times a day, probably a month and a half, maybe two months.
+Doctor: Right, okay. And how long have these episodes been going on for? When did it all start? Is it a month ago?
+Doctor: Right, okay. And along with these symptoms of the weakness and numbness, do you have any other symptoms at the same time? Like swallowing or difficulty speaking or vision problems?
+Patient: So recently I've noticed I can't hold my cup of coffee and when I do drink coffee
+Patient: it's slightly harder to drink and that's only been in the last couple of days I guess.
+Doctor: Right. Is that during these episodes or outside of these episodes?
+Patient: Only during the episodes. Not currently, no. I feel like there's something in my throat.
+Doctor: Okay. Do you have any difficulty swallowing at all? During the episodes, do you have any difficulty swallowing?
+Doctor: Okay. What about difficulty speaking during these episodes? Any issues with that at all?
+Patient: No, I can speak fine. I don't think so but I wear glasses.
+Doctor: Okay. And any visual problems during these episodes?
+Doctor: Okay, all right. Now, can I just ask, is there any history of stroke or mini strokes in your family?
+Patient: Yes, my father has had a operation to the side of his neck to reduce the risk of stroke.
+Doctor: Right, okay. And how about yourself? Have you had any history of mini strokes or anything like that along those lines? I know you're quite young.
+Patient: No, so after my dad had his operation I was required to be checked and my cholesterol was fine.
+Doctor: Good. Excellent. So you had a blood test done. And did they check for diabetes as well?
+Patient: Yes, they checked my diabetes, my blood pressure and my cholesterol and the doctor said it was all okay.
+Doctor: Fantastic. Okay. Now, do you have any other illnesses at all? Now, are you on any medication?
+Patient: No, I take an aspirin 75 milligrams once a day but that's because of something I read on the internet.
+Doctor: Okay. So why is that? Why do you take that? Okay. Have you ever told a doctor before your GP that you're on aspirin?
+Patient: I think it's meant to reduce your risk of stroke and heart attack.
+Patient: Yes, I started taking it after my father had his operation but that wasn't the doctor telling me.
+Doctor: Okay. And has any GP ever spoken to you about the risks of aspirin and whether you should be on it or have you not told the GP in the past?
+Patient: No, I haven't.
+Doctor: Okay. All right. Now, in terms of your kind of social situation, are you working at the moment? What do you work as? You're a medical doctor? Okay. Which specialty are you in?
+Patient: Yes, I am. I'm actually a doctor.
+Patient: Yes, I work in plastic surgery. I'm allergic to penicillin only.
+Doctor: That's it, surgery. Okay, great. And do you have any allergies to any medication at all? Okay. And are you living alone? Okay. Fantastic. Do you smoke at all?
+Patient: No, I live with my wife.
+Patient: No, I don't.
+Doctor: Right, okay. That's fine. Now, obviously, you're a medic yourself. Did you have any thoughts as to what might be going on? Right, okay. Well, the way you're describing these episodes, they make me concerned about mini strokes or TIAs, transient ischemic attacks.
+Patient: No, I've absolutely got no idea.
+Patient: No, I don't.
+Doctor: And so that's something quite urgent. And given that you've got a family history of stroke, even though you're quite young, I think it's something that we need to exclude. So what I'm probably going to do, in fact, what I'm going to do is I'm going to refer you to a stroke TIA clinic. Now, just to double check, do you have the symptoms right now?
+Patient: No, I'm perfectly fine at the moment.
+Doctor: Okay, so what I'm going to do is I'm going to refer you to a mini stroke clinic or a TIA clinic. I send that referral off now. And then you can attend them, they'll usually call you in within the next one or two days. Okay, because it's something relatively urgent. Now, today, it's Wednesday. So we've got a few days before the weekend. So basically, the deadline should be Thursday, Friday, we're expecting to be seen by that time. That's the kind of turnaround we're looking at.
+Doctor: And in that clinic, they'll be doing a number of things. They'll be checking, they'll be doing the ultrasound of the carotid artery like your father had. And they'll be doing maybe they might do a scan of the brain as well to check if there's any signs of a bleed there. But they'll be doing a range of tests in a short timeframe, in order to exclude whether you have any illness, if you've got any kind of stroke or mini stroke.
+Patient: No, I don't.
+Patient: No, I don't.
+Doctor: Now, if your symptoms return, and they persist, they're prolonged, then you may need to attend A&E. Okay, because our presumptive working diagnosis is mini stroke or TIA. Okay. And if a mini stroke is prolonged, then we end up thinking that this might be a stroke. And in that case, that becomes even more of an emergency. So we're not talking about waiting one or two days, we want you to go to hospital in that instance as soon as possible.
+Patient: No, I don't.
+Doctor: Okay. Now, if things happen again, feel free to contact us, we can assess you over the phone, we can give you direction and guidance over the phone. That's, that's not a problem, you know, you've got easy access to us. Okay, so this is the plan going forward. I'm going to do that referral, you should hear back from the hospital relatively soon. The hospital, you could actually ring them on the PALS number. And then there's also the TIA clinic number.
+Patient: No, I don't.
+Doctor: I'm going to leave that number in the notes for this consultation. Okay, so you have all the information you need to chase this appointment. And if you want, you can ring them either today or tomorrow morning, today in the afternoon, wait one or two hours, or tomorrow morning, just to find out when they plan to slot you in. And just to make sure they've got you in the system and they've got the books and they're going to be calling you in. Okay. So this isn't an immediate emergency, you need to rush down to A&E. But it's something quite urgent that we need to deal with in a short space of time. Okay.
+Patient: No, I don't.
+Patient: No, I don't.
+Doctor: So if there's, if there's any delay that transpires, for example, you can't make the appointment or, you know, you don't get called, something needs to be done, you need to get in contact back with us. Okay. All right. Did you have any questions at all? Okay, great. So just bear with me a few minutes and then I'll send that all through and then you should, you should be able to have, you should have the information at your hands in order to get things further. Okay. All the best. Take care. Bye bye.
+Patient: No, I don't.
+Patient: No, I don't.
+Patient: No, I don't.

@@ -1,0 +1,51 @@
+{
+  "cid": "day5_consultation02",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:30:18.110207+00:00",
+  "note": {
+    "presenting_complaint": "Painful urination and lower abdominal pain for 6 days, with offensive-smelling urine and blood in urine",
+    "history_of_presenting_complaint": "6/7 history of dysuria, central lower abdominal pain (7/10, comes and goes), haematuria (spotting), and unpleasant urinary smell. Able to pass urine and maintain oral intake. First episode \u2014 no prior similar symptoms. No identifiable precipitating factors (no excessive exercise, dehydration, or recent sexual intercourse reported). No fever documented.",
+    "associated_symptoms": [
+      "Haematuria (spotting in urine)",
+      "Central lower abdominal pain 7/10, intermittent",
+      "Offensive-smelling urine",
+      "No fever / not felt feverish",
+      "No loin pain",
+      "No lower back pain",
+      "No vaginal discharge",
+      "Regular periods",
+      "No change in bowel habit",
+      "No blood in stool",
+      "No weight loss"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Unidentified medication 200mg TDS (name not captured clearly in transcript)"
+    ],
+    "allergies": [
+      "Clindamycin"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "Occasional \u2014 approximately 1 glass of wine per week",
+      "occupation": "Support worker",
+      "living_situation": "Lives with friends",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Lower urinary tract infection (cystitis)"
+    ],
+    "management_plan": [
+      "3-day course of antibiotics \u2014 prescription sent electronically to patient's requested pharmacy",
+      "Increase fluid intake to 2.5\u20133 litres per day",
+      "Cranberry juice advised",
+      "Urinary alkalising sachets (e.g. potassium citrate) available OTC from pharmacy",
+      "Obtain thermometer to monitor temperature at home"
+    ],
+    "safety_netting": "Return if pain worsening or not settling, develops loin/lower back pain, temperature rises, difficulty passing urine, or if symptoms recur \u2014 further review and investigation required for recurrent UTIs.",
+    "narrative_note": "Susan. PC: 6/7 dysuria, central lower abdominal pain (7/10, intermittent), haematuria (spotting), offensive urine. Eating/drinking/passing urine OK. Afebrile. No loin pain, no vaginal discharge, regular periods. No obvious precipitant. First episode \u2014 no PMH of UTIs or renal problems. PMH: nil stated. DH: unidentified medication 200mg TDS (name unclear on recording). Allergy: clindamycin. SH: support worker, lives with friends, occasional ETOH (~1 unit/week). Remote consultation \u2014 no examination. Imp: lower UTI. Plan: 3/7 antibiotics (e-Rx to pharmacy), fluids 2.5\u20133L/day, cranberry juice, urinary alkalising sachets OTC, obtain thermometer. Safety net: re-contact if pain worsens, develops loin pain/fever/urinary retention, or recurrent episodes."
+  }
+}

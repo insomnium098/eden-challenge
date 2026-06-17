@@ -1,0 +1,63 @@
+{
+  "consultation_id": "day4_consultation08",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Brian, date of birth 08/08/1982. Male. Married. Started new job ~2 months ago. Telephone consultation. Consent + confidentiality confirmed.\n\nPresenting complaint: Low energy / fatigue ~2 months, ?coincided with starting new job.\n\nHistory of presenting complaint:\n- Difficulty getting up in mornings; low energy throughout day\n- Reduced appetite, eating little\n- Trouble sleeping (difficulty getting to sleep, not early-morning waking)\n- Poor concentration / easily distracted\n- Lower mood recently\n- Decreased libido over past few months (married many yrs)\n- Has not noticed morning erections, but states this is not a change from baseline\n- Shortness of breath on exertion (during sport) over last few months\n- Anhedonia - reduced enjoyment of usual activities\n- ICE: wants to return to previous baseline; seeking advice\n\nRisk: No thoughts of self-harm or harm to others. Not suicidal.\n\nPast medical history: Hypothyroidism\nDrug history: Thyroxine (ongoing)\nAllergies: No known drug allergies\nFamily history: Father died by suicide ~15 yrs ago. Mother well. Only child. No family history of depression.\nSocial history: Married. New job started ~2 months ago.\n\nReview of systems: No visual change.\n\nImpression: Fatigue + low mood + reduced libido + shortness of breath + poor sleep/concentration ~2 months. ?Depression vs organic cause - notably possible under-treated/poorly controlled hypothyroidism (known hypothyroid on thyroxine), which can account for fatigue, low mood, low libido, breathlessness and poor concentration. Anaemia and other causes also to exclude.\n\nPlan:\n- Book face-to-face general practitioner appointment within next few days\n- Clinical examination\n- Blood tests - TFTs (given hypothyroid history) + FBC and other relevant bloods\n- Safety-netted re mood/suicidality",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Known hypothyroidism on thyroxine presenting with fatigue, low mood, reduced libido, breathlessness and poor concentration - consider under-treated/poorly controlled hypothyroidism; check TFTs and thyroxine adherence/dose.",
+    "Family history of completed suicide (father) - relevant risk context given current low mood; risk assessed as negative today but warrants ongoing monitoring."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "DOB",
+      "standard": "date of birth"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    },
+    {
+      "term": "hx",
+      "standard": "history"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; note built directly from the transcript. The patient record confirmed hypothyroidism, thyroxine, NKDA and family history, and prompted a safety flag for possible under-treated hypothyroidism as a driver of symptoms and a note on the family history of suicide given current low mood.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "cid": "day3_consultation01",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:17:56.820485+00:00",
+  "note": {
+    "presenting_complaint": "Lip swelling and breathing difficulty after eating prawn laksa",
+    "history_of_presenting_complaint": "Maria, 24F, presents via Babylon with acute onset lip swelling ~30 mins after eating prawn laksa at a restaurant (FedFar) at approx 19:00. Usually eats vegetarian but tried prawns for first time today. Noticed initial tingling/weird sensation at left corner of mouth, progressing to visible upper lip swelling, described as pulsing and worsening. Reports associated throat tightening, difficulty breathing, and dizziness during the call. No antihistamines available initially; mother arrived during consultation and confirmed antihistamines present at home. Previous similar episode ~1 year ago after Chinese meal (possibly curry); woke next morning with swelling and dyspnoea \u2014 circumstances unclear as patient had been drinking. Childhood episode (age ~6): mother reported hospital admission for severe allergic reaction, possibly requiring an injection.",
+    "associated_symptoms": [
+      "Upper lip swelling \u2014 progressive, pulsing, worsening",
+      "Throat tightening / sensation of throat closing",
+      "Breathing difficulty / dyspnoea",
+      "Chest tightness (possible)",
+      "Dizziness"
+    ],
+    "past_medical_history": [
+      "Asthma",
+      "Peanut allergy (lifelong)",
+      "Previous episode of lip swelling and dyspnoea ~1 year ago (possible allergic reaction \u2014 trigger unclear)",
+      "Childhood severe allergic reaction requiring hospital admission (~age 6)"
+    ],
+    "medications": [
+      "Salbutamol inhaler (regular, for asthma)",
+      "Antihistamines (intermittent, for peanut allergy \u2014 specific agent unknown)"
+    ],
+    "allergies": [
+      "Peanut allergy (known, lifelong)",
+      "Suspected prawn/shellfish allergy (current presentation)"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "Alcohol mentioned in context of previous episode (~1 year ago) \u2014 patient states she was quite drunk at the time",
+      "occupation": "Employed (presentation occurred just after work)",
+      "living_situation": "Alone initially; mother arrived during consultation",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Suspected anaphylaxis \u2014 acute allergic reaction to prawns with progressive angioedema of lips, throat tightening, dyspnoea and dizziness; background of known food allergy (peanut) and asthma; previous probable anaphylactic episode"
+    ],
+    "management_plan": [
+      "999 called for emergency ambulance \u2014 suspected anaphylaxis communicated",
+      "Patient advised to take antihistamines immediately (mother confirmed available)",
+      "Mother to remain with patient until ambulance arrives",
+      "Advised to attend A&E urgently",
+      "Patient asked to call back after hospital discharge for follow-up"
+    ],
+    "safety_netting": "999 called during consultation. Mother present to supervise. Advised to go straight to hospital via ambulance. To call back after discharge from hospital.",
+    "narrative_note": "24F / Maria / DOB 01/10/1999 \u2014 Babylon remote consultation. HPC: Ate prawn laksa ~19:00 (1st time eating prawns \u2014 usually vegetarian). ~30 mins later developed L corner lip tingling progressing to upper lip angioedema, pulsing and worsening during call. Reports throat tightening, dyspnoea, possible chest tightness, dizziness. No antihistamines immediately to hand (mother arrived mid-consult, has antihistamines). Hx of similar episode ~1 year ago after Chinese meal (woke with swelling + dyspnoea; trigger unclear). Childhood hospital admission for severe allergic reaction age ~6 (mother reported possible injection \u2014 likely adrenaline). PMH: Asthma, peanut allergy. DH: Salbutamol INH (regular), antihistamines PRN (agent unknown). SH: Lives alone; employed; social drinker. Impression: Suspected anaphylaxis \u2014 prawn/shellfish trigger. Plan: 999 called intra-consultation for suspected anaphylaxis. Antihistamines to be taken immediately. Mother staying with patient. A&E attendance via ambulance. Follow-up call requested post-discharge."
+  }
+}

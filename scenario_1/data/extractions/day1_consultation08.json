@@ -1,0 +1,56 @@
+{
+  "cid": "day1_consultation08",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:07:16.542012+00:00",
+  "note": {
+    "presenting_complaint": "Dry, itchy skin on arms and hands",
+    "history_of_presenting_complaint": "26F presenting with dry, itchy, red skin on arms and hands for past few days. Onset coincided with a swimming trip a few days ago. Background of increased work stress (primary school teacher). Has been applying coconut butter with no improvement. No spread to chest, legs, or face. No previous episodes of similar skin problems.",
+    "associated_symptoms": [
+      "Red skin on affected areas",
+      "Fatigue",
+      "No spots",
+      "No fever",
+      "No sweating",
+      "No vomiting",
+      "No loose stools",
+      "No bleeding or discharge from skin"
+    ],
+    "past_medical_history": [
+      "No previous eczema or dermatitis"
+    ],
+    "medications": [
+      "Microgynon (combined oral contraceptive pill)"
+    ],
+    "allergies": [
+      "Lactose intolerance"
+    ],
+    "family_history": [
+      "Father: asthma",
+      "Mother: hay fever"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Minimal / not significant",
+      "occupation": "Primary school teacher",
+      "living_situation": "Lives alone",
+      "other": [
+        "No recreational drug use",
+        "Increased work-related stress reported"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Dermatitis \u2014 likely contact/irritant, possibly triggered by swimming or stress"
+    ],
+    "management_plan": [
+      "Patient information leaflet on dermatitis",
+      "Topical steroid cream for inflammation",
+      "Emollients to be applied regularly throughout the day for dry skin",
+      "OTC antihistamines (chlorphenamine/Piriton or loratadine) for itch",
+      "Paracetamol not indicated"
+    ],
+    "safety_netting": "Return for review next week if symptoms not improving.",
+    "narrative_note": "26F / Fiza. HPC: Dry, itchy, red skin arms and hands x few days. Onset ~after swimming. Background work stress (primary school teacher). Tried coconut butter \u2014 no benefit. No spread beyond arms/hands. No spots, no fever, no sweating, no discharge from skin. Mild fatigue noted. No N&V, no loose stools, waterworks fine. PMH: Nil skin Hx (no eczema/dermatitis). DH: Microgynon. Allergies: Lactose intolerance. FHx: Father \u2014 asthma; Mother \u2014 hay fever. SH: Lives alone, non-smoker, minimal alcohol, no recreational drugs, primary school teacher. O/E: Remote consult \u2014 no examination possible. Imp: Contact/irritant dermatitis \u2014 swimming and/or stress as likely precipitant. Plan: PIL re dermatitis; topical steroid cream; emollients TDS+; OTC antihistamine (loratadine or chlorphenamine) for itch. Paracetamol not indicated. Safety net: Re-attend next week if not settling."
+  }
+}

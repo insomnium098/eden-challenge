@@ -1,0 +1,55 @@
+{
+  "cid": "day3_consultation04",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:19:33.506133+00:00",
+  "note": {
+    "presenting_complaint": "Shortness of breath, chest tightness, wheezing and coughing on exertion \u2014 worsening over last 2-3 days",
+    "history_of_presenting_complaint": "Amy, 28F, presents with 2-3/7 history of exertional SOB, wheeze and cough. Onset during a run with a friend \u2014 usually able to hold a conversation whilst running but found herself breathless. Now also SOB on brisk walking but not at rest. Using salbutamol PRN with no relief. Using Clenil 2 puffs BD as preventer. Last asthma attack 3-4 years ago \u2014 managed with inhalers only, no oral steroids or antibiotics at that time. No previous hospital admissions for asthma. Last formal asthma review 2 years ago. Asthma previously well controlled until this episode. Normal peak flow ~380; not performed peak flow since onset of current symptoms.",
+    "associated_symptoms": [
+      "Wheeze",
+      "Dry cough \u2014 no sputum production",
+      "Exertional dyspnoea",
+      "No sputum"
+    ],
+    "past_medical_history": [
+      "Asthma",
+      "Probable eczema (using Cetraben and topical hydrocortisone)"
+    ],
+    "medications": [
+      "Salbutamol inhaler (blue) \u2014 PRN",
+      "Clenil (beclometasone, brown inhaler) \u2014 2 puffs BD",
+      "Cetraben (emollient)",
+      "Hydrocortisone (topical)"
+    ],
+    "allergies": [
+      "Hay fever (seasonal allergic rhinitis)"
+    ],
+    "family_history": [
+      "Brother: asthma",
+      "Sister: eczema"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": [
+        "Exercises regularly \u2014 runs with a friend"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Acute asthma exacerbation (mild-moderate) on background of inadequately reviewed asthma"
+    ],
+    "management_plan": [
+      "Increase Clenil to 4 puffs BD whilst symptomatic",
+      "Salbutamol PRN up to every 2-4 hours if needed",
+      "Book urgent face-to-face GP appointment within next few days",
+      "At face-to-face: clinical examination, peak flow measurement; consider oral steroids and/or antibiotics depending on findings",
+      "If breathing worsens before appointment \u2014 attend A&E immediately without waiting"
+    ],
+    "safety_netting": "Advised to attend A&E if breathing deteriorates despite increased Clenil and frequent salbutamol use, without waiting for GP appointment.",
+    "narrative_note": "Amy, 28F. HPC: 2-3/7 exertional SOB, wheeze and dry cough. Onset whilst running \u2014 unable to talk as usual. Also SOB on brisk walking. Salbutamol PRN ineffective. On Clenil 2 puffs BD. No sputum. No fever discussed. PMH: asthma (last attack 3-4 yrs ago \u2014 no oral steroids/hospital admissions), probable eczema. Last asthma review 2 yrs ago, previously well controlled. Normal PF ~380; not checked since symptoms. DH: salbutamol, Clenil, Cetraben, topical hydrocortisone. Allergies: hay fever; NKDA. FH: brother asthmatic, sister eczema. SH: exercises/runs regularly. Remote consultation \u2014 no examination. Imp: mild-moderate asthma exacerbation. Plan: increase Clenil 4 puffs BD; salbutamol up to 2-4 hourly PRN; urgent F2F GP appt \u2014 peak flow, examine, consider oral steroids/ABx. Safety net: A&E if worsening before appt."
+  }
+}

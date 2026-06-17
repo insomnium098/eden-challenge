@@ -1,0 +1,407 @@
+{
+  "consultation_id": "day5_consultation03",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Consultation note \u2014 day5_consultation03\nPatient: Valerie \u00b7 DOB 19/09/1993 \u00b7 64 Cliveden Place, South Wimbledon\nClinician: Dr Smith (Babylon). Identity + confidential setting confirmed.\n\nBackground (prior record): No past psychiatric history/significant anxiety. FH: mother has had depression. Lives with parents (supportive). No regular meds, no known allergies recorded.\n\nPC: Feeling anxious over last few months \u2014 nervous every morning, even about leaving the house; now worrying her. Unsure who to speak to, so checking with GP.\n\nHPC \u2014 Anxiety (building up):\n- ~2/12 hx; coincides with starting new job (fashion retailer, head office, never worked retail before) \u2014 really stressful; boss not very nice; dreads going in/seeing her; worries if doing well.\n- Does not want to go to work in morning; can't get up. On leaving work worries about everything she has done.\n- Sleep: bed 10-11pm, lies awake all night for hours, ~3-4hrs shallow sleep. Wakes before alarm with palpitations, panicking about being late.\n- Palpitations: ~2/12 only, in mornings \u2014 when thinking going to be late or has overslept (as so tired). Rapid, irregular, last couple of mins up to ~10 min (the other day holding chest). Painful when heart beating fast, otherwise no chest pain. One episode worried going to have heart attack. Not sure if stress or heart problem.\n- Eating: no change, eating regularly (?more chocolate as feeling down).\n- Energy: very low in daytime.\n- Mood/anhedonia: no enjoyment in anything \u2014 not only the job; on edge whole time. Avoids friends/going out (feels won't have as much fun, now not enjoying it, doing it less). Gets down in mood, worried about everything, feels down/unhappy even at weekends.\n- Previously enjoyed running + tennis; doing less now.\n- No panic attacks. Has not missed any workdays (thinks would add to problem) but worsening/building up, so seeking help.\n- Other triggers: public transport stressful anyway (esp tube), but mainly focused around work.\n- Not felt like this before; does not know when last felt herself.\n\nRisk: No suicidal thoughts, nothing that extreme \u2014 but does not want to go on like this. Good support system / good family.\n\nSH: Lives with parents. Alcohol: a lot Fri/Sat (probably over limit those days), ~glass wine during week. Occasional smoker. No drugs.\n\nFH/insight: Spoke to her mother (who has had depression), who recommended seeing GP. Does not feel she has depression \u2014 feels it's more stress. Happy to try talking therapy (never done before).\n\nImpression: Anxiety, likely work-related, with low mood/depressive features. Palpitations most likely anxiety-related.\n\nPlan:\n- Self-refer to NHS talking therapies (CBT) \u2014 link to be sent.\n- Online self-help resources in interim (details to be added).\n- Sleep hygiene info added to notes.\n- Basic bloods to exclude organic cause for palpitations; general practitioner follow-up ~1 week after bloods to review results.\n- Medication option discussed but not started in first instance.\n- Safety-net: call back if anxiety worsening / unable to cope with work or daily activities / not improving.",
+  "critical_coverage": [
+    {
+      "item": "Feeling anxious",
+      "covered": true,
+      "evidence": "Feeling anxious over last few months"
+    },
+    {
+      "item": "*last few months",
+      "covered": true,
+      "evidence": "anxious over last few months"
+    },
+    {
+      "item": "*nervous every morning",
+      "covered": true,
+      "evidence": "nervous every morning"
+    },
+    {
+      "item": "*even leaving house",
+      "covered": true,
+      "evidence": "even about leaving the house"
+    },
+    {
+      "item": "*it is now worrying her",
+      "covered": true,
+      "evidence": "now worrying her"
+    },
+    {
+      "item": "2 months history",
+      "covered": true,
+      "evidence": "~2/12 hx"
+    },
+    {
+      "item": "*coincides with starting new job",
+      "covered": true,
+      "evidence": "coincides with starting new job"
+    },
+    {
+      "item": "**really stressful",
+      "covered": true,
+      "evidence": "really stressful"
+    },
+    {
+      "item": "**boss not very nice",
+      "covered": true,
+      "evidence": "boss not very nice"
+    },
+    {
+      "item": "* you dread going in",
+      "covered": true,
+      "evidence": "dreads going in"
+    },
+    {
+      "item": "**affecting other parts of life now",
+      "covered": true,
+      "evidence": "On leaving work worries about everything; affecting sleep/mood"
+    },
+    {
+      "item": "You do not want to go to work in morning",
+      "covered": true,
+      "evidence": "Does not want to go to work in morning"
+    },
+    {
+      "item": "*cant get up in the morning",
+      "covered": true,
+      "evidence": "can't get up"
+    },
+    {
+      "item": "Cant get to sleep for hours",
+      "covered": true,
+      "evidence": "lies awake all night for hours"
+    },
+    {
+      "item": "*goes to sleep 10/11pm",
+      "covered": true,
+      "evidence": "bed 10-11pm"
+    },
+    {
+      "item": "**lying awake all night",
+      "covered": true,
+      "evidence": "lies awake all night for hours"
+    },
+    {
+      "item": "When does sleep wakes up with heart racing",
+      "covered": true,
+      "evidence": "Wakes before alarm with palpitations"
+    },
+    {
+      "item": "**panicking going to be late",
+      "covered": true,
+      "evidence": "panicking about being late"
+    },
+    {
+      "item": "**wakes before her alarm",
+      "covered": true,
+      "evidence": "Wakes before alarm"
+    },
+    {
+      "item": "*3-4 hours sleep",
+      "covered": true,
+      "evidence": "~3-4hrs shallow sleep"
+    },
+    {
+      "item": "**shallow sleep",
+      "covered": true,
+      "evidence": "shallow sleep"
+    },
+    {
+      "item": "The other day heart racing so much",
+      "covered": true,
+      "evidence": "One episode worried going to have heart attack"
+    },
+    {
+      "item": "*was worried was going to have heart attack",
+      "covered": true,
+      "evidence": "worried going to have heart attack"
+    },
+    {
+      "item": "No change to eating",
+      "covered": true,
+      "evidence": "Eating: no change"
+    },
+    {
+      "item": "**as feeling down",
+      "covered": true,
+      "evidence": "?more chocolate as feeling down"
+    },
+    {
+      "item": "*eating regularly",
+      "covered": true,
+      "evidence": "eating regularly"
+    },
+    {
+      "item": "Palpitations",
+      "covered": true,
+      "evidence": "Palpitations: ~2/12 only"
+    },
+    {
+      "item": "*when thinking going to be late",
+      "covered": true,
+      "evidence": "when thinking going to be late"
+    },
+    {
+      "item": "**or has overslept",
+      "covered": true,
+      "evidence": "or has overslept"
+    },
+    {
+      "item": "***as so tired",
+      "covered": true,
+      "evidence": "as so tired"
+    },
+    {
+      "item": "*rapid heart beat",
+      "covered": true,
+      "evidence": "Rapid, irregular"
+    },
+    {
+      "item": "*not sure if stress",
+      "covered": true,
+      "evidence": "Not sure if stress or heart problem"
+    },
+    {
+      "item": "**or heart problem",
+      "covered": true,
+      "evidence": "or heart problem"
+    },
+    {
+      "item": "*irregular",
+      "covered": true,
+      "evidence": "irregular"
+    },
+    {
+      "item": "*lasts couple of minutes",
+      "covered": true,
+      "evidence": "last couple of mins"
+    },
+    {
+      "item": "**upto 10 minutes",
+      "covered": true,
+      "evidence": "up to ~10 min"
+    },
+    {
+      "item": "***the other day holding chest",
+      "covered": true,
+      "evidence": "the other day holding chest"
+    },
+    {
+      "item": "*only in last 2 months",
+      "covered": true,
+      "evidence": "~2/12 only"
+    },
+    {
+      "item": "*painful when heart beating fast",
+      "covered": true,
+      "evidence": "Painful when heart beating fast"
+    },
+    {
+      "item": "**otherwise no chest pain",
+      "covered": true,
+      "evidence": "otherwise no chest pain"
+    },
+    {
+      "item": "Low energy levels in daytime",
+      "covered": true,
+      "evidence": "Energy: very low in daytime"
+    },
+    {
+      "item": "No enjoyment in anything",
+      "covered": true,
+      "evidence": "no enjoyment in anything"
+    },
+    {
+      "item": "*not only job",
+      "covered": true,
+      "evidence": "not only the job"
+    },
+    {
+      "item": "*on edge whole time",
+      "covered": true,
+      "evidence": "on edge whole time"
+    },
+    {
+      "item": "You avoid friends & going out",
+      "covered": true,
+      "evidence": "Avoids friends/going out"
+    },
+    {
+      "item": "**as not going to have as much fun",
+      "covered": true,
+      "evidence": "feels won't have as much fun"
+    },
+    {
+      "item": "**now not enjoying it",
+      "covered": true,
+      "evidence": "now not enjoying it"
+    },
+    {
+      "item": "**not doing it as often",
+      "covered": true,
+      "evidence": "doing it less"
+    },
+    {
+      "item": "Not missed any workdays",
+      "covered": true,
+      "evidence": "Has not missed any workdays"
+    },
+    {
+      "item": "*you think that would add to the problem",
+      "covered": true,
+      "evidence": "thinks would add to problem"
+    },
+    {
+      "item": "* but worsening & building up",
+      "covered": true,
+      "evidence": "worsening/building up"
+    },
+    {
+      "item": "**so seeking help",
+      "covered": true,
+      "evidence": "so seeking help"
+    },
+    {
+      "item": "No panic attacks",
+      "covered": true,
+      "evidence": "No panic attacks"
+    },
+    {
+      "item": "public transport is stressful anyway",
+      "covered": true,
+      "evidence": "public transport stressful anyway"
+    },
+    {
+      "item": "*but mainly focussed around work",
+      "covered": true,
+      "evidence": "but mainly focused around work"
+    },
+    {
+      "item": "gets down in mood",
+      "covered": true,
+      "evidence": "Gets down in mood"
+    },
+    {
+      "item": "*just so worried about everything",
+      "covered": true,
+      "evidence": "worried about everything"
+    },
+    {
+      "item": "*even at weekends feels down and unhappy",
+      "covered": true,
+      "evidence": "feels down/unhappy even at weekends"
+    },
+    {
+      "item": "Not felt like this before",
+      "covered": true,
+      "evidence": "Not felt like this before"
+    },
+    {
+      "item": "Does not know when last felt herself",
+      "covered": true,
+      "evidence": "does not know when last felt herself"
+    },
+    {
+      "item": "No suidical thoughts",
+      "covered": true,
+      "evidence": "No suicidal thoughts"
+    },
+    {
+      "item": "*but does not want to go on like this",
+      "covered": true,
+      "evidence": "does not want to go on like this"
+    },
+    {
+      "item": "Good support system",
+      "covered": true,
+      "evidence": "Good support system"
+    },
+    {
+      "item": "*good family",
+      "covered": true,
+      "evidence": "good family"
+    },
+    {
+      "item": "Lives with her parents",
+      "covered": true,
+      "evidence": "Lives with parents"
+    },
+    {
+      "item": "alot of alcohol on friday/saturday",
+      "covered": true,
+      "evidence": "Alcohol: a lot Fri/Sat"
+    },
+    {
+      "item": "*probably over limit on those days",
+      "covered": true,
+      "evidence": "probably over limit those days"
+    },
+    {
+      "item": "occ smoker",
+      "covered": true,
+      "evidence": "Occasional smoker"
+    },
+    {
+      "item": "no drugs",
+      "covered": true,
+      "evidence": "No drugs"
+    },
+    {
+      "item": "spoke to her mother",
+      "covered": true,
+      "evidence": "Spoke to her mother"
+    },
+    {
+      "item": "*who had depression",
+      "covered": true,
+      "evidence": "who has had depression"
+    },
+    {
+      "item": "does not feel has depression",
+      "covered": true,
+      "evidence": "Does not feel she has depression"
+    },
+    {
+      "item": "*more stress",
+      "covered": true,
+      "evidence": "feels it's more stress"
+    },
+    {
+      "item": "Happy to do talking therapy",
+      "covered": true,
+      "evidence": "Happy to try talking therapy"
+    },
+    {
+      "item": "*never done it before",
+      "covered": true,
+      "evidence": "never done before"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [
+    "Reported palpitations are irregular with associated chest discomfort and one episode of feared heart attack \u2014 appropriately being investigated with bloods + 1-week follow-up rather than attributed to anxiety alone; do not close out cardiac cause prematurely.",
+    "Ongoing low mood with anhedonia and feeling 'does not want to go on like this' \u2014 suicidal ideation currently denied with good support, but warrants the agreed safety-net and reassessment at follow-up."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "heart racing",
+      "standard": "palpitations"
+    },
+    {
+      "term": "2/12",
+      "standard": "2 months"
+    },
+    {
+      "term": "GP",
+      "standard": "general practitioner"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 75 critical items are supported by the transcript and woven into the note, with no genuine gaps. Patient record corroborated no past psychiatric history, supportive family, and maternal depression; no medications/allergies means no drug-safety conflicts, though the irregular palpitations with chest discomfort and the patient's low mood were flagged for continued vigilance.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

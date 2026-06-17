@@ -1,0 +1,62 @@
+{
+  "cid": "day5_consultation09",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:34:48.473081+00:00",
+  "note": {
+    "presenting_complaint": "Fatigue, generalised aching and feeling run down for ~6 weeks",
+    "history_of_presenting_complaint": "Matt Carter, 34M, presents with 6/52 history of fatigue, generalised aching (shoulders, back, hips, knees) and feeling run down. Last felt well Christmas/New Year. Symptoms began ~2/52 after returning from holiday in the USA (end Jan/start Feb), where he was well and very active. Around mid\u2013end Feb developed a rash on the back of his calf, noticed by his wife; shown photo on phone. Rash was non-itchy, faded spontaneously over ~2/52. This coincided with a sore throat and possibly mild fever. Does not recall a tick bite but was walking in shorts and boots. Reduced appetite with smaller portions but no weight loss. Reduced exercise and concentration. Mental health currently good (previous difficulties but well at present). Able to continue working but less effective and less engaged.",
+    "associated_symptoms": [
+      "Generalised myalgia/arthralgia \u2014 shoulders, back, hips, knees",
+      "Resolved rash on posterior calf (mid\u2013late Feb), non-itchy, spontaneously faded over ~2/52",
+      "Sore throat and possible mild fever coinciding with rash",
+      "Mild headache \u2014 general malaise",
+      "Reduced appetite, smaller portions \u2014 no weight change",
+      "Reduced energy and daytime fatigue",
+      "No current rash",
+      "No joint swelling (hands, wrists, ankles, toes)",
+      "No tingling or numbness",
+      "No visual disturbance",
+      "No respiratory symptoms \u2014 no cough, SOB, phlegm, earache",
+      "No GI symptoms \u2014 no diarrhoea, vomiting, abdominal pain, blood PR",
+      "No urinary symptoms \u2014 no dysuria, haematuria",
+      "No difficulty swallowing"
+    ],
+    "past_medical_history": [
+      "Asthma \u2014 well controlled",
+      "Hayfever"
+    ],
+    "medications": [
+      "Preventer inhaler (ICS) \u2014 morning and night",
+      "Cetirizine (OTC antihistamine) \u2014 occasional use"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Not clearly established \u2014 no explicit answer given",
+      "alcohol": "Occasional",
+      "occupation": "Works for a health technology company",
+      "living_situation": "Lives with wife",
+      "other": [
+        "Recent travel to USA (end Jan/start Feb)",
+        "Active walker; walking in shorts and boots during US trip and generally"
+      ]
+    },
+    "examination_findings": [
+      "Remote consultation \u2014 no direct examination performed",
+      "Patient showed photo of resolved calf rash"
+    ],
+    "impression": [
+      "Possible Lyme disease \u2014 history of migratory erythema-migrans-type rash on posterior calf following walking in USA, associated fever and sore throat, subsequent systemic fatigue and polyarthralgia over 6/52",
+      "Differential: other infective/post-infective cause of fatigue; haematological/biochemical cause of fatigue to be excluded"
+    ],
+    "management_plan": [
+      "Blood tests: FBC, LFTs, U&Es, TFTs, and Lyme disease serology",
+      "To book bloods via support line",
+      "Telephone follow-up ~1/52 after bloods received",
+      "If Lyme serology positive: course of specific antibiotics to be prescribed"
+    ],
+    "safety_netting": "Patient to book blood tests via support line. Telephone follow-up arranged approximately 1 week after bloods. If Lyme disease confirmed on serology, antibiotics will be prescribed at that point.",
+    "narrative_note": "34M. HPC: 6/52 fatigue, generalised myalgia/arthralgia (shoulders, back, hips, knees), feeling run down. Last well Christmas/NY. Symptoms began ~2/52 after return from USA holiday (end Jan). Mid\u2013end Feb: developed non-itchy rash on posterior calf noticed by wife, faded spontaneously ~2/52; coincided with sore throat and possible mild fever. Walked in shorts/boots in USA \u2014 no recalled tick bite. Reduced appetite, no weight loss. Continues working but less effective. MH currently good. No resp, GI or urinary sx. No current rash, no joint swelling, no neuro sx. PMH: asthma (well controlled), hayfever. DH: ICS preventer inhaler bd, cetirizine OTC. SH: works in health tech, lives with wife, active walker, recent travel USA, occasional alcohol. Imp: ? Lyme disease \u2014 EM-type rash post US travel + systemic sx; other infective/haematological cause to exclude. Plan: bloods \u2014 FBC, U&E, LFT, TFT, Lyme serology. Book via support line. Tel f/u ~1/52 post results; antibiotics if Lyme confirmed."
+  }
+}

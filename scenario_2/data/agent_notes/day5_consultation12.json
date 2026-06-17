@@ -1,0 +1,40 @@
+{
+  "consultation_id": "day5_consultation12",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Mary Smith, 28F. Designer. Lives with partner.\n\nPresenting complaint: Headache, onset yesterday mid-morning.\n\nHistory of presenting complaint:\n- L-sided occipital headache, throbbing, built up gradually, intense\n- Unusual \u2014 no prior headaches. Severity 8/10\n- No nausea, vomiting, tingling, numbness or weakness\n- No blurred vision, no photophobia, no eye pain\n- No fever, shivers or sweats, no rash\n- Eating/drinking OK; slept through the night\n- No diurnal variation; no change with posture/cough/sneeze\n- Took Nurofen (ibuprofen) yesterday \u2014 no relief\n- No identifiable triggers; no increased stress, diet or lifestyle change\n- Not affecting work; no time off\n\nPast medical history: Nil. No asthma, no stomach problems.\nMedications: Ibuprofen (over the counter, yesterday only). No regular meds.\nAllergies: None reported.\nFamily history: Mother \u2014 hypertension, migraines.\nSocial history: Non-smoker, no alcohol, no recreational drugs.\nObs: Blood pressure not checked recently (not measured this consult).\n\nImpression: New-onset throbbing unilateral headache in 28F, no red-flag features elicited. FHx migraine. Likely primary headache.\n\nPlan:\n- Switch to stronger regular analgesia (in place of ibuprofen, not concurrently), taken with food\n- May take paracetamol alongside\n- Rest and good hydration\n- Safety net: call back if worsening, not settling in 1\u20132 days, recurrent episodes, or new red-flag symptoms (fever, rash, vomiting, neck stiffness)",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Prescribed 'stronger analgesia' is not named in the transcript and cannot be fully verified for interactions/contraindications \u2014 ensure the chosen drug is recorded. No recorded allergies or regular meds, so no specific contraindication identified.",
+    "If the new agent is an NSAID, ensure it replaces rather than adds to ibuprofen (advice given was correct: take instead of, not concurrently with, ibuprofen).",
+    "Blood pressure not measured despite new-onset headache and maternal hypertension \u2014 consider arranging a BP check."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    }
+  ],
+  "summary": "No clinician checklist was available, so critical-item coverage could not be validated; the note reflects only transcript-supported content. The patient record (no prior conditions, no regular meds, no allergies) was consistent with the consultation and added no new prior context. Safety flags note the unnamed 'stronger analgesia' could not be fully checked for interactions and that BP was not measured despite new headache plus maternal hypertension.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

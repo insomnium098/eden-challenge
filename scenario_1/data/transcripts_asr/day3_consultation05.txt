@@ -1,0 +1,181 @@
+Patient: Hello.
+Doctor: Hello, hi, I'm Dr. Jacob and welcome to Babylon. How are you doing?
+Patient: I'm okay, thank you. I'm not feeling quite great actually.
+Doctor: I'm okay.
+Doctor: All right. I can't see your face properly.
+Doctor: Just, yeah, that's it. That's good. Thank you.
+Doctor: So I'm sorry to hear that, but just before we start,
+Doctor: is it all right if you could confirm your name for me, please?
+Patient: I'm Mary Jane Gray.
+Doctor: Database?
+Patient: Date of birth, 1980.
+Doctor: Okay. And your address for me, please?
+Patient: I live on SW40NG.
+Doctor: That's correct. And just to confirm that you're in a secure location and we can have a confidential conversation.
+Patient: Yeah.
+Doctor: Okay. So you've mentioned that you're feeling dizzy, is it?
+Doctor: Yes.
+Patient: Yeah, I'm feeling very sick. It's probably because I'm feeling dizzy.
+Patient: My room is sort of spinning and I can't walk properly.
+Doctor: Okay.
+Patient: Well, I can walk properly but not straight and my ears are buzzing a bit.
+Patient: I'm just feeling a bit off.
+Doctor: Okay, it's buzzing. So when did it all start?
+Patient: It started probably about two hours ago maybe, but I had a similar sort of thing about a month ago.
+Patient: But I didn't really think anything of it because it settled quite quickly.
+Patient: This has been going for a bit more now.
+Doctor: Okay. So you said you mentioned it started a few hours ago.
+Patient: Yeah.
+Doctor: So how did it start? What were you doing?
+Patient: I was actually making my husband some breakfast.
+Patient: I just suddenly felt very fuzzy and dizzy and a bit shaky.
+Doctor: Okay. So you mentioned the lack of the room spinning around.
+Patient: Yeah.
+Doctor: Okay. And how long does it last for? Or is it there now, continuously now?
+Patient: Yeah, it's there the whole time.
+Doctor: So it's there now for the past three months.
+Doctor: For the past two hours, you'd say. Yeah.
+Patient: Yeah.
+Doctor: Okay. Did you have any kind of viral illness in the recent past couple of weeks?
+Patient: No.
+Doctor: No cold, cough, nothing?
+Patient: No, I've been pretty healthy I think. Yeah.
+Doctor: Yeah. Okay.
+Doctor: You mentioned that you have some ear buzzing kind of thing.
+Doctor: Any kind of ear pain or ear discharge, anything like that?
+Patient: No, nothing.
+Doctor: Okay. Do you have a temperature at all?
+Patient: I don't think so.
+Doctor: Okay. Right.
+Doctor: You also mentioned that you can walk, but you're not walking straight. Why is that?
+Patient: No.
+Doctor: Is it because it feels like the room?
+Patient: I think just because the room feels like it's moving a bit.
+Doctor: That's why you feel like you're a bit unsteady. Yeah.
+Patient: My legs and arms and everything are working fine.
+Patient: I just don't feel like I'm stable. The room is spinning.
+Doctor: So there's no weakness of your arms and legs. Okay.
+Patient: No.
+Doctor: Okay. Right.
+Doctor: So you mentioned you had something like this a month ago.
+Doctor: So how long did that episode last for?
+Patient: No.
+Patient: Probably only about five, ten minutes.
+Doctor: Okay. Right.
+Doctor: And do you have any problems hearing at the moment?
+Doctor: Like, is it muffled or something?
+Patient: No.
+Patient: It's just a bit of a buzzy noise in my ears, but otherwise I can hear everything.
+Doctor: Okay. Right here.
+Doctor: Okay. So have you been physically sick?
+Patient: No, but I am feeling very sick.
+Doctor: Nausea. Okay.
+Patient: Yeah.
+Doctor: Right here.
+Doctor: And I don't have much information of your past medical history.
+Doctor: So is there any medical conditions you'd like to tell me?
+Doctor: Surgical medical conditions?
+Patient: I've had premature ovarian failure and I've taken HRT.
+Doctor: Okay.
+Doctor: HRT and premature ovarian failure.
+Doctor: Okay.
+Doctor: And any other medications at all?
+Patient: No.
+Doctor: Okay.
+Doctor: Do you have any allergies at all?
+Patient: No.
+Doctor: Okay.
+Doctor: Right.
+Doctor: Okay.
+Doctor: So talking to you today,
+Doctor: in the most common diagnosis we would see,
+Doctor: we are suffering from,
+Doctor: at the moment, is something called labyrinthitis.
+Patient: Okay.
+Doctor: Yeah.
+Doctor: Okay.
+Doctor: That's when your middle ear,
+Doctor: there is some inflammation going on there and there is some
+Doctor: imbalances in the crystals there in your middle ear.
+Doctor: Okay.
+Patient: Yeah.
+Doctor: So what the most important treatment is actually giving you some
+Patient: Yeah.
+Doctor: kind of middle ear sedatives so that you won't feel as if you're
+Patient: Yeah.
+Doctor: going around in a boat kind of feeling.
+Patient: Yeah.
+Doctor: Okay.
+Doctor: So that's what we need to start because to actually make you able to
+Patient: Yeah.
+Patient: Yeah.
+Doctor: function a bit more, we'll start doing certain medications.
+Patient: Yeah.
+Doctor: I would still like you to be seen by one of our doctors to take a look
+Patient: Yeah.
+Doctor: inside your ears to just make sure.
+Patient: Yeah.
+Doctor: So this is like just symptomatic relief.
+Patient: Yeah.
+Doctor: Like if you have a fever, we just give paracetamol.
+Patient: Yeah.
+Doctor: So just to make you able to come and see one of the doctors and things
+Patient: Yeah.
+Doctor: like that.
+Doctor: While you're with the doctors, we'd like to do your blood pressure,
+Patient: Yeah.
+Doctor: just examine how you're walking and everything is.
+Patient: Okay.
+Doctor: Okay.
+Doctor: While you're waiting on seeing the doctor,
+Doctor: if you develop any weakness of your legs or arms or a sudden headache,
+Patient: Yeah.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: any of those symptoms, or you start being violently sick with it,
+Doctor: then you would need to take your blood pressure to A&E.
+Patient: Yeah.
+Doctor: Okay.
+Doctor: But if not, wait for the appointment for the doctor to examine you
+Doctor: and we'll take it from there.
+Doctor: So I'll send the prescription across to your pharmacy.
+Doctor: It looks like it's the Lloyd Pharmacy on our system.
+Patient: Yeah.
+Doctor: Is that correct?
+Doctor: Yeah.
+Doctor: So we'll send you across that prescription.
+Doctor: It's called Chemital.
+Doctor: Yeah.
+Doctor: It's one tablet three times a day.
+Patient: Yeah.
+Doctor: So I'll give you about 10 days' worth.
+Patient: Yeah.
+Doctor: In the interim, obviously, in the next few days,
+Doctor: you'll get to see one of our doctors and we'll have to just take it from there.
+Patient: Okay.
+Patient: Thank you so much.
+Doctor: Any questions at all?
+Patient: Can you take...
+Patient: Do you need to take those tablets with food
+Patient: or can you just take them anytime?
+Doctor: It doesn't really matter.
+Doctor: You can take it because sometimes, you know,
+Doctor: you get the symptoms as soon as you wake up,
+Doctor: so probably you'll feel a bit sick to eat and everything,
+Doctor: so you might as well just take the tablets.
+Patient: Okay.
+Patient: Okay.
+Patient: That's great.
+Patient: Thank you so much.
+Patient: That's so helpful.
+Doctor: Just make sure you call support to book that appointment.
+Doctor: Okay?
+Patient: I will.
+Doctor: Okay.
+Patient: Thank you very much.
+Doctor: Bye now.
+Doctor: Bye.
+Patient: Bye.
+Doctor: Bye.
+Doctor: Bye.
+Doctor: Bye.

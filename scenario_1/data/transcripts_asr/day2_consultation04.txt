@@ -1,0 +1,184 @@
+Doctor: Hi there, good morning.
+Patient: Hello.
+Doctor: I'm Dr. Dean Mizner from GPAT, nice to see you.
+Patient: Nice to meet you.
+Doctor: Okay, so before we start your appointment, could I please confirm your full name and date of birth?
+Patient: My name is Tracy Chaplin and my date of birth is.
+Doctor: Just tell me how old you are.
+Patient: I'm 45.
+Doctor: Okay, could you confirm the first line of your address and your postcode?
+Patient: 15 Babylon Street.
+Patient: W65.
+Doctor: That's great, okay thank you.
+Doctor: Are you in a private place where you're okay to speak at the moment?
+Patient: Yes.
+Doctor: Okay, fantastic.
+Doctor: Alright, so tell me what's been going on, you said you were a bit short of breath, is that right?
+Patient: Yeah, yeah.
+Patient: Feeling very sort of breathless recently.
+Patient: I feel like I don't know whenever I like breathe deeply.
+Patient: I sort of catches in the right hand side of my back.
+Doctor: Right, okay, okay. And how long has this been going on for now?
+Patient: Just just a day really.
+Doctor: Right, okay. Any other symptoms at the same time that you've had this pain?
+Patient: Well, I've got a bit of a slight fever and I like I coughed up a bit of blood on two occasions.
+Doctor: Right, okay. Okay, alright, it might all be connected then.
+Patient: That means.
+Doctor: And yesterday, before all of this, were you completely fine?
+Patient: Yeah, yeah, kind of.
+Patient: I sort of feel my heart beating.
+Patient: But other than that, no, sort of fine.
+Doctor: Okay, so you can feel your heart beating a bit faster, do you think, than normal?
+Patient: I don't know. I can just sort of feel it more.
+Doctor: Sure.
+Patient: But I've also been feeling a bit like a bit tired at work.
+Patient: Haven't really been exercising has been a bit difficult because I've been feeling tired.
+Patient: And, yeah, performing daily activities has been a bit harder than usual.
+Doctor: Okay, alright. And how long has that been for, the tiredness and not wanting to exercise?
+Patient: Only after only for a couple of weeks or so.
+Doctor: A couple of weeks.
+Doctor: A couple of weeks, okay. And the last day or so, that's when you get the cough and the pain in the side, and you've coughed a lot of blood.
+Patient: Yeah.
+Doctor: Okay, alright. You said you felt a bit warm, have you measured your temperature at all?
+Patient: With the back of my hand, yes.
+Doctor: It just feels hot with that, okay, fair enough.
+Doctor: Okay, and now can I just ask, do you smoke at all?
+Patient: No.
+Doctor: What do you work as?
+Patient: I work in an office, just a desk job.
+Doctor: Okay, alright. And do you live alone?
+Patient: Yes.
+Doctor: Yeah. In a flat or a house?
+Doctor: Okay. Do you have any pets?
+Patient: Cat.
+Doctor: A cat, okay. Are you on any medication at all, regular medication?
+Patient: Yeah, methotrexate, methotrexate.
+Doctor: Methotrexate, okay. What are you on that for?
+Patient: I've got SLE.
+Doctor: SLE, okay. Do you have any other diagnoses, any other illnesses at all?
+Patient: No.
+Doctor: Right, okay. And do you have any allergies to any medication?
+Patient: No.
+Doctor: Any other allergies at all?
+Patient: No.
+Doctor: Okay. So, you're on, you're taking methotrexate at the moment, when was the last time you had methotrexate?
+Patient: This morning.
+Doctor: Oh, you had it this morning, okay, alright, alright.
+Doctor: Okay, a couple of things I'd like to do in order to try and get an idea of how unwell you are, okay.
+Doctor: The first thing I'd like to do is to try and measure your pulse.
+Doctor: So, the way we're going to do this is that, if I can get you to try and locate the pulse in your wrist.
+Doctor: Not everyone can do this, so don't worry if you can't.
+Doctor: But if you can tell me whether you can feel the regular pulse, it's just under the thumb.
+Doctor: If you put your fingers up and down like that, you might be able to feel the pulse.
+Patient: Yeah.
+Patient: I've got it.
+Doctor: You've got it, okay. Are you sure?
+Patient: Yeah.
+Doctor: Alright, so what I'm going to do is I'm going to tell you when to start counting and when to stop counting, okay.
+Doctor: So, I'll just get my stopwatch up.
+Doctor: Okay, so if you can, you've still got the pulse?
+Patient: Yeah.
+Doctor: Okay, so if you can start counting now, please.
+Patient: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+Doctor: If you can stop now, I think that was about 11 or 12.
+Doctor: So, that would make your heart rate about 66 to 74. That's okay, good. Fantastic.
+Doctor: And the next thing I'd like you to try and do, okay, it depends on the lighting, so it may not be possible.
+Patient: Yeah.
+Doctor: But the next thing I'd like to try and do is just get you to squeeze the tip of your finger
+Doctor: and then let me see how quickly the redness comes back.
+Patient: Yeah.
+Doctor: Okay, so if you can see what I'm doing now, my fingers come up right behind the screen.
+Patient: Yeah.
+Doctor: I'm squeezing it, okay. Just watch me first.
+Patient: Yeah.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: I'm squeezing it and then you can see that it goes pale and then it goes back to the normal red colour, okay.
+Doctor: So, if I can get you just to put your finger up to your camera and then with the other hand just try and squeeze it.
+Patient: Yeah.
+Patient: Yeah.
+Patient: You've got very good circulation.
+Doctor: Okay, perfect. That's great. Thank you so much.
+Doctor: The last thing I'd like to do is I'd like you to try and have a look down your throat.
+Doctor: Okay, are you doing this consultation via a phone or a laptop?
+Patient: Phone.
+Doctor: A phone.
+Patient: Rested it on my laptop, so I think we're good to go.
+Doctor: So, say that again.
+Patient: I've got it rested on my laptop, but I can...
+Doctor: Okay, fine, okay. So, if you position your device up above your head, put your head back, mouth open wide,
+Doctor: and let me see if I can have this. That's fantastic. Say, ah.
+Doctor: Ah.
+Doctor: Perfect. Thank you for that. Excellent.
+Patient: Lovely.
+Doctor: Okay, last thing is if I can get you to feel inside your neck, just on the sides here, okay, by your Adam's apple.
+Doctor: Tell me whether you can feel any enlarged glands or not.
+Patient: No, they feel pretty normal to me, I think.
+Doctor: Okay.
+Doctor: Alright.
+Doctor: Now, sorry, I've forgotten your name.
+Patient: Doris.
+Doctor: Doris. Okay, Doris.
+Doctor: So, Doris, what I think we need to do is this sounds like you might have a chest infection, okay?
+Doctor: If you're coughing up blood and you're feeling your heart racing, I think you need to be examined today.
+Patient: Yeah.
+Doctor: Someone needs to listen to your chest and maybe check your blood pressure as well and check that you're stable.
+Patient: Hey.
+Doctor: I have to say examining you now, from what limited examination I could do online,
+Doctor: everything does seem to be okay in terms of you don't seem acutely unstable.
+Patient: Yeah.
+Patient: Yeah.
+Doctor: However, if you've got this kind of pain when taking a deep breath in and you're coughing up blood,
+Doctor: we do need to assess you to figure out whether you have a pneumonia or chest infection,
+Doctor: and that would involve someone listening to your chest with a stethoscope.
+Patient: Yeah.
+Doctor: You may need an antibiotic.
+Doctor: There's one thing I need to ask you. Have you been on any long-haul flight recently?
+Patient: No, no.
+Doctor: No. Okay.
+Doctor: Have you ever had any clots in your legs or clots in your lung, blood clots?
+Patient: Not that I know of, no.
+Doctor: No. Okay. Anyone in the family have that?
+Patient: No.
+Doctor: No. Okay.
+Doctor: All right. What I think we'll do is we'll arrange for you to get reviewed in a clinic today, okay?
+Doctor: I would like someone to listen to your chest and to check your blood pressure and to recheck your pulse as well.
+Doctor: Just make sure and check your temperature. Make sure all those parameters are okay.
+Doctor: You may well need an antibiotic, okay?
+Doctor: Do you have any allergies to any antibiotics?
+Patient: No.
+Doctor: No. Okay.
+Doctor: I'm not going to prescribe anything for you now because I think you need to have that basic assessment first
+Doctor: before we proceed to the next step, but that's what I would predict the next step might be.
+Patient: No.
+Doctor: I'm going to leave a number in the notes for this appointment for you to ring our support team,
+Doctor: and then they will book you in for a face-to-face appointment with one of our GPs today,
+Patient: Okay.
+Doctor: and then they'll do that assessment, and then we'll take it from there, okay?
+Doctor: Okay.
+Patient: But we don't think I'm dying of lung cancer.
+Doctor: Given the way in which you have presented now, just one day with a fever and this slight pain
+Doctor: concurrent with the blood and the phlegm, that's not usually how lung cancers present.
+Doctor: They're more insidious over a longer period of time with other symptoms.
+Doctor: However, we might need to get some investigations to exclude that.
+Doctor: It depends on the examination findings we'll receive.
+Patient: Okay.
+Doctor: Are you worried about lung cancer?
+Patient: Well, you know, you start coughing up blood and you think you're going to die of lung cancer, so...
+Doctor: Sure.
+Doctor: Just remind me how old you are again. I'm sorry.
+Patient: 45.
+Patient: 45.
+Doctor: Forty-five. Okay.
+Doctor: It's something we do need to be cognizant of, okay?
+Doctor: And we may end up having to do a follow-up chest x-ray if things don't settle down.
+Doctor: But at the moment, it seems more like a chest infection rather than a lung cancer.
+Patient: That's good to know.
+Doctor: That is good to know, yes, because that's easier to treat.
+Doctor: But we still need to make sure that things are okay, because chest infections can become nasty as well.
+Patient: Yeah.
+Doctor: It can lead to infection inside the body. We want to avoid that as well.
+Doctor: So let's get you checked out today, and hopefully we can put your mind to rest and get you on the right course of treatment.
+Patient: Thank you very much.
+Doctor: All right, you're welcome. All right, take care then. All the best.
+Doctor: Bye.

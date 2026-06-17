@@ -1,0 +1,127 @@
+Patient: Hello.
+Doctor: Hi there, it's Dr Smith from Babylon. Hi, can you confirm your name, date of birth and
+Patient: Hi there.
+Doctor: your home address please?
+Patient: Yeah, it's Matt Carter and it's 14th of August 1989.
+Patient: What was the last bit?
+Doctor: Your address.
+Patient: It's 1 Babylon Avenue.
+Doctor: Are you in a private place where you can have a consultation today? What can I do for you?
+Patient: Yes.
+Patient: And it come in.
+Patient: I don't really know what's been going on, but it's just aching all over.
+Patient: Definitely the last six weeks, it might have been slightly longer than that, but it's just sort of feeling really tired, run down.
+Doctor: Okay, so when do you think you were last well?
+Patient: Where are we now?
+Patient: Definitely Christmas, New Year, I felt relatively well, I think.
+Patient: So since then, actually, yeah, I was on holiday in the States and yeah, it probably coincided with some time around then, end of January, start of Feb.
+Doctor: So do you think it started when you were on holiday or after you got back?
+Patient: Probably a couple of weeks after I got back.
+Doctor: Were you well when you were on holiday? Did you get any infections, chest infections,
+Patient: Yeah, I had a great time, very active.
+Doctor: diarrhoea, vomiting, anything like that?
+Patient: No, not that I recall.
+Patient: Yeah, not.
+Patient: No, the symptoms sort of all started afterwards.
+Doctor: Okay, so just tell me what symptoms you've been having. In terms of just your general
+Doctor: health, any persistent cold symptoms or earaches, sore throat, chest, cough, shortness of breath,
+Doctor: phlegm, anything like that?
+Patient: No.
+Doctor: Any change in your weight at all? Are you eating different amounts? Any difficulty swallowing
+Patient: I don't think so. I'm probably less hungry, but no, no weight change, just a bit.
+Patient: Yeah, probably slightly smaller portions or more of an effort to actually eat everything that's in front of me.
+Doctor: in your throat or abdominal pain? Any change in your bowel habit, diarrhoea, vomiting or
+Patient: No.
+Doctor: blood in the stool? Any difficulty passing urine or blood in the urine? Okay, and any
+Patient: No.
+Patient: No, that's all fine.
+Doctor: other general symptoms like rashes or... Okay. Okay. Okay, yeah, whereabouts was it?
+Patient: I don't have any rashes now.
+Patient: In fact, I've got a photo on my phone, if that's helpful.
+Patient: I can try and show you, hang on.
+Patient: Because this, yeah, this was weird.
+Patient: This sort of came up and then disappeared after a couple of weeks.
+Patient: Where's the light?
+Patient: Can you see that?
+Patient: I think sort of calf, back of my calf, because I didn't notice it, my wife noticed it actually.
+Doctor: When did you first notice it?
+Patient: Probably around the end of February, the middle to end of Feb.
+Patient: And then it, like, it didn't actually cause too much itching or anything at the time, and it faded over a couple of weeks, I guess.
+Doctor: Did you have any fevers at that time?
+Patient: To be honest, that actually coincided with a bit of a sore throat I had.
+Patient: So possibly a little bit feverish, but I sort of put it down to that.
+Doctor: Do you know where you got that when it started? Had you been walking? Did you get any bites
+Doctor: that you noticed?
+Patient: I definitely, like, I do quite a lot of walking, and we did quite a lot while we were out on holiday as well.
+Patient: But definitely, yeah, I mean, I don't recall anybody, I don't remember seeing anything fitting, but you often like, yeah, as you're walking through.
+Patient: I was in shorts and boots, but you feel the other bit.
+Doctor: Okay, whereabouts were you in the States?
+Patient: And just sort of near your stomach.
+Doctor: Okay, and any headaches, blood, vision, tingling, numbness?
+Patient: And no, sort of headache, maybe in just generally feeling a bit crappy.
+Doctor: And have you been able to go to work as usual?
+Patient: I've been going to work, I don't know how effective it's been, but yeah, I've been.
+Doctor: And what's your job?
+Patient: And I work for a health technology company, actually.
+Doctor: Okay, and has your concentration been affected or your
+Doctor: tiredness levels in the daytime at work?
+Patient: Yeah, definitely sort of tired and, yeah, less energy, sort of, probably less engaged than I would normally be.
+Doctor: Have you been able to exercise okay?
+Patient: Not as much. I don't know if it's I haven't been able to, or I've just been a bit lazy with it.
+Doctor: Okay, and how's your mental health, your stress levels?
+Patient: I'm not exercising as much as I would normally.
+Patient: I look pretty good at the moment, actually.
+Patient: Like, previously, that has been an issue, but other than sort of physically feeling a bit crappy, I'm, yeah, in a pretty good place.
+Doctor: Okay, apart from that rash, any other rashes on your skin or swelling of your joints or pain in
+Doctor: your joints?
+Patient: Yeah, sort of aching shoulders, back, the hips, knees, but sort of, yeah, not anywhere.
+Doctor: Any swelling that you've noticed? Your hands, wrists, ankles, toes?
+Patient: No, no, no.
+Patient: No.
+Doctor: Okay, and any other significant medical problems in the past?
+Patient: I mean, hay fever, asthma and hay fever, if they count.
+Doctor: Okay, any flare-ups over asthma recently?
+Patient: No, I'm pretty well controlled, I think.
+Doctor: Do you take any regular inhalers or other medication?
+Patient: Yeah, I've got one of those preventers, I think, yeah, which I take quite a day, but I've not used much.
+Patient: I have, I've been using the everyday for the morning and night, but not the W12.
+Doctor: Okay, and any, do you take any other medications?
+Patient: No, not the W12.
+Patient: I take one of the anticoagulants.
+Patient: It might be Irazine.
+Patient: Irazine, can I get that from, just from the pharmacy?
+Doctor: Yeah, that's fine. And do you smoke? Drink any alcohol?
+Patient: Next.
+Patient: Sorry, occasionally, that one.
+Doctor: Okay, and who do you live with at home?
+Doctor: Okay, and sorry. So with this rash, we would need to investigate whether this has been a contributing
+Patient: Just my wife.
+Doctor: factor to your symptoms. And just because of your symptoms, which have been ongoing for six weeks,
+Doctor: that's obviously quite a long time to notice a change in your energy levels. I think it's
+Doctor: important to get some blood tests checking all the normal things like liver, kidneys, blood count,
+Doctor: etc. But also some more specific things like a bacterial infection you can sometimes get,
+Doctor: including one that you can get which can produce a rash like that.
+Doctor: So that would involve blood tests. Are you happy to do that?
+Patient: Yeah.
+Patient: What's the infection?
+Doctor: Well, you can get a bacterial infection caused, it's called Lyme disease, but you can get a rash
+Patient: Yeah.
+Doctor: like that from a tick bite. So that's something we would do a test for as well. And if that comes
+Patient: Okay.
+Patient: Okay.
+Doctor: back positive, then there are specific antibiotics that we would give you to treat it.
+Doctor: So it's definitely worth checking for but we would also check just for other things,
+Doctor: which can cause reduced energy tiredness and aching, but persistent over six weeks.
+Patient: Okay.
+Doctor: So if you're happy to do that, if you book that through the support line,
+Doctor: and then when you've had the test arrange a follow up about a week after, after you've had the test done.
+Patient: Okay, so do the test first and then, and that follow up, we can just do over the phone again.
+Patient: Or, yeah.
+Doctor: Yeah, we can do that over the phone to start with. Okay.
+Patient: Excellent.
+Patient: That's really helpful.
+Patient: Thank you very much.
+Patient: Oh, sorry, he broke up a bit.
+Doctor: Any other questions? Okay, that's great. Take care.
+Patient: Oh, no, not.
+Patient: Okay, thank you.

@@ -1,0 +1,63 @@
+{
+  "cid": "day3_consultation09",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:21:59.981062+00:00",
+  "note": {
+    "presenting_complaint": "Left arm numbness and tingling with mild weakness, progressive over ~2 weeks",
+    "history_of_presenting_complaint": "48F (DOB 16/08/1976) presenting with 2/52 progressive numbness and tingling in left arm. Started boxing classes a few weeks ago; initially mild tingling which has worsened to numbness involving the elbow, forearm, and hand (2nd, 3rd, 4th fingers, palmar surface). Mild left hand weakness noted \u2014 difficulty playing piano keys, though able to grasp a glass. Also reports L shoulder pain on active movement during boxing. Tried massage and warm baths without improvement. Separately, a few weeks ago had a transient episode of left visual field loss lasting ~20 minutes, which resolved after sleeping. ~1/12 ago had a severe flu-like illness lasting ~2 weeks following a social event with alcohol. Intermittent fatigue-type headaches. Fatigue noted, e.g. unable to get to gym this morning. Initially mentioned jaw pain on online triage form \u2014 patient clarified this was a mis-submission and not her primary concern.",
+    "associated_symptoms": [
+      "Tingling in 2nd, 3rd, and 4th fingers of left hand (palmar surface)",
+      "Mild left hand weakness",
+      "Left shoulder pain on movement",
+      "Transient left visual field loss ~20 mins, self-resolved",
+      "Intermittent fatigue-type headaches",
+      "Fatigue",
+      "Right hand knuckle pain (boxing injury)",
+      "No neck pain",
+      "No leg weakness \u2014 walking normal",
+      "No fits or loss of consciousness",
+      "No worsening of visual symptoms since initial episode"
+    ],
+    "past_medical_history": [
+      "Generally well, no known chronic medical conditions",
+      "Recent viral/flu-like illness ~1/12 ago, lasting ~2/52"
+    ],
+    "medications": [
+      "Ibuprofen OTC PRN (for muscle soreness and right knuckle pain)",
+      "Vitamin D",
+      "Iron supplements (GP-prescribed but taken inconsistently)",
+      "Melatonin PRN (sleep)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Father: hypothyroidism, autoimmune condition (unspecified)",
+      "Mother: type 2 diabetes, hypertension, hypercholesterolaemia",
+      "No known neurological conditions in family"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "Social drinker; reports one episode ~1/12 ago of uncharacteristically heavy drinking at a work colleague's anniversary celebration",
+      "occupation": "Working full time (works long hours)",
+      "living_situation": "",
+      "other": [
+        "Exercises regularly \u2014 attends boxing classes and gym",
+        "Started boxing classes a few weeks ago",
+        "Plays piano"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Possible multiple sclerosis (MS) \u2014 progressive left arm numbness/weakness with transient left visual field loss (possible optic neuritis episode) and fatigue raises concern for demyelinating disease",
+      "Peripheral nerve injury secondary to boxing (lower on differential given visual symptoms)"
+    ],
+    "management_plan": [
+      "Urgent neurology referral arranged",
+      "Likely brain MRI as part of neurological workup",
+      "No medications prescribed at this stage \u2014 firm diagnosis required before initiating treatment (e.g. steroids for acute relapse)",
+      "Patient counselled regarding possibility of MS and that early treatment options exist"
+    ],
+    "safety_netting": "Advised to attend A&E if: weakness progresses to legs, worsening or new headaches with vomiting, seizures/fits, or worsening visual symptoms.",
+    "narrative_note": "Mary Smith, 48F (DOB 16/08/1976). HPC: 2/52 progressive L arm numbness and tingling following commencement of boxing classes. Numbness in elbow, forearm, and hand; tingling in 2nd-4th fingers palmar surface. Mild L hand weakness (difficulty with piano; grip intact). L shoulder pain on movement. No neck pain. Walking normal, no leg weakness, no fits. Tried massage and warm baths \u2014 no improvement. Episode a few weeks ago of transient L visual field loss ~20 mins, self-resolved after sleep. Intermittent fatigue-type HA. Fatigue. Recent viral illness ~1/12 ago, 2/52 duration, following alcohol excess at social event. Jaw pain on triage form was mis-submission. // PMH: nil significant. // DH: ibuprofen PRN, vit D, iron supplements (intermittent), melatonin PRN. // Allergies: none discussed. // FH: father \u2014 hypothyroidism + unspecified autoimmune; mother \u2014 T2DM, HTN, hypercholesterolaemia. No family Hx neurological disease. // SH: works FT (long hours), exercises regularly (boxing, gym), plays piano, social alcohol use. // O/E: remote consultation \u2014 no examination performed. // Impression: ?MS \u2014 combination of progressive UL weakness/numbness, transient monocular visual loss (?optic neuritis), and fatigue concerning for demyelinating disease. // Plan: urgent neurology referral; brain MRI expected; no medications commenced pending diagnosis. Safety-netted: A&E if leg weakness, worsening HA/vomiting, fits, or worsening visual symptoms."
+  }
+}

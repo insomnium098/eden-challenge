@@ -1,0 +1,147 @@
+Doctor: Hello. Hello, can you hear me okay? Okay, great. I am, yes, Dr Sood here, Oscar. How
+Patient: Hello there.
+Patient: Yes, I can hear you. Are you the doctor?
+Doctor: can I help you this afternoon? Okay, do you want to tell me a bit more about it? When
+Patient: I'm contacting you because I've been quite short of breath lately.
+Doctor: did it all start? Okay. Okay. Okay. Is there anything you're particularly worried
+Patient: Well, it seems to have been slowly getting worse over the last couple of weeks.
+Patient: It's become quite troublesome in the last few days.
+Patient: Normally I can walk to the shops without a problem, but now I'm having to sit down and catch my breath.
+Patient: I'm even starting to get a bit breathless just about the house.
+Patient: And it's got me worried.
+Patient: You know what's going on?
+Doctor: about? Okay. Right. Right, okay. So you mentioned you've been feeling short of breath for the
+Patient: Well, I've.
+Patient: I've got heart failure.
+Patient: I was told that a while ago and I got a bit breathless.
+Patient: I was first diagnosed and put on some that helped, but I'm a bit worried it's getting worse.
+Doctor: last couple of weeks, but maybe the last couple of days it's got a bit worse and you're
+Patient: No pain in my chest.
+Doctor: now feeling more breathless or kind of minimal exertion you mentioned. Have you noticed any
+Doctor: other symptoms at all with your breath? So, for example, any pain in your chest? Okay.
+Patient: I've got a bit of a dry cough, but it's not too troublesome.
+Doctor: And how's your general health otherwise? Are you feeling weak, lethargic? Okay. Okay. What
+Patient: I'm feeling a little run down, but otherwise, otherwise pretty normal.
+Patient: I've noticed my ankles are bigger.
+Patient: It's just like it's sort of swollen up a bit.
+Patient: Kind of.
+Patient: Yeah, both ankles. Yeah, it's a bit embarrassing.
+Doctor: else? Okay. I can imagine. Yeah. And again, over how long has this, have you noticed this
+Doctor: for? Last few days. Okay. And is this something that you've had before in the past? Okay.
+Patient: I kind of noticed it the last few days.
+Patient: I think my ankles did swell up a bit last time the heart failure was a problem.
+Doctor: Okay. Fine. Okay. So just to really recap, so really in the last couple of weeks, you've been
+Doctor: feeling breathless, but worse in the last couple of days. You mentioned you had a bit of a dry
+Doctor: cough and some swelling in your ankles, but importantly, no chest pain. And have you noticed
+Doctor: your heartbeat racing at all? So palpitations or skipped heartbeat? Okay. And any temperatures or
+Patient: No, not really.
+Doctor: fevers? Okay. And how about your appetite? Are you eating and drinking okay? Okay. And your water
+Patient: No.
+Patient: Yeah, that's fine.
+Doctor: works? Are you passing urine okay? Yeah. Sure. Okay. All right. Fine. So moving on to your past
+Patient: Yeah, yeah. I usually pee a lot.
+Patient: The drugs.
+Doctor: medical history, you mentioned heart failure. Any other medical history I should be aware of?
+Patient: Well, I was told I had like, they called it like a small heart attack about five years ago.
+Patient: I had chest pain and they took me to hospital, but then I just got better.
+Doctor: Okay. Okay. When you say small heart attack, did they give you a name for what happened,
+Doctor: a name of a diagnosis? It's more hard to say. Okay. Was it like angina or? Okay.
+Patient: I can't remember.
+Patient: They just called it something like that.
+Patient: A small heart attack.
+Patient: No, they said they it seemed it was like more than angina.
+Patient: But I didn't, but I only had to stay in hospital for a few days.
+Doctor: Okay. Okay. Okay. You've been okay since then. Okay. All right. So apart from the heart,
+Patient: And yeah, I've been okay since then.
+Doctor: the heart problems, the heart failure, any other problems I should be aware of?
+Patient: No, I think I'm otherwise I'm okay.
+Doctor: Okay. Do you take any regular medications apart from your diuretics that you're taking? Do you
+Doctor: know which ones? Do you know which dose you're taking? One second. No problems. Any other
+Patient: Yeah, I take something called ferozomib.
+Patient: I can't remember.
+Patient: I'm sorry, doctor.
+Patient: I'd have to check.
+Patient: Yeah, I take aspirin.
+Doctor: medications? Okay. Metoprolol, was it? Sorry, the connection is not very good. Okay. Thank you.
+Patient: And Zoprelol.
+Patient: Zoprelol.
+Doctor: Yep. Great. All right. Any allergies at all? Any medications? No. Okay. And is there anything in
+Patient: And simvastatin.
+Patient: No, no allergies.
+Doctor: the family that's important for me to know? Any family history of medical problems,
+Patient: No allergies.
+Doctor: heart problems, lung problems? I'm sorry to hear that. How old was your father when he passed away?
+Patient: My father died of a heart attack.
+Patient: He was early 60s.
+Doctor: Anything else I should be aware of? Okay. Is your mother still with us? Okay. All right.
+Patient: My mother had osteoporosis.
+Patient: Yeah, she's still living.
+Doctor: And socially, sir, just tell me a bit more about your situation at home. Who lives at home with
+Patient: I live on my own.
+Patient: I've got two cats.
+Doctor: you? You've got two cats. Okay, great. Do you have names? Okay. So this is you and your cats.
+Patient: They're my family.
+Patient: They're called Holly and Tim.
+Doctor: And in terms of day-to-day, are you working at the moment? Okay. And how is that? Is that
+Patient: I work part-time as a lorry driver.
+Patient: It's okay.
+Patient: Yeah, like when I'm working, it's pretty exhausting.
+Patient: I guess I'm a bit worried that if I get sick, I won't, if I get more sick, then I won't be able to work properly.
+Doctor: Yeah, this is certainly a consideration, isn't it? So let's try and get you better soon so it
+Doctor: doesn't have any impact on your job. And do you find yourself doing a lot of antisocial hours?
+Patient: Yeah.
+Doctor: Do you do a lot of night driving, weekend driving? Okay. Okay. All right. And what about smoking and
+Patient: Oh, no, I only take shifts during the day.
+Patient: I don't like working at night.
+Doctor: alcohol, sir? Because it can sometimes be very important when it comes to heart problems. Do
+Doctor: you smoke at all? So you used to smoke. How many did you smoke a day on average? And how many years
+Patient: Not anymore.
+Patient: Yeah.
+Patient: Oh, it's about a pack a day.
+Patient: Pack in a day.
+Doctor: was that for? Okay. Well done for stopping. It must have been very difficult for you. Well done
+Patient: Oh, that was a good 25 years.
+Doctor: for stopping. And what about alcohol? Okay. Do you do much in the way of exercise, sir?
+Patient: I don't drink alcohol.
+Patient: I try and walk to the shops at least once a day.
+Doctor: Okay. Okay. Right. Okay. And certainly now with your symptoms, you said you're getting more
+Patient: But that's about it.
+Patient: Yeah, I don't go running like I used to when I was young.
+Doctor: and more like this, even walking to the shop, she said. Right. So based on your history and having
+Patient: Yeah.
+Doctor: listened to your story, I wonder whether you've had a flare up of your heart failure, sir, which
+Patient: Hmm.
+Doctor: can sometimes happen. So it seems like your heart's not pumping as well as it should be. And
+Patient: What's going on?
+Doctor: obviously having diagnosed with heart failure, there's obviously the first thing that comes to
+Doctor: my mind. Now there's a couple of options to move forward. Given that you're otherwise well at the
+Patient: Hmm.
+Doctor: moment and having examined you, your chest and your saturations and blood pressure are all okay,
+Doctor: I'm quite happy to increase your dose of Fruzomide. Maybe rather than one tablet a day,
+Doctor: we can give you two tablets a day for the first few days and see how you're getting on. I think
+Patient: Okay.
+Patient: Okay.
+Patient: If you think that would be bad.
+Doctor: it's definitely worth treating your symptoms, but what we should also think about is maybe doing a
+Doctor: couple of other tests, like a blood test and maybe an echocardiogram of your heart to see
+Doctor: how well your heart's pumping. Is that something you've had? Yeah. So an echo scan, it's a jelly
+Patient: Okay.
+Patient: What does that mean?
+Doctor: scan of your heart. You may have had this done before when you were diagnosed and it's just to
+Doctor: get a good... Sorry? Okay, fine. That's something I can organise for you today and it may take a
+Patient: Oh, yes, I remember now.
+Doctor: week or two weeks for that to be organised. But I think certainly in the meantime, let's get a
+Doctor: blood test done. We can check your full blood count, look for signs of anemia. We can have a
+Doctor: check of your kidney function and we can definitely increase your Fruzomide to one
+Doctor: tablet twice a day. But we'd like you to come back and see me in about a week's time to see
+Doctor: how you're getting on. Does that sound reasonable? And of course, in the meantime, if you are getting
+Patient: I think that sounds like a good plan.
+Doctor: more unwell, so if you're getting more breathless or you're having any other symptoms like chest
+Doctor: pain or palpitations or dizziness, then you can say, I want you to give me a call sooner than
+Doctor: that. And we can have a chat on the phone as well. Okay. Do you have any questions for me?
+Patient: Okay, I'll see how I get on.
+Patient: I think that's all pretty clear.
+Patient: Thank you very much, Doctor.
+Doctor: Great. No, I wish you all the best. Have a good day. Okay. Thank you.
+Patient: Okay.
+Patient: See you soon.

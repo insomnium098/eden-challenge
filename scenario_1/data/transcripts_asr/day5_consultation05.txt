@@ -1,0 +1,113 @@
+Doctor: Hi there, I'm Dr. Smith from Babylon. Hi, can you just confirm your name, date of birth and your address please?
+Patient: Hi. Yes, so I'm Nicola and I'm living in Italy.
+Doctor: Are you in a private place so you can have a consultation today?
+Patient: Sorry?
+Doctor: Are you in a private place so you can have a consultation today?
+Patient: Yes. So I've had pain in my lower tummy in the last two days. I feel kind of hot and sweaty.
+Doctor: What can I do for you?
+Doctor: Okay, and any pain like this in the past?
+Patient: Not yet, no.
+Doctor: Okay, can you just describe to me whereabouts it is?
+Patient: So, what, sorry?
+Doctor: Can you describe to me whereabouts the pain is?
+Doctor: Is it there? Yep. Is it in the middle or to one side?
+Patient: So it's in the lower tummy?
+Patient: No, in the middle.
+Doctor: In the middle. Okay, and any other symptoms along that with that? Have you had any nausea and vomiting?
+Patient: No, just a bit nausea but no vomiting.
+Doctor: Okay, any change in your bowel habit recently or any diarrhea, constipation?
+Patient: I had been constipated in the last week but now it's fine.
+Doctor: When did you last go to the toilet?
+Patient: Sorry?
+Patient: Like two hours ago?
+Doctor: And was it normal? Any blood in the stool?
+Patient: Yeah.
+Patient: So there was some, like, slight blood in the urine but, like, it was a little bit pink but...
+Doctor: Okay, and has this ever happened in the past before?
+Patient: No.
+Doctor: Right, any pain when you pass water?
+Patient: No, it's fine.
+Doctor: Are you having to go more often than normal?
+Patient: Yeah, a little bit but I'm also drinking a lot in these days.
+Doctor: Okay, any pain when you pass water?
+Doctor: Are you more thirsty than normal?
+Patient: Yeah.
+Doctor: And you said you felt hot and cold. Have you measured the temperature?
+Patient: Yes, I measured it but it's fine, like, around 30 seconds.
+Doctor: What was it? 37. Have you measured it at any other time when it's been raised?
+Patient: Yeah.
+Patient: Sorry?
+Doctor: Have you measured it at any other time when it's been raised?
+Patient: No, no, I just measured, like, one hour ago.
+Doctor: Okay, that's fine. And are you getting any pain higher up in your stomach, any acid coming up into your throat or anything like that?
+Patient: No, no, nothing of that, like, just a bit of nausea but not vomiting.
+Doctor: Okay, and any other discharge below?
+Patient: No.
+Doctor: Okay, and have you been abroad recently?
+Doctor: No, and no similar problems to this before?
+Patient: No, no.
+Patient: No.
+Doctor: Have you had any other medical problems in the past?
+Patient: No, no, nothing, sorry.
+Patient: I mean, depends, but, like, normal stuff, like, cold, flu.
+Doctor: Okay, nothing significant. Any allergies to medications?
+Patient: Yes, amoxicillin?
+Doctor: Okay, do you take any regular medications?
+Patient: No.
+Doctor: Any over-the-counter medications?
+Patient: No, I've had just the implant, contraceptive implant, but, like, for one year, now no more.
+Doctor: Okay, and do you have regular periods?
+Patient: Yeah.
+Doctor: Any bleeding in between periods or after intercourse?
+Patient: No, no, no.
+Patient: That's, like, yeah, no.
+Doctor: Right, and you haven't felt shivery or sweaty? You said you had felt a bit sweaty.
+Patient: Yeah, a bit of sweat, yeah.
+Doctor: Okay, and any back pain or strong smell to the urine?
+Patient: No back pain.
+Patient: No, I typically don't suffer from back pain, so no.
+Doctor: Right, okay. Anyone in your family had any medical problems before?
+Patient: So, actually, my mom had breast cancer, but, yeah, not so important.
+Patient: I mean, just, like, the beginning, it was cured in time.
+Doctor: Okay, and who do you live with at home?
+Patient: Sorry?
+Doctor: Who do you live with at home?
+Doctor: And do you smoke or drink alcohol regularly?
+Patient: With my parents?
+Patient: Yes.
+Doctor: How much in a normal week?
+Patient: So, I don't smoke, I drink alcohol, let's say, four times per week.
+Doctor: And how much?
+Patient: Yeah, a beer, like, per time, let's say, on average.
+Doctor: What per time?
+Patient: Let's say a beer, four times a week, on average.
+Doctor: Okay.
+Doctor: Right, okay.
+Doctor: So it may be possible that you might be having an infection in the urine.
+Patient: Yeah.
+Patient: Uh-huh.
+Doctor: If you feel like you're going, you're having a little bit of difficulty when you're passing urine.
+Patient: Yeah.
+Doctor: So it might be worth taking a three-day course of antibiotics to clear that.
+Patient: Uh-huh.
+Doctor: But if the pain is getting worse or you have a high temperature or back pain or develop any new symptoms,
+Doctor: or you feel like it's not getting better, then we should speak to you again because we might need to see you face-to-face for an examination.
+Patient: Uh-huh.
+Patient: Uh-huh.
+Doctor: Have you allocated a pharmacy with Babylon?
+Patient: Uh, yes.
+Doctor: Okay, so are you happy to take a course of antibiotics if I send it through to the pharmacy?
+Patient: Uh, yeah, that's fine, if it helps, yeah, okay.
+Doctor: Okay, so I can do that for you.
+Doctor: Start taking them as soon as you get them. It's just twice a day for three days.
+Patient: Okay.
+Doctor: If your pain is getting worse or you get new symptoms, just contact us straight away.
+Doctor: Or if you're getting a recurrence of the same problem again.
+Patient: Uh-huh.
+Patient: Uh-huh, okay, sure.
+Doctor: Okay.
+Doctor: All right then, have you got any other questions?
+Patient: Okay.
+Patient: No, that's fine, yeah.
+Doctor: Okay, thanks a lot. Bye.
+Patient: Thank you, bye.

@@ -1,0 +1,81 @@
+Patient: Hi.
+Doctor: Hi. Hi, how are you? Okay. My name is Dr. Gohan. I'm one of the 15 that worked at Babylon.
+Patient: Yeah, I'm all right, thanks, although I'm actually feeling a little bit wheezy, like
+Patient: ...
+Doctor: Can I confirm your name and date of birth, please? Okay. And are you in a space that's
+Patient: Yeah, my name is Tina Smith, and I'm 40 years old.
+Doctor: quiet and private? Okay. And you mentioned that you're wheezy. Can you tell me a little
+Patient: Yeah, yeah, yeah, I'm just in my room.
+Patient: Yeah, so it started, like, about two days ago.
+Patient: I don't know if it's because, you know, I was, like, cleaning the house, and, like,
+Patient: all this dust came out of the carpet, and, you know, I've always thought that maybe you've
+Patient: got an allergy to, like, dust or something, so I don't know if it was triggered by that.
+Patient: You know, two days later, it's still not gotten any better, so I'm just getting a little
+Patient: bit worried about it now.
+Doctor: bit about that? Okay. So you were cleaning the house two days ago, and that's when it
+Doctor: first started? Did the wheezing start suddenly or was it gradual? And has it got worse over
+Patient: Yeah, that's right.
+Doctor: the past two days? Okay. And have you taken anything for the wheeze? Okay. So, and the
+Patient: Yeah, so it gets a bit worse at night, I find.
+Patient: No, no, I haven't, actually.
+Doctor: wheeze has been getting worse, and today you're particularly worried. Is it because you're
+Doctor: finding it hard to breathe or finding it hard to talk? Okay. Okay. And when you can breathe
+Patient: Yeah, yeah, a bit of both, actually.
+Patient: So I'm feeling, like, a little bit short of breath, and actually, when I'm, you know,
+Patient: talking to my friends and stuff, finding that sometimes I'm unable to complete my sentences,
+Patient: it can get really bad, yeah.
+Doctor: and you take a deep breath, do you notice any pain? Okay. And have you noticed yourself
+Patient: No, no, no pain.
+Doctor: feeling dizzy or the room spinning more than normal? Okay. And have you been eating and
+Patient: No, no dizziness, none of that.
+Doctor: drinking okay, particularly water? Okay. And are you normally fit and well, or do you have
+Patient: Yeah, yeah, I think I'm having, like, you know, four or five glasses a day, yeah.
+Doctor: any other medical problems? And when you get hay fever, do you take medications for it?
+Patient: Well, actually, I used to have, like, a bit of asthma as a child, and also in the summer
+Patient: I sometimes get hay fever.
+Patient: Not really.
+Doctor: Okay. And your asthma, did it resolve when you were a child? Okay. So do you still have your
+Patient: I think mostly, yeah.
+Patient: I mean, sometimes when I run for, like, long periods, it can start up a bit, but I have
+Patient: like an asthma and hay fever.
+Doctor: inhalers? Okay. But you don't see your doctor regularly for asthma? Okay. And apart from this,
+Patient: I think I might have one from, like, a couple of months ago.
+Patient: No, I don't.
+Doctor: do you know if you're allergic to anything? Okay. And how far are you away from a doctor's
+Patient: Not that I know of.
+Doctor: surgery at the moment? How far are you away from a doctor's surgery at the moment? Okay,
+Patient: Sorry, could you repeat that?
+Patient: So, maybe a minute's drive away.
+Doctor: good. So given that you've had a history of asthma when you were a child, and you get hay
+Doctor: fever sometimes in the summer, your shortness of breath. Hi, I've lost video signal. Can you
+Doctor: still hear me? Okay. So given you've got a history of asthma and hay fever, this could be one of two
+Patient: Yeah, we just turned off the video.
+Doctor: things. But we want to rule out asthma or an allergy first. So what you need is visit one
+Patient: Okay.
+Patient: Okay.
+Doctor: of our clinics so we can do some more tests. So the first thing we would do is use a small device
+Patient: Okay.
+Doctor: on your finger to check the amount of oxygen in your blood. And from that, we can tell if it's
+Patient: Okay.
+Doctor: asthma or something else. Before this happens, if you've got something like an antihistamine,
+Patient: Okay.
+Patient: Right, okay.
+Doctor: which you normally take for hay fever at home, I would take one just in case it is an allergy
+Doctor: you've had from the dust. You might be able to get one on your way to the doctor's surgery. If
+Patient: Okay, yeah, I don't have any antihistamines at home, unfortunately.
+Doctor: not, they can prescribe you one. Yes, and they're normally about four to six pounds. Is there
+Patient: Okay, okay, so I can just get it over the counter then?
+Patient: Great.
+Doctor: anything else that you're particularly worried about or want to ask me? Yes, that is. And you
+Patient: Not really.
+Patient: I mean, I have before taken steroids for asthma.
+Patient: I don't know if that's relevant.
+Doctor: may need to take some steroids now, but we won't be able to know until we've done those tests first.
+Patient: Okay, okay.
+Doctor: Cool. So I'm going to write a letter for your GP just to let him know what's happened. And the
+Doctor: consultation with the GP in person shouldn't take too long. Probably 10 minutes. Cool. You should
+Patient: All right, how long do you think it will take?
+Patient: Okay, that's great.
+Doctor: get the letter over the app and then you can take yourself to the GP. Cool. Okay, bye.
+Patient: All right, thank you very much.
+Patient: Okay, thank you, bye-bye.

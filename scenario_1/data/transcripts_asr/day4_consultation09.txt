@@ -1,0 +1,166 @@
+Patient: Hello? Hi.
+Doctor: Oh, hello. Hi, how are you doing? My name is Joe. I'm one of the doctors here at Babelon.
+Doctor: Can I have your name, please?
+Patient: Yeah, sure. Daniel Rapp.
+Doctor: Hi, Daniel. And your date of birth?
+Patient: Yeah, May 11, 1992.
+Doctor: 92. OK, Daniel. And are you in a comfortable and confidential place to talk?
+Patient: Yeah, totally.
+Doctor: Happy to go ahead. Great. How can I help?
+Patient: Um, yeah, I just, my chest has been feeling really tight.
+Doctor: OK. And how long has this been going on for, Daniel?
+Patient: Uh, for about three hours now.
+Doctor: OK. And so, tight chest, three hours. And so you were born in 92, so it makes you 26.
+Patient: 26, yeah.
+Doctor: And you are, any shortness of breath at all?
+Patient: Yeah, like a little bit, um, yeah, a little bit short of breath. Not too bad.
+Doctor: Any cough, wheeze?
+Patient: Yeah, I'm feeling a bit wheezy as well. This is coughing, coughing, yeah.
+Doctor: Tight cough, yeah. And sore throat, runny nose, sore ears?
+Patient: Yeah.
+Patient: You know, I had a cold last week and it's not as bad as it was, but yeah,
+Patient: I had a sore throat, I had a runny nose, just feeling under the weather.
+Doctor: Are you feeling better now other than the tight chest?
+Patient: I mean, I feel worse, but the runny nose isn't as bad anymore.
+Doctor: Right. OK. But now you've got this. So you've still got symptoms of a cold, essentially.
+Patient: Yeah, the cough's kind of stuck around.
+Doctor: Are you coughing up anything?
+Patient: Uh, no.
+Doctor: And do you have any other medical problems, like asthma?
+Patient: Yeah, yeah, I have asthma. I've had it for a while now, um, and then I have like a hay fever,
+Patient: you know, some allergies, just dust.
+Doctor: OK. Do you have any inhalers or any medications?
+Patient: Um, yeah, so, uh, you know, the, um, uh, Ventolin, it's called, uh, salbutamol.
+Doctor: Yeah.
+Patient: I got that one and then I have a steroid, uh, clenyl, clenyl inhaler.
+Doctor: Clenol Modulate, yeah. OK.
+Patient: Yeah, yeah.
+Doctor: And have you been using Clenol and the Ventolin? And how often have you been using them?
+Patient: Um, well, to be honest, I was away at uni last week and I forgot
+Patient: to bring it with me, so I haven't really in the past week.
+Doctor: Both of them.
+Patient: Because, because, um, sorry, they ran out and I forgot to go and grab the next one
+Doctor: Yeah, sure. OK. All right. So you haven't got any Clenol or any Ventolin at the moment?
+Patient: about a week ago. Yeah.
+Patient: Um, not with me right now. No, I ran out.
+Doctor: OK. All right. And any drug, allergies that you know of?
+Patient: No, no, not allergic to anything. Just like, just the dust and stuff, but nothing, no drugs.
+Doctor: OK, great. Now, do anyone in your family have any medical problems that you know of?
+Patient: Um, yeah, my mom has eczema and my dad has asthma. Oh, when I was young, I also had eczema
+Patient: and I had the milk protein allergy when I was young too.
+Doctor: OK.
+Doctor: So just do you have any other sort of concerns or ideas about what might be going on for this consultation?
+Patient: Um, not really. Like, I feel like asthma is probably a part of it and probably getting my
+Patient: inhalers wouldn't be helpful. Um, it's just kind of scary because I haven't had
+Patient: a time like this where I've been so tight, uh, in a long time.
+Doctor: Yeah, absolutely. I can imagine.
+Doctor: Well, it certainly sounds like you've had this cold, you've got wheezy with a cough, and it's a non-productive cough, and you're short of breath.
+Patient: Yeah. I mean, it gets a little bit worse at night, but basically just pretty consistent.
+Doctor: Is the cough worse at night time?
+Doctor: Yeah.
+Patient: It hasn't gone away.
+Doctor: And you've got this tight chest. But you wouldn't say you've got chest pain, it's more a tight chest, is it?
+Patient: No, not really pain. It's more like tight. It just feels like sometimes I can't get a full
+Patient: breath in, you know, not in a long time. When I was young, a little bit more like
+Doctor: Yeah, sure.
+Doctor: OK. Well, I would quite like to certainly get you some Ventolin, Clenol Modulate.
+Doctor: Have you had asthma exacerbations in the past?
+Patient: back in high school. Um, but I've been pretty good at taking my, my inhalers. So not, not so
+Doctor: Yeah.
+Patient: much anymore. Yeah. When I was in high school, I had to have a tube put down my throat.
+Doctor: Have you ever been to hospital as an inpatient, as in, you know, stayed in there overnight for asthma?
+Doctor: Oh, OK. So you went to hospital and had a...
+Doctor: So you stayed in hospital for a few days, did you, with an asthma exacerbation?
+Patient: Yeah, I did. Yeah.
+Doctor: OK, but currently you're just on Ventolin and Clenol, and you haven't got any of those inhalers at the moment.
+Patient: Yeah, I'd be pretty good. I'd be pretty good just on the clenyl and the salbutamol.
+Doctor: OK. Sorry, how old were you when you had that severe asthma exacerbation?
+Patient: Uh, I think I was like 17, 16, maybe.
+Doctor: OK.
+Doctor: Just to quantify how short of breath you are, I don't suppose you've got a peak flow with you?
+Doctor: No, you won't, hopefully.
+Patient: Yeah.
+Doctor: Are you able to, like, walk up flight of stairs OK, walk on the flat OK, without getting too short of breath?
+Doctor: Or are you short of breath at rest?
+Patient: Uh, I'm definitely not short of breath at rest, like, except for that feeling I was describing.
+Patient: It does, when I'm walking upstairs, I do feel like I have a little bit
+Patient: more short of breath than I would normally be.
+Doctor: Sure.
+Doctor: Yeah, OK, but you're not short of breath at rest at the moment.
+Patient: No, no, no, I'm not.
+Doctor: OK, fine. So what I think, and just to go over, is there anything you had hoped about getting other than a prescription for your inhalers?
+Doctor: Was there anything else that you'd hoped about getting from this?
+Patient: Well, I just want to know that I'm okay to just like keep,
+Patient: I just don't want to have to get, um, that, that intubation again.
+Patient: Uh, I just want to know that I'm okay.
+Doctor: Sure, yeah.
+Doctor: Absolutely. Well, I'm really glad you've talked to me today.
+Doctor: I think what we can do is give you a prescription for some more of the inhalers.
+Doctor: We can get that to you within the hour, I would hope.
+Doctor: And I think the other thing I'd like to do is just give you a dose of steroids.
+Doctor: So these are tablets which you can take for five days, two tablets in the morning.
+Doctor: And that should just dampen down your asthmatic response.
+Doctor: OK, now there are some side effects to the steroids, which I should really tell you about.
+Patient: Okay.
+Doctor: But please read the label that's associated with it.
+Doctor: Don't be too worried about the side effects.
+Doctor: Most of the time, the steroids are very well tolerated.
+Doctor: Have you had them in the past, do you know of?
+Patient: Sorry, sorry, you were cutting in and out a little bit there. What were you saying?
+Doctor: Have you had steroids in the past?
+Patient: Um, I can't remember. Probably.
+Doctor: Probably, yeah.
+Doctor: So they can make your mood change.
+Doctor: It can be slightly low or slightly high.
+Patient: Oh.
+Doctor: It can give you a high blood sugar.
+Doctor: They can also cause rash, nausea, headaches.
+Doctor: But mostly, it's well tolerated and it should help your asthma an awful lot.
+Patient: Okay.
+Doctor: What I'd like to do is send you some prescriptions for your inhalers.
+Doctor: They are ongoing.
+Doctor: So you can, once you get better from this asthma attack,
+Doctor: you can use the Clenol Modulate in the morning with Ventolin as a PRN.
+Doctor: So Ventolin when you need to, when you're getting dizzy.
+Patient: Okay.
+Doctor: If you should start to use the Ventolin more than every three hours at any time,
+Doctor: it's a good idea to seek medical attention.
+Patient: Okay.
+Doctor: So see a doctor in some capacity.
+Doctor: And the other thing I'd like to send you is a spacer,
+Patient: Okay.
+Doctor: which will allow the medication to actually go into your lungs better.
+Doctor: Do you know what a spacer is?
+Doctor: Have you used one before?
+Patient: Yeah, yeah, I, somebody told me how to use it on a while ago. I don't, I don't really use it,
+Patient: to be honest, but I think I do. I have one somewhere.
+Doctor: Have you got one?
+Doctor: Okay.
+Doctor: All right.
+Doctor: Well, I'll send you another one and it has some instructions about how to use it.
+Doctor: But essentially a couple of puffs to prime it inside,
+Doctor: breathing in and out for five or ten breaths.
+Patient: Okay.
+Doctor: Yeah.
+Doctor: So was there anything else that was on your mind
+Doctor: or you're concerned about at this stage?
+Patient: I think you got me covered.
+Doctor: Okay.
+Doctor: And I might give you some time off work as well.
+Doctor: Now you can self-certify for seven days.
+Doctor: But I think I would advise you just to rest a little bit
+Doctor: until you're feeling a bit better, if you're okay with that.
+Patient: Okay.
+Doctor: All right.
+Patient: All righty, well, thank you very much.
+Doctor: No worries.
+Doctor: Any deterioration in your symptoms like worsening shortness of breath
+Doctor: or just generally concerning symptoms, pain in your chest,
+Doctor: tightness, feeling lightheaded,
+Doctor: then seek further medical attention at any time, please.
+Doctor: Okay.
+Patient: All right, sounds good.
+Doctor: Okay.
+Doctor: Thank you.
+Patient: Okay, thank you. Bye-bye.
+Doctor: Bye-bye.

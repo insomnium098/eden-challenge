@@ -1,0 +1,135 @@
+{
+  "consultation_id": "day2_consultation01",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Patient: Jack Smith, DOB 31/10/1990\n\nBackground (from EHR): No recorded prior conditions, regular medications or allergies. EHR notes one previous similar self-resolved episode of left-ear hearing difficulty; does not use cotton buds.\n\nPC: Reduced hearing, left ear, 6 weeks.\n\nHPC:\n- Subjective hearing deterioration, left ear only - right ear fine, ~6 weeks\n- Previous similar episode ~1yr ago, lasted only ~2 days, self-resolved\n- Intermittent tinnitus (ringing) left ear, triggered by watching TV / listening to music\n- Occasional nausea and mild dizziness - off-balance only, NOT true vertigo / room-spinning; \"nothing major\"\n- No otalgia, no discharge, no fever, no itch\n- No chest pain, no palpitations\n- Symptoms intermittent / on-off over the 6 weeks\n- Denies cotton bud use\n\nOn examination: Remote video consultation - ears not examined.\n\nImpression:\n- Left-sided hearing loss + tinnitus + mild vestibular symptoms, 6 weeks\n- Need to exclude impacted wax vs middle ear / balance pathology\n\nPlan:\n- Refer for face-to-face appointment within 4-5 days for otoscopy (with another GP; my notes/question to follow - check ear for physical blockage)\n- Exclude wax / physical blockage first, then consider further causes\n- Tinnitus information leaflet link added to notes; patient advised to read\n- Patient to phone support team to book (number left in notes)\n- Safety net: rebook / request video consult if any problems before the clinic appointment",
+  "critical_coverage": [
+    {
+      "item": "Hearing deteriorated",
+      "covered": true,
+      "evidence": "Subjective hearing deterioration, left ear only"
+    },
+    {
+      "item": "*left ear",
+      "covered": true,
+      "evidence": "left ear only - right ear fine"
+    },
+    {
+      "item": "*6 weeks",
+      "covered": true,
+      "evidence": "Reduced hearing, left ear, 6 weeks"
+    },
+    {
+      "item": "*right ear is fine",
+      "covered": true,
+      "evidence": "left ear only - right ear fine"
+    },
+    {
+      "item": "Ringing with it",
+      "covered": true,
+      "evidence": "Intermittent tinnitus (ringing)"
+    },
+    {
+      "item": "*in left ear",
+      "covered": true,
+      "evidence": "Intermittent tinnitus (ringing) left ear"
+    },
+    {
+      "item": "*intermittent",
+      "covered": true,
+      "evidence": "Intermittent tinnitus; Symptoms intermittent / on-off over the 6 weeks"
+    },
+    {
+      "item": "*triggered by watching tv",
+      "covered": true,
+      "evidence": "triggered by watching TV / listening to music"
+    },
+    {
+      "item": "nausea",
+      "covered": true,
+      "evidence": "Occasional nausea and mild dizziness"
+    },
+    {
+      "item": "dizzy",
+      "covered": true,
+      "evidence": "Occasional nausea and mild dizziness - off-balance only"
+    },
+    {
+      "item": "*not room spinning",
+      "covered": true,
+      "evidence": "NOT true vertigo / room-spinning"
+    },
+    {
+      "item": "No CP",
+      "covered": true,
+      "evidence": "No chest pain, no palpitations"
+    },
+    {
+      "item": "No palpitation",
+      "covered": true,
+      "evidence": "No chest pain, no palpitations"
+    },
+    {
+      "item": "No ear pain",
+      "covered": true,
+      "evidence": "No otalgia, no discharge, no fever, no itch"
+    },
+    {
+      "item": "No dishcarge",
+      "covered": true,
+      "evidence": "No otalgia, no discharge, no fever, no itch"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "No otalgia, no discharge, no fever, no itch"
+    },
+    {
+      "item": "Not itchy",
+      "covered": true,
+      "evidence": "No otalgia, no discharge, no fever, no itch"
+    },
+    {
+      "item": "No cottonbud usage",
+      "covered": true,
+      "evidence": "Denies cotton bud use"
+    }
+  ],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "6/52",
+      "standard": "6 weeks"
+    },
+    {
+      "term": "O/E",
+      "standard": "on examination"
+    },
+    {
+      "term": "Imp",
+      "standard": "impression"
+    },
+    {
+      "term": "F2F",
+      "standard": "face-to-face"
+    },
+    {
+      "term": "ringing",
+      "standard": "tinnitus"
+    }
+  ],
+  "summary": "Checklist validation confirmed all 18 critical items are supported by the transcript and covered in the note, with no genuine gaps. The patient record added only that this is a recurrence of a prior self-resolved left-ear episode (already in transcript) and confirmed no cotton bud use; no allergy/medication safety issues since nothing is being prescribed. I retained \"dizziness (off-balance, not room-spinning)\" rather than the suggested \"lightheadedness\" to preserve the clinically important vertigo distinction.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

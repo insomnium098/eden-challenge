@@ -1,0 +1,51 @@
+{
+  "cid": "day1_consultation01",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:03:08.920760+00:00",
+  "note": {
+    "presenting_complaint": "Diarrhoea for the last 3 days",
+    "history_of_presenting_complaint": "3/7 history of loose, watery stools, passing 6\u20137 times/day. Associated LLQ crampy, intermittent abdominal pain. Vomiting at onset, now resolved. Felt hot/feverish at the start of symptoms (temperature not measured). Feeling weak and lethargic throughout. Reduced appetite but tolerating fluids and light foods (soups, smoothies). Possible trigger: meal at Chinese restaurant approximately 4 days ago. Symptoms affecting day-to-day activities; patient has been continuing to go to work despite symptoms.",
+    "associated_symptoms": [
+      "No blood PR",
+      "No blood in vomit",
+      "No night sweats",
+      "Vomiting at onset \u2014 now resolved",
+      "Low-grade fever/feeling hot at onset \u2014 not measured",
+      "Left lower abdominal crampy pain, intermittent, non-radiating",
+      "Generalised weakness and lethargy",
+      "Reduced appetite",
+      "Tolerating oral fluids"
+    ],
+    "past_medical_history": [
+      "Asthma"
+    ],
+    "medications": [
+      "Inhaler (asthma \u2014 type not specified, well controlled)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Non-drinker",
+      "occupation": "Accountant \u2014 currently attending work",
+      "living_situation": "Lives with wife and two children; one child had vomiting but no diarrhoea; no other household members with same symptoms",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Gastroenteritis \u2014 likely infective (food poisoning; viral vs bacterial)"
+    ],
+    "management_plan": [
+      "Conservative management \u2014 no antibiotics indicated at this stage",
+      "Maintain adequate oral hydration",
+      "Dioralyte (oral rehydration salts) OTC from pharmacy",
+      "Paracetamol 1g up to QDS PRN for fever and weakness",
+      "Advise 2\u20133 days off work to rest while infection clears",
+      "Return in 3\u20134 days if symptoms not improving",
+      "Stool sample and further investigations if symptoms persist beyond that"
+    ],
+    "safety_netting": "Return for review in 3\u20134 days if symptoms have not resolved; if ongoing, stool sample and further investigations to be arranged to exclude other causes.",
+    "narrative_note": "Male presents with 3/7 loose watery stools x6\u20137/day. LLQ crampy abdominal pain, intermittent, non-radiating. Vomiting at onset now resolved. Felt hot at start \u2014 temp not measured. Weak and lethargic. \u2193 appetite but tolerating fluids and light foods. Possible trigger: Chinese restaurant meal ~4/7 ago. No blood PR, no blood in vomit, no night sweats. One child had vomiting, no other household contacts with same illness. PMH: asthma. DH: inhaler (well controlled). SH: accountant, currently attending work, lives with wife + 2 children, non-smoker, non-drinker. Impression: gastroenteritis \u2014 likely food poisoning (viral vs bacterial). Plan: conservative mx; oral hydration; Dioralyte OTC; paracetamol 1g QDS PRN; advise 2\u20133 days off work. Return in 3\u20134/7 if not improving; stool MC&S if ongoing."
+  }
+}

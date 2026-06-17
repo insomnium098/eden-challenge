@@ -1,0 +1,145 @@
+Doctor: Hello. Yes, I think it's a bit better. It's a bit, it's a bit, it's not very clear, but
+Patient: Hello, can you hear me well?
+Doctor: let's continue anyway. Okay, let's start again. So how can I help you, sir? Okay. No, no problem.
+Patient: Okay.
+Patient: Yes, so it's been a few days now. I have like a sore and red skin. It's kind of, it's really itchy and it's like super annoying. So I'd like to find something quick to solve it.
+Doctor: I'm happy to help. Whereabouts on your skin is it affected?
+Patient: Mostly like my chest, my hands, my arms, like really it's super annoying. Like it's itching a lot, like all the time and I can't even sleep at night.
+Patient: Like I really need something quickly to solve it because even at work, like when I'm in the meeting and I have to like think about my work and focus, like actually focus on my work.
+Doctor: Yeah.
+Patient: It's really annoying because I can't actually think about what I have to say. I'm always like disturbed by this disease.
+Doctor: Yeah.
+Doctor: No, no. Okay. I understand this is obviously affecting you and we'll try our very best to
+Doctor: get us sorted out for you. Have you had anything like this before in the past?
+Patient: So yes, earlier I was prescribed for my eczema and they gave me like some cream and something to when I was in the shower, I had to put something.
+Doctor: Okay.
+Doctor: Okay. Did it help?
+Patient: But I mean, at that time, yes, but the symptoms like this symptoms, like when the symptoms appeared again, I tried those and it didn't work.
+Patient: I've tried a few things like I bought like steroid cream at the pharmacy last night, but it apparently didn't help because it's still itching a lot today.
+Doctor: Okay. Okay. Do you remember the name of the cream you bought?
+Patient: Yeah.
+Patient: Steroid cream.
+Doctor: Okay. Okay. Would you say the symptoms are very similar to your eczema symptoms or different?
+Patient: It's much more like itchy and my eczema was more like only in the arms and now it's also on the chest and on the hands as well.
+Doctor: Okay.
+Patient: Like I like, for instance, hiking during the weekends and I can't really do it anymore because it's like very like I wanted to do that last weekend and it was super painful.
+Patient: And I have to take like showers every day to be able to kind of ease this itching part, which is very, very annoying.
+Doctor: No. Well, okay. So you mentioned the itchiness. You also mentioned it's been quite sore.
+Patient: Yeah.
+Doctor: Have you, have you noticed any bleeding or discharge from your skin?
+Patient: Exactly.
+Patient: No.
+Patient: So my skin is a bit cracked in some parts, like kind of cracked, if you see what I mean.
+Doctor: Okay. You haven't noticed any other pus or blood coming out of your skin?
+Patient: But yeah.
+Patient: No.
+Doctor: No. And you mentioned it all started three days ago. Are you, four days ago, are you aware of
+Patient: Four days ago.
+Doctor: any triggers? So anything that you may have done that may have caused your symptoms to start?
+Doctor: So for example, have you changed your shower gel, any clothing? Have you been around anyone else?
+Patient: No, it's actually like it's really annoying because I'm thinking about maybe I should change something because I haven't and I don't understand.
+Patient: And I'm kind of afraid of asking people around me because it's kind of, you know, I don't feel really comfortable asking about these questions.
+Patient: It's kind of intimate.
+Patient: And so your head now.
+Doctor: Hmm. Hmm. No, no. Okay. That's okay. Fine. So just to re-summarize for the last four days,
+Doctor: you've had very itchy skin, very sore skin all over your body, mainly your chest.
+Patient: Yeah.
+Doctor: And did you also mention your arms and legs as well?
+Patient: And no, just the chest, hands and like inside the elbows.
+Doctor: Mainly. Okay. And anything on your face at all? On your face?
+Patient: In my what?
+Doctor: No. Okay. And apart from this, any other symptoms have you noticed? For example,
+Patient: On my face?
+Patient: No.
+Doctor: have you noticed any temperature or fevers?
+Patient: No.
+Patient: No, just the itching.
+Doctor: Itching. Okay. So your, your bowels are working okay. Your chest is okay. No cough,
+Patient: Nothing else.
+Doctor: no breathing difficulties. You're passing urine. Okay.
+Patient: No.
+Doctor: Okay. All right. It's always good to know. So, I mean, do you have any ideas as to what could
+Patient: I think so.
+Doctor: be causing your symptoms? Any ideas as to what could be causing your symptoms?
+Patient: Anyone?
+Patient: So I had eczema before, so maybe it's this, but it seems like more like my eczema was only on the arm.
+Patient: So I'm not sure.
+Patient: I really have no idea.
+Doctor: Okay. No, that's okay. So normally at this stage, I'd like to examine you
+Doctor: to see the rash itself and see exactly what type of rash it is. But from what you've told me,
+Doctor: you mentioned it's, you've got some dry skin and some cracked skin as well. And it's been
+Doctor: very itchy. And so with your, with your, with your, with your, with your, with your, with your
+Doctor: your, your background of eczema. So there's a couple of questions I wanted to ask you,
+Patient: Yeah.
+Doctor: which I completely forgot. My apologies. Apart from the eczema, do you have any other medical
+Doctor: problems I should be aware of? Okay. Not anymore. Okay. And do you take any regular
+Patient: No, I just had asthma in the past, but not anymore.
+Doctor: medications at the moment? Nope. Okay. Do you have any allergies to anything?
+Patient: No.
+Patient: I like.
+Patient: Sorry.
+Doctor: Hello? Oh, can you hear me? Sorry, I think it crashed. Do you have any allergies at all?
+Patient: Hello.
+Patient: Yes.
+Patient: Oh, allergies.
+Patient: No.
+Doctor: No. Okay. And tell me about your, your situation at home. Who do you live with?
+Patient: So I live with a few flatmates.
+Patient: So, you know, I'm 31.
+Patient: I have a full time job.
+Patient: And so I'm living with a few people to save money.
+Doctor: Okay. And what do you do for work?
+Patient: I work at a pharmaceutical company.
+Patient: So it's been a few years now.
+Patient: It's kind of interesting.
+Patient: We're working on a kind of project manager.
+Patient: I mean, do you want to know more about it?
+Doctor: Okay. No, no, no, that's absolutely, that's absolutely fine. Just a couple of questions I
+Doctor: want to ask you, which can sometimes affect your symptoms is, do you smoke at all? No.
+Patient: No.
+Doctor: And do you drink much in the way of alcohol?
+Patient: You know, once in a while, I like hanging out with people once in a while.
+Patient: So, yeah, I'd say a few beers per week, something like this.
+Patient: Nothing crazy.
+Patient: I used to drink a lot more when I was younger, but it's been.
+Doctor: Okay. Okay. Okay. I've got to say at this stage, I've got to say the sound quality is not
+Patient: It's been.
+Doctor: great, but I will continue because we've come this far. So based on everything you mentioned,
+Doctor: I do wonder whether this is a flare up of your eczema. The reason being that you said it's quite
+Doctor: itchy. It's mainly affecting your chest and your back. And having looked at your skin,
+Doctor: the rash does appear quite familiar. You mentioned you eating steroid creams yesterday
+Doctor: from the pharmacy. I wonder whether giving you stronger prescription of a steroid may be
+Doctor: beneficial, which I'm happy to prescribe to you today, as well as I'm going to give you something,
+Patient: OK.
+Patient: OK.
+Doctor: some emollients, which helps moisturize the skin, which you can use in the bath and shower.
+Patient: OK.
+Doctor: And it's definitely worth using that for the first seven to 10 days before we make a decision
+Patient: OK.
+Patient: OK.
+Doctor: on whether it's working or not. It's also worth using antihistamines, which you can sometimes buy
+Doctor: over the counter. Things like loratadine or pyriton, which can help the itchiness of your
+Patient: OK.
+Doctor: skin. And it's also worth keeping a diary of any triggers which are affecting your symptoms,
+Doctor: anything you wear or anything you use in terms of shower gels or soap, because if that's causing
+Doctor: your symptoms, then we need to have a discussion about it next time I see you.
+Patient: OK.
+Patient: Yeah, just I have tried antihistamines lately,
+Patient: but it didn't really help.
+Doctor: Oh, could you say that again? Sorry.
+Patient: I have tried the antihistamines, but it didn't really help.
+Doctor: Okay. Okay. So it's something for you to think about. You can get different type of antihistamines.
+Doctor: I can give you something a little bit stronger today as well. Something like fexofenadine,
+Patient: OK.
+Doctor: which I can give to you today. It's definitely worth trying. It's not going to do you any harm.
+Doctor: But I certainly think using the steroids and the emollients on a regular basis over the next week
+Doctor: to 10 days should hopefully control your symptoms. But do come back and see me next week if things
+Patient: OK.
+Doctor: don't get better. Okay. Do you have any questions for me? Okay. Well, I wish you all the best.
+Patient: That sounds good.
+Patient: And now that's it.
+Patient: Thank you very much.
+Doctor: Okay. Have a good day.
+Patient: Bye.
+Patient: Thank you.
+Patient: Bye.

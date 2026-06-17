@@ -1,0 +1,53 @@
+{
+  "cid": "day1_consultation11",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:08:58.585576+00:00",
+  "note": {
+    "presenting_complaint": "Diarrhoea for 3 days",
+    "history_of_presenting_complaint": "27M with 3/7 of profuse watery diarrhoea, ~hourly when awake. Stools entirely liquid, no solid component. Associated central/lower abdominal cramping (intermittent, 6-7/10), preceding each episode. Nausea and vomiting, particularly triggered by milk. Subjective fever (no formal temp measured). Reduced urinary frequency. Attempting oral fluids but feels they are passing straight through. Ate lunch today but passed loose. Contact history: brother has had similar illness for 5/7, now improving. No identifiable food trigger recalled.",
+    "associated_symptoms": [
+      "No blood PR",
+      "Central/lower abdominal cramping \u2014 intermittent, 6-7/10",
+      "Nausea",
+      "Vomiting (particularly with milk)",
+      "Subjective fever \u2014 no formal temperature taken",
+      "Reduced urinary frequency"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Paracetamol OTC (self-initiated for current illness)"
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "family_history": [
+      "Father: colorectal cancer, stage 3 (current)"
+    ],
+    "social_history": {
+      "smoking": "Social smoker \u2014 occasional cigarettes, mainly Fridays; not regular",
+      "alcohol": "Beer occasionally on weekdays; binge drinking approximately 1-2x/month on weekends",
+      "occupation": "Office worker in government, central London",
+      "living_situation": "Lives with mother and sister; brother lives separately",
+      "other": [
+        "Does not usually eat with family; buys own food",
+        "Has not disclosed current illness to family members"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Infective gastroenteritis",
+      "Dehydration risk given high frequency of loose stools and reduced urine output"
+    ],
+    "management_plan": [
+      "Oral rehydration: plenty of clear fluids",
+      "Dioralyte OTC (oral rehydration salts) \u2014 available from pharmacy without prescription",
+      "Soft bland diet: clear fluids, soup, mash; gradually build up as tolerated",
+      "Continue paracetamol PRN for fever and abdominal pain",
+      "Avoid alcohol",
+      "Review in 48 hours if symptoms not settling; further investigations if dehydration suspected"
+    ],
+    "safety_netting": "If symptoms not improving within 48 hours, patient advised to call back. If signs of dehydration develop, further investigations will be required.",
+    "narrative_note": "27M, video consult. PC: 3/7 profuse watery diarrhoea ~hourly when awake, watery throughout. Associated central/lower abdominal cramping (intermittent, 6-7/10), N+V (worse with milk), subjective fever (no formal temp), reduced urine frequency. No blood PR. Fluids passing straight through; ate lunch today but loose. Contact Hx: brother had similar illness x5/7, improving. No clear food trigger identified. PMH nil. DH: paracetamol OTC only. NKDA. FH: father \u2014 colorectal ca, stage 3 (current). SH: lives with mum and sister; gov't office worker, central London; social smoker (occasional); alcohol occasionally on weekdays, binge 1-2x/month. No formal examination (remote consult). Impression: infective gastroenteritis; risk of dehydration. Plan: Dioralyte OTC, clear fluids, soft diet (soup/mash), build up as tolerated; paracetamol PRN; avoid alcohol. Review/callback if not improving within 48h or if deteriorates."
+  }
+}

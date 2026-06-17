@@ -1,0 +1,6788 @@
+{
+  "cid": "day1_consultation12",
+  "model": "openai:whisper-1",
+  "channels": {
+    "doctor": {
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.020000457763672,
+          "text": "Oh, now it is, yes. Hello. Can you hear me? Okay, great. Hello there. Before I go any further,"
+        },
+        {
+          "start": 8.100000381469727,
+          "end": 16.65999984741211,
+          "text": "can I confirm your name and your age, please? Robert. Okay."
+        },
+        {
+          "start": 20.760000228881836,
+          "end": 25.5,
+          "text": "Okay, great. Excellent. And how can I help you this afternoon, sir?"
+        },
+        {
+          "start": 35.119998931884766,
+          "end": 35.52000045776367,
+          "text": "Okay."
+        },
+        {
+          "start": 35.619998931884766,
+          "end": 39.84000015258789,
+          "text": "Okay, right. Sorry to hear that. Can you tell me a bit more about your diarrhea?"
+        },
+        {
+          "start": 45.599998474121094,
+          "end": 47.0,
+          "text": "Yes."
+        },
+        {
+          "start": 49.84000015258789,
+          "end": 50.220001220703125,
+          "text": "Right."
+        },
+        {
+          "start": 66.31999969482422,
+          "end": 70.31999969482422,
+          "text": "Okay, and you mentioned you've been going to the toilet very often."
+        },
+        {
+          "start": 70.5999984741211,
+          "end": 72.91999816894531,
+          "text": "How many times are you going a day?"
+        },
+        {
+          "start": 76.9000015258789,
+          "end": 82.04000091552734,
+          "text": "Okay, and can you tell me, I know it's not nice to talk about,"
+        },
+        {
+          "start": 82.23999786376953,
+          "end": 87.5199966430664,
+          "text": "but is it quite watery, your stools? Loose? Okay."
+        },
+        {
+          "start": 91.58000183105469,
+          "end": 92.9800033569336,
+          "text": "Any blood in your stools?"
+        },
+        {
+          "start": 95.62000274658203,
+          "end": 101.30000305175781,
+          "text": "Okay, and with the diarrhoea, have you noticed any other symptoms like tummy pain?"
+        },
+        {
+          "start": 108.80000305175781,
+          "end": 109.31999969482422,
+          "text": "Okay."
+        },
+        {
+          "start": 113.5999984741211,
+          "end": 116.27999877929688,
+          "text": "Okay, when you say you can't drink too much, why is that?"
+        },
+        {
+          "start": 133.83999633789062,
+          "end": 139.47999572753906,
+          "text": "Okay, all right. Have you managed to eat anything solid?"
+        },
+        {
+          "start": 151.25999450683594,
+          "end": 152.9199981689453,
+          "text": "Okay, your appetite has reduced, okay."
+        },
+        {
+          "start": 155.3800048828125,
+          "end": 160.5,
+          "text": "With your, the vomiting has now stopped, is that right? You said,"
+        },
+        {
+          "start": 161.33999633789062,
+          "end": 166.13999938964844,
+          "text": "okay, all right. Have you any other symptoms like fever or temperature?"
+        },
+        {
+          "start": 181.5800018310547,
+          "end": 187.33999633789062,
+          "text": "Okay, a little weak, okay, all right. Any headaches or muscle pains?"
+        },
+        {
+          "start": 190.63999938964844,
+          "end": 193.4600067138672,
+          "text": "Okay, all right. And you mentioned three days ago,"
+        },
+        {
+          "start": 193.60000610351562,
+          "end": 196.47999572753906,
+          "text": "what were you doing when the symptoms started? Are you aware of any triggers?"
+        },
+        {
+          "start": 213.83999633789062,
+          "end": 217.67999267578125,
+          "text": "Yeah, did you have any takeaway food or any dodgy restaurant food?"
+        },
+        {
+          "start": 221.72000122070312,
+          "end": 227.52000427246094,
+          "text": "Okay, have you been around anyone unwell with diarrhoea recently, last week or so?"
+        },
+        {
+          "start": 229.77999877929688,
+          "end": 236.32000732421875,
+          "text": "Okay, okay. Right, so moving on, are you otherwise fit and well?"
+        },
+        {
+          "start": 240.0,
+          "end": 242.0800018310547,
+          "text": "Okay, and do you take any regular medications?"
+        },
+        {
+          "start": 256.7200012207031,
+          "end": 263.82000732421875,
+          "text": "Okay, is that the blue inhaler? Is that the blue inhaler? Blue inhaler, okay, all right."
+        },
+        {
+          "start": 264.3999938964844,
+          "end": 271.239990234375,
+          "text": "Any other medications that you take? Okay, do you have any allergies to any medications?"
+        },
+        {
+          "start": 274.2799987792969,
+          "end": 278.6000061035156,
+          "text": "Okay, and any family history of any medical problems?"
+        },
+        {
+          "start": 292.1000061035156,
+          "end": 292.82000732421875,
+          "text": "Okay,"
+        },
+        {
+          "start": 296.79998779296875,
+          "end": 307.32000732421875,
+          "text": "do we know if that's type one or type two?"
+        },
+        {
+          "start": 310.5,
+          "end": 317.3399963378906,
+          "text": "Okay, all right, fine. And just a little bit more about your life in general, sir."
+        },
+        {
+          "start": 319.70001220703125,
+          "end": 324.3999938964844,
+          "text": "Who's at home with you? Who lives at home with you? Who lives at home with you, sir?"
+        },
+        {
+          "start": 326.3800048828125,
+          "end": 329.260009765625,
+          "text": "You live alone, okay. Are you currently working at the moment?"
+        },
+        {
+          "start": 336.6400146484375,
+          "end": 338.9200134277344,
+          "text": "What's your employment? What do you do for work?"
+        },
+        {
+          "start": 340.6199951171875,
+          "end": 345.739990234375,
+          "text": "Somewhere in there, okay, all right. Have you taken time off work recently?"
+        },
+        {
+          "start": 355.17999267578125,
+          "end": 357.70001220703125,
+          "text": "Okay, all right. And just last couple of questions"
+        },
+        {
+          "start": 357.82000732421875,
+          "end": 361.79998779296875,
+          "text": "regarding your smoking and alcohol. Do you do either of those?"
+        },
+        {
+          "start": 368.8800048828125,
+          "end": 377.05999755859375,
+          "text": "Okay, all right, fine. So, Robert, having listened to your story,"
+        },
+        {
+          "start": 378.239990234375,
+          "end": 381.5400085449219,
+          "text": "I think you're probably suffering from what we call gastroenteritis,"
+        },
+        {
+          "start": 383.05999755859375,
+          "end": 390.3599853515625,
+          "text": "which essentially is just a tummy bug. It's an infection of your tummy, and normally lasts for"
+        },
+        {
+          "start": 390.3599853515625,
+          "end": 397.739990234375,
+          "text": "three to five days and gets better. The things you can do to really help yourself get better soon"
+        },
+        {
+          "start": 398.55999755859375,
+          "end": 402.8599853515625,
+          "text": "are you can drink plenty of fluids, really try and flush the toxins out of your body."
+        },
+        {
+          "start": 403.79998779296875,
+          "end": 408.3800048828125,
+          "text": "You can get things from the pharmacy, which are called Dirolyte, which can help replenish any"
+        },
+        {
+          "start": 409.2200012207031,
+          "end": 419.739990234375,
+          "text": "minerals and vitamins you may have lost. It's called Dirolyte. It's a type of fluid replacement"
+        },
+        {
+          "start": 419.739990234375,
+          "end": 425.67999267578125,
+          "text": "drink. You can take some paracetamol if you're feeling feverish and weak. I would probably"
+        },
+        {
+          "start": 425.70001220703125,
+          "end": 429.9200134277344,
+          "text": "advise you to continue taking time off work for the next day or two until you get better."
+        },
+        {
+          "start": 431.1600036621094,
+          "end": 436.1400146484375,
+          "text": "Normally, you have to be diarrhea-free for about 24 to 48 hours before you return back to work."
+        },
+        {
+          "start": 438.1600036621094,
+          "end": 441.5799865722656,
+          "text": "Let's see how the next few days go, and if you're still not better next week,"
+        },
+        {
+          "start": 441.70001220703125,
+          "end": 445.739990234375,
+          "text": "I want you to come back and see me, and we can have another look at your symptoms, okay?"
+        },
+        {
+          "start": 448.2799987792969,
+          "end": 450.94000244140625,
+          "text": "Thanks. Do you have any questions for me?"
+        },
+        {
+          "start": 463.3999938964844,
+          "end": 465.260009765625,
+          "text": "I really hope you get better soon."
+        },
+        {
+          "start": 467.3800048828125,
+          "end": 468.6400146484375,
+          "text": "Thank you. Bye-bye."
+        }
+      ],
+      "words": [
+        {
+          "word": "Oh",
+          "start": 0.0,
+          "end": 0.25999999046325684,
+          "prob": null
+        },
+        {
+          "word": "now",
+          "start": 0.25999999046325684,
+          "end": 0.5199999809265137,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 0.5199999809265137,
+          "end": 0.5799999833106995,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 0.5799999833106995,
+          "end": 0.7400000095367432,
+          "prob": null
+        },
+        {
+          "word": "yes",
+          "start": 0.7599999904632568,
+          "end": 0.9800000190734863,
+          "prob": null
+        },
+        {
+          "word": "Hello",
+          "start": 2.559999942779541,
+          "end": 2.880000114440918,
+          "prob": null
+        },
+        {
+          "word": "Can",
+          "start": 4.579999923706055,
+          "end": 5.099999904632568,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 5.099999904632568,
+          "end": 5.239999771118164,
+          "prob": null
+        },
+        {
+          "word": "hear",
+          "start": 5.239999771118164,
+          "end": 5.380000114440918,
+          "prob": null
+        },
+        {
+          "word": "me",
+          "start": 5.380000114440918,
+          "end": 5.559999942779541,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 5.619999885559082,
+          "end": 6.0,
+          "prob": null
+        },
+        {
+          "word": "great",
+          "start": 6.0,
+          "end": 6.260000228881836,
+          "prob": null
+        },
+        {
+          "word": "Hello",
+          "start": 6.579999923706055,
+          "end": 6.699999809265137,
+          "prob": null
+        },
+        {
+          "word": "there",
+          "start": 6.699999809265137,
+          "end": 6.940000057220459,
+          "prob": null
+        },
+        {
+          "word": "Before",
+          "start": 7.099999904632568,
+          "end": 7.400000095367432,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 7.400000095367432,
+          "end": 7.619999885559082,
+          "prob": null
+        },
+        {
+          "word": "go",
+          "start": 7.619999885559082,
+          "end": 7.619999885559082,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 7.619999885559082,
+          "end": 8.020000457763672,
+          "prob": null
+        },
+        {
+          "word": "further",
+          "start": 8.020000457763672,
+          "end": 8.020000457763672,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 8.100000381469727,
+          "end": 8.239999771118164,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 8.239999771118164,
+          "end": 8.4399995803833,
+          "prob": null
+        },
+        {
+          "word": "confirm",
+          "start": 8.4399995803833,
+          "end": 8.65999984741211,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 8.65999984741211,
+          "end": 8.899999618530273,
+          "prob": null
+        },
+        {
+          "word": "name",
+          "start": 8.899999618530273,
+          "end": 9.220000267028809,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 9.220000267028809,
+          "end": 9.539999961853027,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 9.539999961853027,
+          "end": 10.420000076293945,
+          "prob": null
+        },
+        {
+          "word": "age",
+          "start": 10.420000076293945,
+          "end": 10.4399995803833,
+          "prob": null
+        },
+        {
+          "word": "please",
+          "start": 10.579999923706055,
+          "end": 10.84000015258789,
+          "prob": null
+        },
+        {
+          "word": "Robert",
+          "start": 14.600000381469727,
+          "end": 15.119999885559082,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 16.520000457763672,
+          "end": 16.65999984741211,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 20.760000228881836,
+          "end": 21.280000686645508,
+          "prob": null
+        },
+        {
+          "word": "great",
+          "start": 21.280000686645508,
+          "end": 21.799999237060547,
+          "prob": null
+        },
+        {
+          "word": "Excellent",
+          "start": 22.81999969482422,
+          "end": 23.34000015258789,
+          "prob": null
+        },
+        {
+          "word": "And",
+          "start": 23.34000015258789,
+          "end": 23.579999923706055,
+          "prob": null
+        },
+        {
+          "word": "how",
+          "start": 23.579999923706055,
+          "end": 23.68000030517578,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 23.68000030517578,
+          "end": 23.799999237060547,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 23.799999237060547,
+          "end": 24.079999923706055,
+          "prob": null
+        },
+        {
+          "word": "help",
+          "start": 24.079999923706055,
+          "end": 24.1200008392334,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 24.1200008392334,
+          "end": 24.280000686645508,
+          "prob": null
+        },
+        {
+          "word": "this",
+          "start": 24.280000686645508,
+          "end": 24.81999969482422,
+          "prob": null
+        },
+        {
+          "word": "afternoon",
+          "start": 24.81999969482422,
+          "end": 25.139999389648438,
+          "prob": null
+        },
+        {
+          "word": "sir",
+          "start": 25.3799991607666,
+          "end": 25.5,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 35.119998931884766,
+          "end": 35.52000045776367,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 35.619998931884766,
+          "end": 35.900001525878906,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 35.939998626708984,
+          "end": 35.939998626708984,
+          "prob": null
+        },
+        {
+          "word": "Sorry",
+          "start": 36.459999084472656,
+          "end": 36.65999984741211,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 36.65999984741211,
+          "end": 36.81999969482422,
+          "prob": null
+        },
+        {
+          "word": "hear",
+          "start": 36.81999969482422,
+          "end": 36.959999084472656,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 36.959999084472656,
+          "end": 37.29999923706055,
+          "prob": null
+        },
+        {
+          "word": "Can",
+          "start": 37.68000030517578,
+          "end": 37.7599983215332,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 37.7599983215332,
+          "end": 37.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "tell",
+          "start": 37.86000061035156,
+          "end": 38.0,
+          "prob": null
+        },
+        {
+          "word": "me",
+          "start": 38.0,
+          "end": 38.099998474121094,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 38.099998474121094,
+          "end": 38.459999084472656,
+          "prob": null
+        },
+        {
+          "word": "bit",
+          "start": 38.459999084472656,
+          "end": 38.459999084472656,
+          "prob": null
+        },
+        {
+          "word": "more",
+          "start": 38.459999084472656,
+          "end": 38.65999984741211,
+          "prob": null
+        },
+        {
+          "word": "about",
+          "start": 38.65999984741211,
+          "end": 38.900001525878906,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 38.900001525878906,
+          "end": 39.84000015258789,
+          "prob": null
+        },
+        {
+          "word": "diarrhea",
+          "start": 39.84000015258789,
+          "end": 39.84000015258789,
+          "prob": null
+        },
+        {
+          "word": "Yes",
+          "start": 45.599998474121094,
+          "end": 47.0,
+          "prob": null
+        },
+        {
+          "word": "Right",
+          "start": 49.52000045776367,
+          "end": 50.220001220703125,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 66.31999969482422,
+          "end": 66.87999725341797,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 67.04000091552734,
+          "end": 67.19999694824219,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 67.19999694824219,
+          "end": 67.4000015258789,
+          "prob": null
+        },
+        {
+          "word": "mentioned",
+          "start": 67.4000015258789,
+          "end": 67.80000305175781,
+          "prob": null
+        },
+        {
+          "word": "you've",
+          "start": 67.80000305175781,
+          "end": 68.4800033569336,
+          "prob": null
+        },
+        {
+          "word": "been",
+          "start": 68.4800033569336,
+          "end": 68.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "going",
+          "start": 68.63999938964844,
+          "end": 69.31999969482422,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 69.31999969482422,
+          "end": 69.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 69.66000366210938,
+          "end": 69.72000122070312,
+          "prob": null
+        },
+        {
+          "word": "toilet",
+          "start": 69.72000122070312,
+          "end": 69.72000122070312,
+          "prob": null
+        },
+        {
+          "word": "very",
+          "start": 69.72000122070312,
+          "end": 70.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "often",
+          "start": 70.22000122070312,
+          "end": 70.31999969482422,
+          "prob": null
+        },
+        {
+          "word": "How",
+          "start": 70.5999984741211,
+          "end": 70.5999984741211,
+          "prob": null
+        },
+        {
+          "word": "many",
+          "start": 70.5999984741211,
+          "end": 71.0,
+          "prob": null
+        },
+        {
+          "word": "times",
+          "start": 71.0,
+          "end": 71.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "are",
+          "start": 71.05999755859375,
+          "end": 71.19999694824219,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 71.19999694824219,
+          "end": 71.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "going",
+          "start": 71.33999633789062,
+          "end": 71.62000274658203,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 71.62000274658203,
+          "end": 72.62000274658203,
+          "prob": null
+        },
+        {
+          "word": "day",
+          "start": 72.62000274658203,
+          "end": 72.91999816894531,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 76.9000015258789,
+          "end": 77.45999908447266,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 77.80000305175781,
+          "end": 78.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 78.05999755859375,
+          "end": 80.0,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 80.0,
+          "end": 80.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "tell",
+          "start": 80.22000122070312,
+          "end": 80.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "me",
+          "start": 80.22000122070312,
+          "end": 80.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 81.05999755859375,
+          "end": 81.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "know",
+          "start": 81.05999755859375,
+          "end": 81.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "it's",
+          "start": 81.18000030517578,
+          "end": 81.23999786376953,
+          "prob": null
+        },
+        {
+          "word": "not",
+          "start": 81.23999786376953,
+          "end": 81.37999725341797,
+          "prob": null
+        },
+        {
+          "word": "nice",
+          "start": 81.37999725341797,
+          "end": 81.5199966430664,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 81.5199966430664,
+          "end": 81.76000213623047,
+          "prob": null
+        },
+        {
+          "word": "talk",
+          "start": 81.76000213623047,
+          "end": 81.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "about",
+          "start": 81.86000061035156,
+          "end": 82.04000091552734,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 82.23999786376953,
+          "end": 82.31999969482422,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 82.31999969482422,
+          "end": 82.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 82.44000244140625,
+          "end": 82.5999984741211,
+          "prob": null
+        },
+        {
+          "word": "quite",
+          "start": 82.5999984741211,
+          "end": 82.87999725341797,
+          "prob": null
+        },
+        {
+          "word": "watery",
+          "start": 82.87999725341797,
+          "end": 83.4800033569336,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 84.23999786376953,
+          "end": 84.23999786376953,
+          "prob": null
+        },
+        {
+          "word": "stools",
+          "start": 84.23999786376953,
+          "end": 84.23999786376953,
+          "prob": null
+        },
+        {
+          "word": "Loose",
+          "start": 85.05999755859375,
+          "end": 85.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 87.5199966430664,
+          "end": 87.5199966430664,
+          "prob": null
+        },
+        {
+          "word": "Any",
+          "start": 91.58000183105469,
+          "end": 92.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "blood",
+          "start": 92.13999938964844,
+          "end": 92.37999725341797,
+          "prob": null
+        },
+        {
+          "word": "in",
+          "start": 92.37999725341797,
+          "end": 92.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 92.55999755859375,
+          "end": 92.9800033569336,
+          "prob": null
+        },
+        {
+          "word": "stools",
+          "start": 92.9800033569336,
+          "end": 92.9800033569336,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 95.62000274658203,
+          "end": 96.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 96.54000091552734,
+          "end": 96.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "with",
+          "start": 96.94000244140625,
+          "end": 98.23999786376953,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 98.23999786376953,
+          "end": 98.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "diarrhoea",
+          "start": 98.66000366210938,
+          "end": 98.69999694824219,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 98.81999969482422,
+          "end": 98.91999816894531,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 98.91999816894531,
+          "end": 99.04000091552734,
+          "prob": null
+        },
+        {
+          "word": "noticed",
+          "start": 99.04000091552734,
+          "end": 99.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 99.18000030517578,
+          "end": 99.36000061035156,
+          "prob": null
+        },
+        {
+          "word": "other",
+          "start": 99.36000061035156,
+          "end": 99.9000015258789,
+          "prob": null
+        },
+        {
+          "word": "symptoms",
+          "start": 99.9000015258789,
+          "end": 100.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 100.18000030517578,
+          "end": 100.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "tummy",
+          "start": 100.63999938964844,
+          "end": 100.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "pain",
+          "start": 100.94000244140625,
+          "end": 101.30000305175781,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 108.80000305175781,
+          "end": 109.31999969482422,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 113.5999984741211,
+          "end": 114.12000274658203,
+          "prob": null
+        },
+        {
+          "word": "when",
+          "start": 114.16000366210938,
+          "end": 114.36000061035156,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 114.36000061035156,
+          "end": 114.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "say",
+          "start": 114.44000244140625,
+          "end": 114.73999786376953,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 114.73999786376953,
+          "end": 114.73999786376953,
+          "prob": null
+        },
+        {
+          "word": "can't",
+          "start": 114.73999786376953,
+          "end": 114.9000015258789,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 114.9000015258789,
+          "end": 115.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "too",
+          "start": 115.18000030517578,
+          "end": 115.41999816894531,
+          "prob": null
+        },
+        {
+          "word": "much",
+          "start": 115.41999816894531,
+          "end": 115.5199966430664,
+          "prob": null
+        },
+        {
+          "word": "why",
+          "start": 115.94000244140625,
+          "end": 115.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 115.94000244140625,
+          "end": 115.95999908447266,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 115.95999908447266,
+          "end": 116.27999877929688,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 133.83999633789062,
+          "end": 134.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 134.47999572753906,
+          "end": 134.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 134.89999389648438,
+          "end": 135.39999389648438,
+          "prob": null
+        },
+        {
+          "word": "Have",
+          "start": 137.8000030517578,
+          "end": 137.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 137.83999633789062,
+          "end": 137.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "managed",
+          "start": 137.9600067138672,
+          "end": 138.1999969482422,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 138.1999969482422,
+          "end": 138.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "eat",
+          "start": 138.55999755859375,
+          "end": 138.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "anything",
+          "start": 138.55999755859375,
+          "end": 138.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "solid",
+          "start": 138.94000244140625,
+          "end": 139.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 151.25999450683594,
+          "end": 151.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 152.0,
+          "end": 152.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "appetite",
+          "start": 152.05999755859375,
+          "end": 152.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "has",
+          "start": 152.32000732421875,
+          "end": 152.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "reduced",
+          "start": 152.66000366210938,
+          "end": 152.75999450683594,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 152.8000030517578,
+          "end": 153.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "With",
+          "start": 155.3800048828125,
+          "end": 155.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 155.67999267578125,
+          "end": 156.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 157.82000732421875,
+          "end": 158.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "vomiting",
+          "start": 158.63999938964844,
+          "end": 158.8000030517578,
+          "prob": null
+        },
+        {
+          "word": "has",
+          "start": 158.8000030517578,
+          "end": 159.0800018310547,
+          "prob": null
+        },
+        {
+          "word": "now",
+          "start": 159.0800018310547,
+          "end": 159.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "stopped",
+          "start": 159.4600067138672,
+          "end": 159.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 159.66000366210938,
+          "end": 159.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 159.94000244140625,
+          "end": 159.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 159.94000244140625,
+          "end": 160.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "You",
+          "start": 160.17999267578125,
+          "end": 160.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "said",
+          "start": 160.33999633789062,
+          "end": 160.5,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 161.33999633789062,
+          "end": 161.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 162.4600067138672,
+          "end": 162.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 162.4600067138672,
+          "end": 162.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "Have",
+          "start": 162.6999969482422,
+          "end": 163.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 163.05999755859375,
+          "end": 163.10000610351562,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 163.10000610351562,
+          "end": 163.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "other",
+          "start": 163.32000732421875,
+          "end": 163.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "symptoms",
+          "start": 163.66000366210938,
+          "end": 163.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 163.94000244140625,
+          "end": 164.8000030517578,
+          "prob": null
+        },
+        {
+          "word": "fever",
+          "start": 164.8000030517578,
+          "end": 164.8000030517578,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 164.8000030517578,
+          "end": 166.0,
+          "prob": null
+        },
+        {
+          "word": "temperature",
+          "start": 166.0,
+          "end": 166.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 181.5800018310547,
+          "end": 182.1999969482422,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 184.44000244140625,
+          "end": 184.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "little",
+          "start": 184.44000244140625,
+          "end": 184.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "weak",
+          "start": 184.44000244140625,
+          "end": 184.60000610351562,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 184.9199981689453,
+          "end": 184.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 185.05999755859375,
+          "end": 185.3000030517578,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 185.3000030517578,
+          "end": 185.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "Any",
+          "start": 185.83999633789062,
+          "end": 186.1999969482422,
+          "prob": null
+        },
+        {
+          "word": "headaches",
+          "start": 186.1999969482422,
+          "end": 186.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 186.5399932861328,
+          "end": 186.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "muscle",
+          "start": 186.82000732421875,
+          "end": 187.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "pains",
+          "start": 187.0399932861328,
+          "end": 187.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 190.63999938964844,
+          "end": 191.0800018310547,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 191.22000122070312,
+          "end": 191.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 191.63999938964844,
+          "end": 191.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "And",
+          "start": 192.10000610351562,
+          "end": 192.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 192.5399932861328,
+          "end": 192.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "mentioned",
+          "start": 192.5399932861328,
+          "end": 192.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "three",
+          "start": 192.66000366210938,
+          "end": 192.97999572753906,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 192.97999572753906,
+          "end": 193.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "ago",
+          "start": 193.24000549316406,
+          "end": 193.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "what",
+          "start": 193.60000610351562,
+          "end": 193.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "were",
+          "start": 193.67999267578125,
+          "end": 193.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 193.82000732421875,
+          "end": 194.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "doing",
+          "start": 194.0399932861328,
+          "end": 194.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "when",
+          "start": 194.24000549316406,
+          "end": 194.4199981689453,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 194.4199981689453,
+          "end": 194.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "symptoms",
+          "start": 194.6999969482422,
+          "end": 194.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "started",
+          "start": 194.82000732421875,
+          "end": 195.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "Are",
+          "start": 195.55999755859375,
+          "end": 195.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 195.55999755859375,
+          "end": 195.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "aware",
+          "start": 195.77999877929688,
+          "end": 195.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 195.77999877929688,
+          "end": 195.9199981689453,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 195.9199981689453,
+          "end": 196.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "triggers",
+          "start": 196.47999572753906,
+          "end": 196.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 213.83999633789062,
+          "end": 214.27999877929688,
+          "prob": null
+        },
+        {
+          "word": "did",
+          "start": 214.27999877929688,
+          "end": 214.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 214.6999969482422,
+          "end": 214.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 214.83999633789062,
+          "end": 215.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 215.0399932861328,
+          "end": 215.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "takeaway",
+          "start": 215.32000732421875,
+          "end": 215.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "food",
+          "start": 215.6199951171875,
+          "end": 216.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 216.0399932861328,
+          "end": 216.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 216.24000549316406,
+          "end": 216.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "dodgy",
+          "start": 216.77999877929688,
+          "end": 216.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "restaurant",
+          "start": 216.77999877929688,
+          "end": 217.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "food",
+          "start": 217.22000122070312,
+          "end": 217.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 221.72000122070312,
+          "end": 222.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 222.33999633789062,
+          "end": 222.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 222.9600067138672,
+          "end": 223.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "been",
+          "start": 223.0399932861328,
+          "end": 223.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "around",
+          "start": 223.17999267578125,
+          "end": 223.52000427246094,
+          "prob": null
+        },
+        {
+          "word": "anyone",
+          "start": 223.52000427246094,
+          "end": 223.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "unwell",
+          "start": 223.94000244140625,
+          "end": 224.72000122070312,
+          "prob": null
+        },
+        {
+          "word": "with",
+          "start": 224.72000122070312,
+          "end": 225.52000427246094,
+          "prob": null
+        },
+        {
+          "word": "diarrhoea",
+          "start": 225.52000427246094,
+          "end": 225.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "recently",
+          "start": 225.5399932861328,
+          "end": 226.10000610351562,
+          "prob": null
+        },
+        {
+          "word": "last",
+          "start": 226.10000610351562,
+          "end": 226.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "week",
+          "start": 226.63999938964844,
+          "end": 226.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 226.82000732421875,
+          "end": 227.02000427246094,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 227.02000427246094,
+          "end": 227.52000427246094,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 229.77999877929688,
+          "end": 230.39999389648438,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 231.4199981689453,
+          "end": 231.8000030517578,
+          "prob": null
+        },
+        {
+          "word": "Right",
+          "start": 232.10000610351562,
+          "end": 232.72000122070312,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 232.74000549316406,
+          "end": 232.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "moving",
+          "start": 232.9600067138672,
+          "end": 233.10000610351562,
+          "prob": null
+        },
+        {
+          "word": "on",
+          "start": 233.10000610351562,
+          "end": 234.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "are",
+          "start": 234.13999938964844,
+          "end": 235.02000427246094,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 235.02000427246094,
+          "end": 235.25999450683594,
+          "prob": null
+        },
+        {
+          "word": "otherwise",
+          "start": 235.25999450683594,
+          "end": 235.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "fit",
+          "start": 235.6199951171875,
+          "end": 235.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 235.8800048828125,
+          "end": 236.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "well",
+          "start": 236.13999938964844,
+          "end": 236.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 240.0,
+          "end": 240.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 240.6199951171875,
+          "end": 240.75999450683594,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 240.75999450683594,
+          "end": 240.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 240.86000061035156,
+          "end": 240.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "take",
+          "start": 240.8800048828125,
+          "end": 241.0,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 241.0,
+          "end": 241.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "regular",
+          "start": 241.22000122070312,
+          "end": 241.5,
+          "prob": null
+        },
+        {
+          "word": "medications",
+          "start": 241.5,
+          "end": 242.0800018310547,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 256.7200012207031,
+          "end": 257.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 257.3999938964844,
+          "end": 257.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 257.3999938964844,
+          "end": 257.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 257.4800109863281,
+          "end": 257.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "blue",
+          "start": 257.6000061035156,
+          "end": 257.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "inhaler",
+          "start": 257.94000244140625,
+          "end": 258.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "Is",
+          "start": 260.2200012207031,
+          "end": 260.239990234375,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 260.239990234375,
+          "end": 260.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 260.32000732421875,
+          "end": 260.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "blue",
+          "start": 260.4800109863281,
+          "end": 260.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "inhaler",
+          "start": 260.8599853515625,
+          "end": 261.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "Blue",
+          "start": 262.2799987792969,
+          "end": 262.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "inhaler",
+          "start": 262.9599914550781,
+          "end": 262.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 263.1199951171875,
+          "end": 263.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 263.3599853515625,
+          "end": 263.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 263.5799865722656,
+          "end": 263.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "Any",
+          "start": 264.3999938964844,
+          "end": 265.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "other",
+          "start": 265.0799865722656,
+          "end": 265.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "medications",
+          "start": 265.4599914550781,
+          "end": 265.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 265.82000732421875,
+          "end": 266.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 266.0799865722656,
+          "end": 266.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "take",
+          "start": 266.17999267578125,
+          "end": 266.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 268.8800048828125,
+          "end": 269.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 269.32000732421875,
+          "end": 269.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 269.6600036621094,
+          "end": 269.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 269.70001220703125,
+          "end": 269.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 269.82000732421875,
+          "end": 270.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "allergies",
+          "start": 270.3599853515625,
+          "end": 270.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 270.3599853515625,
+          "end": 270.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 270.6600036621094,
+          "end": 270.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "medications",
+          "start": 270.8999938964844,
+          "end": 271.239990234375,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 274.2799987792969,
+          "end": 274.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 275.1600036621094,
+          "end": 275.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 275.6000061035156,
+          "end": 276.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "family",
+          "start": 276.17999267578125,
+          "end": 276.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "history",
+          "start": 276.5799865722656,
+          "end": 277.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 277.05999755859375,
+          "end": 277.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 277.32000732421875,
+          "end": 277.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "medical",
+          "start": 277.67999267578125,
+          "end": 277.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "problems",
+          "start": 277.94000244140625,
+          "end": 278.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 292.1000061035156,
+          "end": 292.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 296.79998779296875,
+          "end": 297.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "we",
+          "start": 297.5199890136719,
+          "end": 297.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "know",
+          "start": 297.5199890136719,
+          "end": 305.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "if",
+          "start": 305.67999267578125,
+          "end": 306.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "that's",
+          "start": 306.1199951171875,
+          "end": 306.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "type",
+          "start": 306.1400146484375,
+          "end": 306.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "one",
+          "start": 306.17999267578125,
+          "end": 306.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 306.4599914550781,
+          "end": 306.739990234375,
+          "prob": null
+        },
+        {
+          "word": "type",
+          "start": 306.739990234375,
+          "end": 306.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "two",
+          "start": 306.9599914550781,
+          "end": 307.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 310.5,
+          "end": 310.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 310.94000244140625,
+          "end": 311.260009765625,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 311.260009765625,
+          "end": 311.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "fine",
+          "start": 311.70001220703125,
+          "end": 313.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "And",
+          "start": 313.6199951171875,
+          "end": 313.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 313.8999938964844,
+          "end": 314.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 314.9200134277344,
+          "end": 315.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "little",
+          "start": 315.1400146484375,
+          "end": 315.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "bit",
+          "start": 315.1400146484375,
+          "end": 315.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "more",
+          "start": 315.3800048828125,
+          "end": 315.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "about",
+          "start": 315.4599914550781,
+          "end": 315.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 315.6400146484375,
+          "end": 315.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "life",
+          "start": 315.9800109863281,
+          "end": 316.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "in",
+          "start": 316.4200134277344,
+          "end": 316.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "general",
+          "start": 316.7200012207031,
+          "end": 316.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "sir",
+          "start": 317.1600036621094,
+          "end": 317.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "Who's",
+          "start": 319.70001220703125,
+          "end": 320.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 320.1400146484375,
+          "end": 320.5,
+          "prob": null
+        },
+        {
+          "word": "home",
+          "start": 320.5,
+          "end": 320.5,
+          "prob": null
+        },
+        {
+          "word": "with",
+          "start": 320.5,
+          "end": 320.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 320.7799987792969,
+          "end": 320.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "Who",
+          "start": 320.8999938964844,
+          "end": 321.0,
+          "prob": null
+        },
+        {
+          "word": "lives",
+          "start": 321.0,
+          "end": 321.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 321.1199951171875,
+          "end": 321.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "home",
+          "start": 321.3599853515625,
+          "end": 321.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "with",
+          "start": 321.3800048828125,
+          "end": 321.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 321.5799865722656,
+          "end": 321.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "Who",
+          "start": 322.9599914550781,
+          "end": 323.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "lives",
+          "start": 323.3999938964844,
+          "end": 323.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 323.5199890136719,
+          "end": 323.8399963378906,
+          "prob": null
+        },
+        {
+          "word": "home",
+          "start": 323.8399963378906,
+          "end": 323.8399963378906,
+          "prob": null
+        },
+        {
+          "word": "with",
+          "start": 323.8399963378906,
+          "end": 324.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 324.0400085449219,
+          "end": 324.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "sir",
+          "start": 324.3999938964844,
+          "end": 324.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "You",
+          "start": 326.3800048828125,
+          "end": 326.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "live",
+          "start": 326.82000732421875,
+          "end": 326.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "alone",
+          "start": 326.9200134277344,
+          "end": 327.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 327.1600036621094,
+          "end": 327.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "Are",
+          "start": 327.4800109863281,
+          "end": 327.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 327.8800048828125,
+          "end": 328.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "currently",
+          "start": 328.0799865722656,
+          "end": 328.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "working",
+          "start": 328.2799987792969,
+          "end": 328.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 328.67999267578125,
+          "end": 329.260009765625,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 329.260009765625,
+          "end": 329.260009765625,
+          "prob": null
+        },
+        {
+          "word": "moment",
+          "start": 329.260009765625,
+          "end": 329.260009765625,
+          "prob": null
+        },
+        {
+          "word": "What's",
+          "start": 336.6400146484375,
+          "end": 337.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 337.0799865722656,
+          "end": 337.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "employment",
+          "start": 337.2799987792969,
+          "end": 337.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "What",
+          "start": 337.9599914550781,
+          "end": 338.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 338.2200012207031,
+          "end": 338.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 338.2799987792969,
+          "end": 338.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 338.3399963378906,
+          "end": 338.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 338.4599914550781,
+          "end": 338.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "work",
+          "start": 338.6600036621094,
+          "end": 338.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "Somewhere",
+          "start": 340.6199951171875,
+          "end": 341.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "in",
+          "start": 341.20001220703125,
+          "end": 341.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "there",
+          "start": 341.4800109863281,
+          "end": 341.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 342.3999938964844,
+          "end": 342.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 342.3999938964844,
+          "end": 342.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 342.70001220703125,
+          "end": 342.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "Have",
+          "start": 344.20001220703125,
+          "end": 344.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 344.20001220703125,
+          "end": 344.260009765625,
+          "prob": null
+        },
+        {
+          "word": "taken",
+          "start": 344.260009765625,
+          "end": 344.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "time",
+          "start": 344.4599914550781,
+          "end": 344.760009765625,
+          "prob": null
+        },
+        {
+          "word": "off",
+          "start": 344.760009765625,
+          "end": 344.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "work",
+          "start": 344.94000244140625,
+          "end": 345.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "recently",
+          "start": 345.2200012207031,
+          "end": 345.739990234375,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 355.17999267578125,
+          "end": 355.760009765625,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 355.8800048828125,
+          "end": 356.1000061035156,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 356.1000061035156,
+          "end": 356.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "And",
+          "start": 356.3399963378906,
+          "end": 356.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 356.7799987792969,
+          "end": 356.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "last",
+          "start": 356.9200134277344,
+          "end": 357.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "couple",
+          "start": 357.20001220703125,
+          "end": 357.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 357.3399963378906,
+          "end": 357.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "questions",
+          "start": 357.55999755859375,
+          "end": 357.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "regarding",
+          "start": 357.82000732421875,
+          "end": 358.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 358.3999938964844,
+          "end": 358.760009765625,
+          "prob": null
+        },
+        {
+          "word": "smoking",
+          "start": 358.760009765625,
+          "end": 359.0,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 359.0,
+          "end": 359.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "alcohol",
+          "start": 359.4200134277344,
+          "end": 359.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "Do",
+          "start": 360.1199951171875,
+          "end": 360.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 360.3999938964844,
+          "end": 360.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 360.6000061035156,
+          "end": 360.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "either",
+          "start": 360.9800109863281,
+          "end": 361.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 361.2799987792969,
+          "end": 361.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "those",
+          "start": 361.79998779296875,
+          "end": 361.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 368.8800048828125,
+          "end": 369.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "all",
+          "start": 369.739990234375,
+          "end": 370.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 370.2799987792969,
+          "end": 370.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "fine",
+          "start": 370.6600036621094,
+          "end": 372.5,
+          "prob": null
+        },
+        {
+          "word": "So",
+          "start": 373.1600036621094,
+          "end": 373.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "Robert",
+          "start": 373.260009765625,
+          "end": 373.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "having",
+          "start": 375.1199951171875,
+          "end": 376.0199890136719,
+          "prob": null
+        },
+        {
+          "word": "listened",
+          "start": 376.0199890136719,
+          "end": 376.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 376.2799987792969,
+          "end": 376.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 376.44000244140625,
+          "end": 377.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "story",
+          "start": 377.05999755859375,
+          "end": 377.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 378.239990234375,
+          "end": 378.5,
+          "prob": null
+        },
+        {
+          "word": "think",
+          "start": 378.5,
+          "end": 378.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "you're",
+          "start": 378.6600036621094,
+          "end": 378.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "probably",
+          "start": 378.79998779296875,
+          "end": 379.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "suffering",
+          "start": 379.1400146484375,
+          "end": 379.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "from",
+          "start": 379.3399963378906,
+          "end": 379.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "what",
+          "start": 379.6400146484375,
+          "end": 379.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "we",
+          "start": 379.7799987792969,
+          "end": 379.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "call",
+          "start": 379.9800109863281,
+          "end": 380.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "gastroenteritis",
+          "start": 380.2200012207031,
+          "end": 381.5400085449219,
+          "prob": null
+        },
+        {
+          "word": "which",
+          "start": 383.05999755859375,
+          "end": 383.739990234375,
+          "prob": null
+        },
+        {
+          "word": "essentially",
+          "start": 383.739990234375,
+          "end": 384.260009765625,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 384.260009765625,
+          "end": 384.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 384.6199951171875,
+          "end": 384.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 384.9599914550781,
+          "end": 386.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "tummy",
+          "start": 386.1600036621094,
+          "end": 386.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "bug",
+          "start": 386.1600036621094,
+          "end": 386.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "It's",
+          "start": 386.5799865722656,
+          "end": 386.739990234375,
+          "prob": null
+        },
+        {
+          "word": "an",
+          "start": 386.739990234375,
+          "end": 386.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "infection",
+          "start": 386.9800109863281,
+          "end": 387.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 387.20001220703125,
+          "end": 387.5,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 387.5,
+          "end": 388.0,
+          "prob": null
+        },
+        {
+          "word": "tummy",
+          "start": 388.0,
+          "end": 388.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 389.0199890136719,
+          "end": 389.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "normally",
+          "start": 389.5799865722656,
+          "end": 389.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "lasts",
+          "start": 389.79998779296875,
+          "end": 390.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 390.17999267578125,
+          "end": 390.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "three",
+          "start": 390.3599853515625,
+          "end": 390.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 390.79998779296875,
+          "end": 391.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "five",
+          "start": 391.0799865722656,
+          "end": 391.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 391.32000732421875,
+          "end": 391.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 391.6000061035156,
+          "end": 391.760009765625,
+          "prob": null
+        },
+        {
+          "word": "gets",
+          "start": 391.760009765625,
+          "end": 391.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "better",
+          "start": 391.94000244140625,
+          "end": 392.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "The",
+          "start": 394.0,
+          "end": 394.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "things",
+          "start": 394.3999938964844,
+          "end": 394.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 394.6600036621094,
+          "end": 394.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 394.79998779296875,
+          "end": 394.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 394.9800109863281,
+          "end": 395.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 395.17999267578125,
+          "end": 395.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 395.4599914550781,
+          "end": 395.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "help",
+          "start": 395.70001220703125,
+          "end": 395.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "yourself",
+          "start": 395.9800109863281,
+          "end": 396.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "get",
+          "start": 396.44000244140625,
+          "end": 397.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "better",
+          "start": 397.0400085449219,
+          "end": 397.260009765625,
+          "prob": null
+        },
+        {
+          "word": "soon",
+          "start": 397.260009765625,
+          "end": 397.739990234375,
+          "prob": null
+        },
+        {
+          "word": "are",
+          "start": 398.55999755859375,
+          "end": 399.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 399.1199951171875,
+          "end": 399.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 399.20001220703125,
+          "end": 399.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 399.4200134277344,
+          "end": 399.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "plenty",
+          "start": 399.6199951171875,
+          "end": 399.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 399.9599914550781,
+          "end": 400.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "fluids",
+          "start": 400.5199890136719,
+          "end": 400.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 400.6199951171875,
+          "end": 400.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "try",
+          "start": 400.9200134277344,
+          "end": 401.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 401.20001220703125,
+          "end": 401.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "flush",
+          "start": 401.7200012207031,
+          "end": 401.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 401.7200012207031,
+          "end": 401.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "toxins",
+          "start": 401.9800109863281,
+          "end": 402.239990234375,
+          "prob": null
+        },
+        {
+          "word": "out",
+          "start": 402.239990234375,
+          "end": 402.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 402.4800109863281,
+          "end": 402.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 402.4800109863281,
+          "end": 402.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "body",
+          "start": 402.8599853515625,
+          "end": 402.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "You",
+          "start": 403.79998779296875,
+          "end": 404.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 404.3599853515625,
+          "end": 404.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "get",
+          "start": 404.5799865722656,
+          "end": 404.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "things",
+          "start": 404.7200012207031,
+          "end": 405.0,
+          "prob": null
+        },
+        {
+          "word": "from",
+          "start": 405.0,
+          "end": 405.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 405.1400146484375,
+          "end": 405.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "pharmacy",
+          "start": 405.3800048828125,
+          "end": 405.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "which",
+          "start": 405.9200134277344,
+          "end": 406.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "are",
+          "start": 406.0400085449219,
+          "end": 406.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "called",
+          "start": 406.29998779296875,
+          "end": 406.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "Dirolyte",
+          "start": 406.70001220703125,
+          "end": 406.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "which",
+          "start": 406.9599914550781,
+          "end": 407.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 407.05999755859375,
+          "end": 407.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "help",
+          "start": 407.29998779296875,
+          "end": 407.5,
+          "prob": null
+        },
+        {
+          "word": "replenish",
+          "start": 407.5,
+          "end": 408.0,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 408.0,
+          "end": 408.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "minerals",
+          "start": 409.2200012207031,
+          "end": 409.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 409.7799987792969,
+          "end": 410.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "vitamins",
+          "start": 410.1400146484375,
+          "end": 410.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 410.2799987792969,
+          "end": 410.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "may",
+          "start": 410.5199890136719,
+          "end": 410.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 410.6400146484375,
+          "end": 411.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "lost",
+          "start": 411.05999755859375,
+          "end": 411.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "It's",
+          "start": 413.0799865722656,
+          "end": 413.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "called",
+          "start": 413.6400146484375,
+          "end": 413.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "Dirolyte",
+          "start": 413.94000244140625,
+          "end": 415.239990234375,
+          "prob": null
+        },
+        {
+          "word": "It's",
+          "start": 417.3999938964844,
+          "end": 417.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 417.9599914550781,
+          "end": 418.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "type",
+          "start": 418.44000244140625,
+          "end": 418.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 418.67999267578125,
+          "end": 418.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "fluid",
+          "start": 418.9599914550781,
+          "end": 419.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "replacement",
+          "start": 419.29998779296875,
+          "end": 419.739990234375,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 419.739990234375,
+          "end": 420.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "You",
+          "start": 421.0400085449219,
+          "end": 421.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 421.4800109863281,
+          "end": 421.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "take",
+          "start": 421.67999267578125,
+          "end": 421.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "some",
+          "start": 421.8800048828125,
+          "end": 422.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "paracetamol",
+          "start": 422.3399963378906,
+          "end": 422.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "if",
+          "start": 422.7200012207031,
+          "end": 422.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "you're",
+          "start": 422.9599914550781,
+          "end": 423.239990234375,
+          "prob": null
+        },
+        {
+          "word": "feeling",
+          "start": 423.239990234375,
+          "end": 423.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "feverish",
+          "start": 423.44000244140625,
+          "end": 423.9599914550781,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 423.9599914550781,
+          "end": 424.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "weak",
+          "start": 424.55999755859375,
+          "end": 424.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 425.1199951171875,
+          "end": 425.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "would",
+          "start": 425.32000732421875,
+          "end": 425.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "probably",
+          "start": 425.4599914550781,
+          "end": 425.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "advise",
+          "start": 425.70001220703125,
+          "end": 426.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 426.1400146484375,
+          "end": 426.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 426.2799987792969,
+          "end": 426.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "continue",
+          "start": 426.4200134277344,
+          "end": 426.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "taking",
+          "start": 426.9200134277344,
+          "end": 427.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "time",
+          "start": 427.17999267578125,
+          "end": 427.5400085449219,
+          "prob": null
+        },
+        {
+          "word": "off",
+          "start": 427.5400085449219,
+          "end": 427.760009765625,
+          "prob": null
+        },
+        {
+          "word": "work",
+          "start": 427.760009765625,
+          "end": 428.0199890136719,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 428.0199890136719,
+          "end": 428.260009765625,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 428.260009765625,
+          "end": 428.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "next",
+          "start": 428.4200134277344,
+          "end": 428.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "day",
+          "start": 428.4599914550781,
+          "end": 428.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 428.7799987792969,
+          "end": 428.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "two",
+          "start": 428.94000244140625,
+          "end": 429.1000061035156,
+          "prob": null
+        },
+        {
+          "word": "until",
+          "start": 429.1000061035156,
+          "end": 429.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 429.29998779296875,
+          "end": 429.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "get",
+          "start": 429.3999938964844,
+          "end": 429.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "better",
+          "start": 429.6000061035156,
+          "end": 429.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "Normally",
+          "start": 431.1600036621094,
+          "end": 431.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 431.6000061035156,
+          "end": 431.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 431.7200012207031,
+          "end": 431.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 431.8800048828125,
+          "end": 431.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "be",
+          "start": 431.9800109863281,
+          "end": 432.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "diarrhea",
+          "start": 432.4599914550781,
+          "end": 432.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "free",
+          "start": 432.5799865722656,
+          "end": 432.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 432.8599853515625,
+          "end": 433.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "about",
+          "start": 433.0799865722656,
+          "end": 433.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "24",
+          "start": 433.3999938964844,
+          "end": 433.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 433.7799987792969,
+          "end": 433.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "48",
+          "start": 433.9800109863281,
+          "end": 434.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "hours",
+          "start": 434.3800048828125,
+          "end": 434.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "before",
+          "start": 434.6400146484375,
+          "end": 434.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 434.94000244140625,
+          "end": 435.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "return",
+          "start": 435.17999267578125,
+          "end": 435.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "back",
+          "start": 435.3999938964844,
+          "end": 435.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 435.6400146484375,
+          "end": 436.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "work",
+          "start": 436.0400085449219,
+          "end": 436.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "Let's",
+          "start": 438.1600036621094,
+          "end": 438.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "see",
+          "start": 438.6000061035156,
+          "end": 438.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "how",
+          "start": 438.7200012207031,
+          "end": 438.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 438.82000732421875,
+          "end": 438.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "next",
+          "start": 438.94000244140625,
+          "end": 439.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "few",
+          "start": 439.1400146484375,
+          "end": 439.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 439.3999938964844,
+          "end": 439.760009765625,
+          "prob": null
+        },
+        {
+          "word": "go",
+          "start": 439.760009765625,
+          "end": 440.0199890136719,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 440.05999755859375,
+          "end": 440.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "if",
+          "start": 440.17999267578125,
+          "end": 440.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "you're",
+          "start": 440.3999938964844,
+          "end": 440.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "still",
+          "start": 440.3999938964844,
+          "end": 440.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "not",
+          "start": 440.5799865722656,
+          "end": 440.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "better",
+          "start": 440.7799987792969,
+          "end": 441.0,
+          "prob": null
+        },
+        {
+          "word": "next",
+          "start": 441.0,
+          "end": 441.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "week",
+          "start": 441.29998779296875,
+          "end": 441.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 441.70001220703125,
+          "end": 441.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "want",
+          "start": 441.9200134277344,
+          "end": 441.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 441.9200134277344,
+          "end": 442.0,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 442.0,
+          "end": 442.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "come",
+          "start": 442.05999755859375,
+          "end": 442.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "back",
+          "start": 442.1600036621094,
+          "end": 442.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 442.32000732421875,
+          "end": 442.5,
+          "prob": null
+        },
+        {
+          "word": "see",
+          "start": 442.5,
+          "end": 442.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "me",
+          "start": 442.6600036621094,
+          "end": 442.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 443.239990234375,
+          "end": 444.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "we",
+          "start": 444.17999267578125,
+          "end": 444.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "can",
+          "start": 444.3399963378906,
+          "end": 444.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 444.4200134277344,
+          "end": 444.5400085449219,
+          "prob": null
+        },
+        {
+          "word": "another",
+          "start": 444.5400085449219,
+          "end": 444.760009765625,
+          "prob": null
+        },
+        {
+          "word": "look",
+          "start": 444.760009765625,
+          "end": 444.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 444.8999938964844,
+          "end": 444.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 444.9800109863281,
+          "end": 445.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "symptoms",
+          "start": 445.2200012207031,
+          "end": 445.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 445.5400085449219,
+          "end": 445.739990234375,
+          "prob": null
+        },
+        {
+          "word": "Thanks",
+          "start": 448.2799987792969,
+          "end": 448.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "Do",
+          "start": 449.8399963378906,
+          "end": 450.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 450.0799865722656,
+          "end": 450.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 450.0799865722656,
+          "end": 450.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "any",
+          "start": 450.1600036621094,
+          "end": 450.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "questions",
+          "start": 450.3599853515625,
+          "end": 450.5400085449219,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 450.5400085449219,
+          "end": 450.7799987792969,
+          "prob": null
+        },
+        {
+          "word": "me",
+          "start": 450.7799987792969,
+          "end": 450.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 463.3999938964844,
+          "end": 463.8399963378906,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 463.8399963378906,
+          "end": 464.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "hope",
+          "start": 464.05999755859375,
+          "end": 464.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 464.17999267578125,
+          "end": 464.260009765625,
+          "prob": null
+        },
+        {
+          "word": "get",
+          "start": 464.260009765625,
+          "end": 464.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "better",
+          "start": 464.3800048828125,
+          "end": 464.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "soon",
+          "start": 464.6000061035156,
+          "end": 465.260009765625,
+          "prob": null
+        },
+        {
+          "word": "Thank",
+          "start": 467.3800048828125,
+          "end": 467.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "you",
+          "start": 467.70001220703125,
+          "end": 467.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "Bye",
+          "start": 468.1600036621094,
+          "end": 468.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "bye",
+          "start": 468.4800109863281,
+          "end": 468.6400146484375,
+          "prob": null
+        }
+      ]
+    },
+    "patient": {
+      "segments": [
+        {
+          "start": 9.239999771118164,
+          "end": 29.360000610351562,
+          "text": "Hi, yes, so my name is Robert, yep, I'm 48, that's right, right, so I've been having"
+        },
+        {
+          "start": 29.360000610351562,
+          "end": 42.540000915527344,
+          "text": "diarrhoea for like, let's say, past three days more or less. Yeah, so it's been a very"
+        },
+        {
+          "start": 42.540000915527344,
+          "end": 49.720001220703125,
+          "text": "bad diarrhoea, so it keeps me like, I keep going back and forth to the toilet very often."
+        },
+        {
+          "start": 51.220001220703125,
+          "end": 59.08000183105469,
+          "text": "Yeah, it started like three days ago and so it started with vomiting, so I vomited a couple"
+        },
+        {
+          "start": 59.08000183105469,
+          "end": 75.22000122070312,
+          "text": "of times, but then that went away and yeah, it's just diarrhoea now. Yeah, around five"
+        },
+        {
+          "start": 75.22000122070312,
+          "end": 96.12000274658203,
+          "text": "to six times a day. Yes, it's definitely watery, loose stools, yeah. No, not that I could see."
+        },
+        {
+          "start": 101.94000244140625,
+          "end": 113.77999877929688,
+          "text": "No, not really, no, but I feel like I can't really drink too much, so I feel very dehydrated."
+        },
+        {
+          "start": 117.12000274658203,
+          "end": 125.81999969482422,
+          "text": "Yeah, because really I'm like, I feel like I don't drink enough, like I drink, I'm trying"
+        },
+        {
+          "start": 125.81999969482422,
+          "end": 133.77999877929688,
+          "text": "to drink, but then I just go to the loo and I poo everything and I feel dehydrated again."
+        },
+        {
+          "start": 142.72000122070312,
+          "end": 150.8000030517578,
+          "text": "Not much, not much, just a little bit, but I don't feel, I don't really feel like I have"
+        },
+        {
+          "start": 157.22000122070312,
+          "end": 176.17999267578125,
+          "text": "an appetite. Yes, yes. So not really, I feel a little bit warm, probably at the beginning"
+        },
+        {
+          "start": 176.17999267578125,
+          "end": 182.89999389648438,
+          "text": "I was feeling I had a bit of temperature, but now I feel, I feel kind of fine. I feel"
+        },
+        {
+          "start": 182.89999389648438,
+          "end": 203.55999755859375,
+          "text": "very weak though. Not really. Not that I remember, what was I doing? I was at home, I was working"
+        },
+        {
+          "start": 204.1199951171875,
+          "end": 214.10000610351562,
+          "text": "on my computer and yeah, I just felt like some nausea and I had to vomit and then I"
+        },
+        {
+          "start": 221.13999938964844,
+          "end": 243.86000061035156,
+          "text": "remember, no. Now that I know, now that I know. Yeah, yeah, I remember, yeah. So,"
+        },
+        {
+          "start": 243.86000061035156,
+          "end": 273.6600036621094,
+          "text": "I do suffer of asthma, so I do have my nailers that I use infrequently, let's say only when I"
+        },
+        {
+          "start": 273.6600036621094,
+          "end": 287.3800048828125,
+          "text": "know of. So my father has high, well, used to have high blood pressure. He actually,"
+        },
+        {
+          "start": 287.5,
+          "end": 301.32000732421875,
+          "text": "so he actually died of bowel cancer like 10 years ago. Oh yes, so probably it's worth"
+        },
+        {
+          "start": 301.32000732421875,
+          "end": 326.4800109863281,
+          "text": "mentioning, she has diabetes. It's type 2. Sorry? Oh, I live alone."
+        },
+        {
+          "start": 330.82000732421875,
+          "end": 336.1199951171875,
+          "text": "Well, I haven't been able to work in the past few days, but yes, like in my,"
+        },
+        {
+          "start": 339.3800048828125,
+          "end": 353.94000244140625,
+          "text": "I'm a software engineer. Yes, yes, I have. These last three days I've been feeling really unwell,"
+        },
+        {
+          "start": 353.94000244140625,
+          "end": 368.2799987792969,
+          "text": "so I couldn't work. Not really. I drink infrequently, like socially, let's say,"
+        },
+        {
+          "start": 368.2799987792969,
+          "end": 394.0400085449219,
+          "text": "and I don't smoke. Okay. All right."
+        },
+        {
+          "start": 404.05999755859375,
+          "end": 404.70001220703125,
+          "text": "Okay."
+        },
+        {
+          "start": 411.739990234375,
+          "end": 413.32000732421875,
+          "text": "Sorry, what's the name of that?"
+        },
+        {
+          "start": 417.4200134277344,
+          "end": 418.82000732421875,
+          "text": "Okay."
+        },
+        {
+          "start": 429.79998779296875,
+          "end": 431.20001220703125,
+          "text": "Okay."
+        },
+        {
+          "start": 446.3800048828125,
+          "end": 448.5199890136719,
+          "text": "That sounds good, that sounds good."
+        },
+        {
+          "start": 448.67999267578125,
+          "end": 449.6400146484375,
+          "text": "Thanks so much."
+        },
+        {
+          "start": 451.9200134277344,
+          "end": 453.55999755859375,
+          "text": "No, I think that's fine."
+        },
+        {
+          "start": 454.67999267578125,
+          "end": 460.2200012207031,
+          "text": "Yeah, I'll try to write and drink plenty of fluid and I hope it goes away."
+        },
+        {
+          "start": 460.6400146484375,
+          "end": 463.6000061035156,
+          "text": "If it doesn't, I'll call back, is that okay?"
+        },
+        {
+          "start": 465.7200012207031,
+          "end": 466.5799865722656,
+          "text": "Thanks a lot."
+        },
+        {
+          "start": 466.70001220703125,
+          "end": 468.0799865722656,
+          "text": "Thanks so much for your time."
+        },
+        {
+          "start": 469.3800048828125,
+          "end": 470.1600036621094,
+          "text": "Okay, bye."
+        }
+      ],
+      "words": [
+        {
+          "word": "Hi",
+          "start": 9.239999771118164,
+          "end": 10.640000343322754,
+          "prob": null
+        },
+        {
+          "word": "yes",
+          "start": 10.640000343322754,
+          "end": 12.039999961853027,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 12.039999961853027,
+          "end": 13.119999885559082,
+          "prob": null
+        },
+        {
+          "word": "my",
+          "start": 13.119999885559082,
+          "end": 13.199999809265137,
+          "prob": null
+        },
+        {
+          "word": "name",
+          "start": 13.199999809265137,
+          "end": 13.380000114440918,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 13.380000114440918,
+          "end": 13.600000381469727,
+          "prob": null
+        },
+        {
+          "word": "Robert",
+          "start": 13.600000381469727,
+          "end": 14.039999961853027,
+          "prob": null
+        },
+        {
+          "word": "yep",
+          "start": 15.979999542236328,
+          "end": 16.280000686645508,
+          "prob": null
+        },
+        {
+          "word": "I'm",
+          "start": 17.700000762939453,
+          "end": 18.84000015258789,
+          "prob": null
+        },
+        {
+          "word": "48",
+          "start": 18.84000015258789,
+          "end": 19.81999969482422,
+          "prob": null
+        },
+        {
+          "word": "that's",
+          "start": 21.65999984741211,
+          "end": 22.100000381469727,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 22.100000381469727,
+          "end": 23.860000610351562,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 23.8799991607666,
+          "end": 26.719999313354492,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 26.719999313354492,
+          "end": 27.15999984741211,
+          "prob": null
+        },
+        {
+          "word": "I've",
+          "start": 27.15999984741211,
+          "end": 28.360000610351562,
+          "prob": null
+        },
+        {
+          "word": "been",
+          "start": 28.360000610351562,
+          "end": 28.399999618530273,
+          "prob": null
+        },
+        {
+          "word": "having",
+          "start": 28.399999618530273,
+          "end": 29.360000610351562,
+          "prob": null
+        },
+        {
+          "word": "diarrhoea",
+          "start": 29.360000610351562,
+          "end": 30.6200008392334,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 30.6200008392334,
+          "end": 31.239999771118164,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 31.239999771118164,
+          "end": 31.520000457763672,
+          "prob": null
+        },
+        {
+          "word": "let's",
+          "start": 31.520000457763672,
+          "end": 31.780000686645508,
+          "prob": null
+        },
+        {
+          "word": "say",
+          "start": 31.780000686645508,
+          "end": 32.0,
+          "prob": null
+        },
+        {
+          "word": "past",
+          "start": 32.31999969482422,
+          "end": 32.58000183105469,
+          "prob": null
+        },
+        {
+          "word": "three",
+          "start": 32.58000183105469,
+          "end": 32.880001068115234,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 32.880001068115234,
+          "end": 33.279998779296875,
+          "prob": null
+        },
+        {
+          "word": "more",
+          "start": 33.279998779296875,
+          "end": 33.58000183105469,
+          "prob": null
+        },
+        {
+          "word": "or",
+          "start": 33.58000183105469,
+          "end": 34.060001373291016,
+          "prob": null
+        },
+        {
+          "word": "less",
+          "start": 34.060001373291016,
+          "end": 34.060001373291016,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 40.2599983215332,
+          "end": 40.900001525878906,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 40.900001525878906,
+          "end": 41.2599983215332,
+          "prob": null
+        },
+        {
+          "word": "it's",
+          "start": 41.2599983215332,
+          "end": 41.459999084472656,
+          "prob": null
+        },
+        {
+          "word": "been",
+          "start": 41.459999084472656,
+          "end": 41.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 41.63999938964844,
+          "end": 41.880001068115234,
+          "prob": null
+        },
+        {
+          "word": "very",
+          "start": 41.880001068115234,
+          "end": 42.540000915527344,
+          "prob": null
+        },
+        {
+          "word": "bad",
+          "start": 42.540000915527344,
+          "end": 43.119998931884766,
+          "prob": null
+        },
+        {
+          "word": "diarrhoea",
+          "start": 43.119998931884766,
+          "end": 43.70000076293945,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 43.97999954223633,
+          "end": 44.20000076293945,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 44.20000076293945,
+          "end": 44.58000183105469,
+          "prob": null
+        },
+        {
+          "word": "keeps",
+          "start": 44.58000183105469,
+          "end": 44.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "me",
+          "start": 44.86000061035156,
+          "end": 45.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 45.13999938964844,
+          "end": 45.34000015258789,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 45.540000915527344,
+          "end": 46.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "keep",
+          "start": 46.18000030517578,
+          "end": 46.400001525878906,
+          "prob": null
+        },
+        {
+          "word": "going",
+          "start": 46.400001525878906,
+          "end": 46.720001220703125,
+          "prob": null
+        },
+        {
+          "word": "back",
+          "start": 46.720001220703125,
+          "end": 46.959999084472656,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 46.959999084472656,
+          "end": 47.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "forth",
+          "start": 47.63999938964844,
+          "end": 47.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 47.63999938964844,
+          "end": 48.20000076293945,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 48.20000076293945,
+          "end": 48.779998779296875,
+          "prob": null
+        },
+        {
+          "word": "toilet",
+          "start": 48.779998779296875,
+          "end": 48.779998779296875,
+          "prob": null
+        },
+        {
+          "word": "very",
+          "start": 48.779998779296875,
+          "end": 49.20000076293945,
+          "prob": null
+        },
+        {
+          "word": "often",
+          "start": 49.20000076293945,
+          "end": 49.720001220703125,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 51.220001220703125,
+          "end": 51.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 51.86000061035156,
+          "end": 52.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "started",
+          "start": 52.13999938964844,
+          "end": 52.58000183105469,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 52.58000183105469,
+          "end": 53.02000045776367,
+          "prob": null
+        },
+        {
+          "word": "three",
+          "start": 53.02000045776367,
+          "end": 53.15999984741211,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 53.15999984741211,
+          "end": 53.41999816894531,
+          "prob": null
+        },
+        {
+          "word": "ago",
+          "start": 53.41999816894531,
+          "end": 53.720001220703125,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 53.720001220703125,
+          "end": 55.599998474121094,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 55.599998474121094,
+          "end": 56.279998779296875,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 56.279998779296875,
+          "end": 56.5,
+          "prob": null
+        },
+        {
+          "word": "started",
+          "start": 56.5,
+          "end": 56.720001220703125,
+          "prob": null
+        },
+        {
+          "word": "with",
+          "start": 56.720001220703125,
+          "end": 57.36000061035156,
+          "prob": null
+        },
+        {
+          "word": "vomiting",
+          "start": 57.36000061035156,
+          "end": 57.36000061035156,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 57.47999954223633,
+          "end": 57.619998931884766,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 57.619998931884766,
+          "end": 58.060001373291016,
+          "prob": null
+        },
+        {
+          "word": "vomited",
+          "start": 58.060001373291016,
+          "end": 58.220001220703125,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 58.220001220703125,
+          "end": 59.060001373291016,
+          "prob": null
+        },
+        {
+          "word": "couple",
+          "start": 59.060001373291016,
+          "end": 59.08000183105469,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 59.08000183105469,
+          "end": 59.2599983215332,
+          "prob": null
+        },
+        {
+          "word": "times",
+          "start": 59.2599983215332,
+          "end": 59.68000030517578,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 60.08000183105469,
+          "end": 60.779998779296875,
+          "prob": null
+        },
+        {
+          "word": "then",
+          "start": 60.779998779296875,
+          "end": 61.099998474121094,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 61.099998474121094,
+          "end": 61.779998779296875,
+          "prob": null
+        },
+        {
+          "word": "went",
+          "start": 61.779998779296875,
+          "end": 61.939998626708984,
+          "prob": null
+        },
+        {
+          "word": "away",
+          "start": 61.939998626708984,
+          "end": 62.5,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 62.5,
+          "end": 63.540000915527344,
+          "prob": null
+        },
+        {
+          "word": "yeah",
+          "start": 63.540000915527344,
+          "end": 64.5,
+          "prob": null
+        },
+        {
+          "word": "it's",
+          "start": 64.5,
+          "end": 64.68000030517578,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 64.68000030517578,
+          "end": 65.30000305175781,
+          "prob": null
+        },
+        {
+          "word": "diarrhoea",
+          "start": 65.30000305175781,
+          "end": 65.5999984741211,
+          "prob": null
+        },
+        {
+          "word": "now",
+          "start": 65.5999984741211,
+          "end": 69.62000274658203,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 72.87999725341797,
+          "end": 74.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "around",
+          "start": 74.05999755859375,
+          "end": 74.4800033569336,
+          "prob": null
+        },
+        {
+          "word": "five",
+          "start": 74.4800033569336,
+          "end": 75.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 75.22000122070312,
+          "end": 75.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "six",
+          "start": 75.44000244140625,
+          "end": 75.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "times",
+          "start": 75.83999633789062,
+          "end": 76.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 76.18000030517578,
+          "end": 76.58000183105469,
+          "prob": null
+        },
+        {
+          "word": "day",
+          "start": 76.58000183105469,
+          "end": 76.76000213623047,
+          "prob": null
+        },
+        {
+          "word": "Yes",
+          "start": 85.69999694824219,
+          "end": 86.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "it's",
+          "start": 86.26000213623047,
+          "end": 86.5999984741211,
+          "prob": null
+        },
+        {
+          "word": "definitely",
+          "start": 86.5999984741211,
+          "end": 87.81999969482422,
+          "prob": null
+        },
+        {
+          "word": "watery",
+          "start": 87.81999969482422,
+          "end": 88.95999908447266,
+          "prob": null
+        },
+        {
+          "word": "loose",
+          "start": 88.95999908447266,
+          "end": 90.4000015258789,
+          "prob": null
+        },
+        {
+          "word": "stools",
+          "start": 90.4000015258789,
+          "end": 90.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "yeah",
+          "start": 91.0199966430664,
+          "end": 92.12000274658203,
+          "prob": null
+        },
+        {
+          "word": "No",
+          "start": 93.83999633789062,
+          "end": 94.4000015258789,
+          "prob": null
+        },
+        {
+          "word": "not",
+          "start": 94.4000015258789,
+          "end": 94.69999694824219,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 94.69999694824219,
+          "end": 94.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 94.94000244140625,
+          "end": 95.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "could",
+          "start": 95.18000030517578,
+          "end": 95.18000030517578,
+          "prob": null
+        },
+        {
+          "word": "see",
+          "start": 95.18000030517578,
+          "end": 96.12000274658203,
+          "prob": null
+        },
+        {
+          "word": "No",
+          "start": 101.94000244140625,
+          "end": 102.91999816894531,
+          "prob": null
+        },
+        {
+          "word": "not",
+          "start": 103.13999938964844,
+          "end": 103.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 103.13999938964844,
+          "end": 104.12000274658203,
+          "prob": null
+        },
+        {
+          "word": "no",
+          "start": 104.5199966430664,
+          "end": 105.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 105.05999755859375,
+          "end": 106.12000274658203,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 106.12000274658203,
+          "end": 106.5199966430664,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 106.5199966430664,
+          "end": 106.9800033569336,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 106.9800033569336,
+          "end": 107.87999725341797,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 107.87999725341797,
+          "end": 108.54000091552734,
+          "prob": null
+        },
+        {
+          "word": "can't",
+          "start": 108.54000091552734,
+          "end": 109.45999908447266,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 109.45999908447266,
+          "end": 110.23999786376953,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 110.23999786376953,
+          "end": 110.5,
+          "prob": null
+        },
+        {
+          "word": "too",
+          "start": 110.5,
+          "end": 110.81999969482422,
+          "prob": null
+        },
+        {
+          "word": "much",
+          "start": 110.81999969482422,
+          "end": 111.04000091552734,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 111.19999694824219,
+          "end": 111.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 111.22000122070312,
+          "end": 111.37999725341797,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 111.37999725341797,
+          "end": 111.5,
+          "prob": null
+        },
+        {
+          "word": "very",
+          "start": 111.5,
+          "end": 112.0199966430664,
+          "prob": null
+        },
+        {
+          "word": "dehydrated",
+          "start": 112.0199966430664,
+          "end": 113.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 117.12000274658203,
+          "end": 117.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "because",
+          "start": 117.77999877929688,
+          "end": 118.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 118.22000122070312,
+          "end": 119.31999969482422,
+          "prob": null
+        },
+        {
+          "word": "I'm",
+          "start": 119.31999969482422,
+          "end": 120.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 120.66000366210938,
+          "end": 120.9800033569336,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 121.5999984741211,
+          "end": 122.45999908447266,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 122.45999908447266,
+          "end": 122.69999694824219,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 122.69999694824219,
+          "end": 122.9000015258789,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 122.9000015258789,
+          "end": 123.08000183105469,
+          "prob": null
+        },
+        {
+          "word": "don't",
+          "start": 123.08000183105469,
+          "end": 123.30000305175781,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 123.30000305175781,
+          "end": 123.5999984741211,
+          "prob": null
+        },
+        {
+          "word": "enough",
+          "start": 123.5999984741211,
+          "end": 124.0,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 124.16000366210938,
+          "end": 124.26000213623047,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 124.26000213623047,
+          "end": 124.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 124.86000061035156,
+          "end": 125.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "I'm",
+          "start": 125.62000274658203,
+          "end": 125.62000274658203,
+          "prob": null
+        },
+        {
+          "word": "trying",
+          "start": 125.62000274658203,
+          "end": 125.81999969482422,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 125.81999969482422,
+          "end": 126.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 126.33999633789062,
+          "end": 126.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 126.5199966430664,
+          "end": 126.5999984741211,
+          "prob": null
+        },
+        {
+          "word": "then",
+          "start": 126.5999984741211,
+          "end": 126.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 126.83999633789062,
+          "end": 126.9800033569336,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 126.9800033569336,
+          "end": 127.23999786376953,
+          "prob": null
+        },
+        {
+          "word": "go",
+          "start": 127.23999786376953,
+          "end": 127.41999816894531,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 127.41999816894531,
+          "end": 127.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 127.55999755859375,
+          "end": 127.95999908447266,
+          "prob": null
+        },
+        {
+          "word": "loo",
+          "start": 127.95999908447266,
+          "end": 127.95999908447266,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 127.95999908447266,
+          "end": 128.1999969482422,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 128.1999969482422,
+          "end": 128.97999572753906,
+          "prob": null
+        },
+        {
+          "word": "poo",
+          "start": 128.97999572753906,
+          "end": 131.3000030517578,
+          "prob": null
+        },
+        {
+          "word": "everything",
+          "start": 131.3000030517578,
+          "end": 131.9199981689453,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 131.9199981689453,
+          "end": 132.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 132.13999938964844,
+          "end": 132.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 132.33999633789062,
+          "end": 132.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "dehydrated",
+          "start": 132.4600067138672,
+          "end": 133.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "again",
+          "start": 133.0399932861328,
+          "end": 133.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "Not",
+          "start": 142.72000122070312,
+          "end": 143.36000061035156,
+          "prob": null
+        },
+        {
+          "word": "much",
+          "start": 143.36000061035156,
+          "end": 144.0,
+          "prob": null
+        },
+        {
+          "word": "not",
+          "start": 144.17999267578125,
+          "end": 144.4199981689453,
+          "prob": null
+        },
+        {
+          "word": "much",
+          "start": 144.4199981689453,
+          "end": 144.74000549316406,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 144.77999877929688,
+          "end": 145.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 145.13999938964844,
+          "end": 145.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "little",
+          "start": 145.3800048828125,
+          "end": 145.52000427246094,
+          "prob": null
+        },
+        {
+          "word": "bit",
+          "start": 145.52000427246094,
+          "end": 145.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 146.0,
+          "end": 146.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 146.22000122070312,
+          "end": 146.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "don't",
+          "start": 146.24000549316406,
+          "end": 146.39999389648438,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 146.39999389648438,
+          "end": 146.8000030517578,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 147.66000366210938,
+          "end": 148.4199981689453,
+          "prob": null
+        },
+        {
+          "word": "don't",
+          "start": 148.4199981689453,
+          "end": 148.63999938964844,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 148.63999938964844,
+          "end": 149.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 149.22000122070312,
+          "end": 149.60000610351562,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 149.60000610351562,
+          "end": 149.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 149.9600067138672,
+          "end": 150.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 150.47999572753906,
+          "end": 150.8000030517578,
+          "prob": null
+        },
+        {
+          "word": "an",
+          "start": 157.22000122070312,
+          "end": 158.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "appetite",
+          "start": 158.44000244140625,
+          "end": 159.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "Yes",
+          "start": 160.25999450683594,
+          "end": 160.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "yes",
+          "start": 160.8800048828125,
+          "end": 165.0,
+          "prob": null
+        },
+        {
+          "word": "So",
+          "start": 166.77999877929688,
+          "end": 168.0,
+          "prob": null
+        },
+        {
+          "word": "not",
+          "start": 168.0,
+          "end": 168.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 168.6999969482422,
+          "end": 169.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 169.8000030517578,
+          "end": 170.25999450683594,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 170.25999450683594,
+          "end": 171.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 171.32000732421875,
+          "end": 171.75999450683594,
+          "prob": null
+        },
+        {
+          "word": "little",
+          "start": 171.75999450683594,
+          "end": 172.02000427246094,
+          "prob": null
+        },
+        {
+          "word": "bit",
+          "start": 172.02000427246094,
+          "end": 172.5800018310547,
+          "prob": null
+        },
+        {
+          "word": "warm",
+          "start": 172.5800018310547,
+          "end": 173.16000366210938,
+          "prob": null
+        },
+        {
+          "word": "probably",
+          "start": 174.4600067138672,
+          "end": 175.16000366210938,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 175.16000366210938,
+          "end": 175.60000610351562,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 175.60000610351562,
+          "end": 175.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "beginning",
+          "start": 175.77999877929688,
+          "end": 176.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 176.17999267578125,
+          "end": 176.39999389648438,
+          "prob": null
+        },
+        {
+          "word": "was",
+          "start": 176.39999389648438,
+          "end": 176.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "feeling",
+          "start": 176.66000366210938,
+          "end": 177.02000427246094,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 177.02000427246094,
+          "end": 177.27999877929688,
+          "prob": null
+        },
+        {
+          "word": "had",
+          "start": 177.27999877929688,
+          "end": 177.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 177.47999572753906,
+          "end": 177.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "bit",
+          "start": 177.67999267578125,
+          "end": 177.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 177.82000732421875,
+          "end": 178.10000610351562,
+          "prob": null
+        },
+        {
+          "word": "temperature",
+          "start": 178.10000610351562,
+          "end": 178.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 179.16000366210938,
+          "end": 179.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "now",
+          "start": 179.5399932861328,
+          "end": 180.02000427246094,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 180.02000427246094,
+          "end": 180.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 180.24000549316406,
+          "end": 180.47999572753906,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 180.47999572753906,
+          "end": 180.75999450683594,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 180.75999450683594,
+          "end": 180.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "kind",
+          "start": 180.86000061035156,
+          "end": 181.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 181.05999755859375,
+          "end": 181.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "fine",
+          "start": 181.4600067138672,
+          "end": 181.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 182.5399932861328,
+          "end": 182.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "feel",
+          "start": 182.6999969482422,
+          "end": 182.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "very",
+          "start": 182.89999389648438,
+          "end": 183.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "weak",
+          "start": 183.24000549316406,
+          "end": 183.74000549316406,
+          "prob": null
+        },
+        {
+          "word": "though",
+          "start": 183.74000549316406,
+          "end": 186.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "Not",
+          "start": 188.5,
+          "end": 189.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 189.05999755859375,
+          "end": 189.97999572753906,
+          "prob": null
+        },
+        {
+          "word": "Not",
+          "start": 198.47999572753906,
+          "end": 199.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 199.0399932861328,
+          "end": 199.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 199.32000732421875,
+          "end": 199.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "remember",
+          "start": 199.66000366210938,
+          "end": 200.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "what",
+          "start": 200.47999572753906,
+          "end": 200.72000122070312,
+          "prob": null
+        },
+        {
+          "word": "was",
+          "start": 200.72000122070312,
+          "end": 200.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 200.89999389648438,
+          "end": 201.16000366210938,
+          "prob": null
+        },
+        {
+          "word": "doing",
+          "start": 201.16000366210938,
+          "end": 201.3000030517578,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 201.44000244140625,
+          "end": 202.0,
+          "prob": null
+        },
+        {
+          "word": "was",
+          "start": 202.0,
+          "end": 202.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "at",
+          "start": 202.24000549316406,
+          "end": 202.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "home",
+          "start": 202.6999969482422,
+          "end": 202.75999450683594,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 202.8000030517578,
+          "end": 202.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "was",
+          "start": 202.94000244140625,
+          "end": 203.1999969482422,
+          "prob": null
+        },
+        {
+          "word": "working",
+          "start": 203.1999969482422,
+          "end": 203.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "on",
+          "start": 203.94000244140625,
+          "end": 204.25999450683594,
+          "prob": null
+        },
+        {
+          "word": "my",
+          "start": 204.25999450683594,
+          "end": 204.66000366210938,
+          "prob": null
+        },
+        {
+          "word": "computer",
+          "start": 204.66000366210938,
+          "end": 205.27999877929688,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 205.27999877929688,
+          "end": 206.27999877929688,
+          "prob": null
+        },
+        {
+          "word": "yeah",
+          "start": 206.27999877929688,
+          "end": 206.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 206.5800018310547,
+          "end": 206.72000122070312,
+          "prob": null
+        },
+        {
+          "word": "just",
+          "start": 206.72000122070312,
+          "end": 206.9199981689453,
+          "prob": null
+        },
+        {
+          "word": "felt",
+          "start": 206.9199981689453,
+          "end": 207.22000122070312,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 207.22000122070312,
+          "end": 208.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "some",
+          "start": 208.0399932861328,
+          "end": 208.3000030517578,
+          "prob": null
+        },
+        {
+          "word": "nausea",
+          "start": 208.3000030517578,
+          "end": 208.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 208.89999389648438,
+          "end": 209.0800018310547,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 209.0800018310547,
+          "end": 209.25999450683594,
+          "prob": null
+        },
+        {
+          "word": "had",
+          "start": 209.25999450683594,
+          "end": 209.4199981689453,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 209.4199981689453,
+          "end": 209.9600067138672,
+          "prob": null
+        },
+        {
+          "word": "vomit",
+          "start": 209.9600067138672,
+          "end": 210.3000030517578,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 210.3000030517578,
+          "end": 210.9199981689453,
+          "prob": null
+        },
+        {
+          "word": "then",
+          "start": 210.9199981689453,
+          "end": 211.10000610351562,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 211.10000610351562,
+          "end": 214.10000610351562,
+          "prob": null
+        },
+        {
+          "word": "remember",
+          "start": 221.13999938964844,
+          "end": 222.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "no",
+          "start": 222.5399932861328,
+          "end": 223.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "Now",
+          "start": 227.94000244140625,
+          "end": 229.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 229.33999633789062,
+          "end": 229.4600067138672,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 229.4600067138672,
+          "end": 229.6199951171875,
+          "prob": null
+        },
+        {
+          "word": "know",
+          "start": 229.6199951171875,
+          "end": 229.89999389648438,
+          "prob": null
+        },
+        {
+          "word": "now",
+          "start": 230.16000366210938,
+          "end": 230.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 230.3800048828125,
+          "end": 230.52000427246094,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 230.52000427246094,
+          "end": 230.52000427246094,
+          "prob": null
+        },
+        {
+          "word": "know",
+          "start": 230.52000427246094,
+          "end": 231.77999877929688,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 236.66000366210938,
+          "end": 238.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "yeah",
+          "start": 238.4199981689453,
+          "end": 239.02000427246094,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 239.02000427246094,
+          "end": 239.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "remember",
+          "start": 239.17999267578125,
+          "end": 240.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "yeah",
+          "start": 240.17999267578125,
+          "end": 242.24000549316406,
+          "prob": null
+        },
+        {
+          "word": "So",
+          "start": 242.4600067138672,
+          "end": 243.86000061035156,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 243.86000061035156,
+          "end": 244.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 244.33999633789062,
+          "end": 244.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "suffer",
+          "start": 244.94000244140625,
+          "end": 245.1999969482422,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 245.1999969482422,
+          "end": 245.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "asthma",
+          "start": 245.83999633789062,
+          "end": 245.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 246.0800018310547,
+          "end": 246.6999969482422,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 246.6999969482422,
+          "end": 247.13999938964844,
+          "prob": null
+        },
+        {
+          "word": "do",
+          "start": 247.13999938964844,
+          "end": 247.75999450683594,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 247.75999450683594,
+          "end": 247.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "my",
+          "start": 247.8800048828125,
+          "end": 248.25999450683594,
+          "prob": null
+        },
+        {
+          "word": "nailers",
+          "start": 248.25999450683594,
+          "end": 249.0399932861328,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 249.0399932861328,
+          "end": 249.9199981689453,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 249.9199981689453,
+          "end": 250.16000366210938,
+          "prob": null
+        },
+        {
+          "word": "use",
+          "start": 250.16000366210938,
+          "end": 253.33999633789062,
+          "prob": null
+        },
+        {
+          "word": "infrequently",
+          "start": 253.33999633789062,
+          "end": 254.83999633789062,
+          "prob": null
+        },
+        {
+          "word": "let's",
+          "start": 255.0800018310547,
+          "end": 255.27999877929688,
+          "prob": null
+        },
+        {
+          "word": "say",
+          "start": 255.27999877929688,
+          "end": 255.5399932861328,
+          "prob": null
+        },
+        {
+          "word": "only",
+          "start": 255.5399932861328,
+          "end": 255.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "when",
+          "start": 255.82000732421875,
+          "end": 256.0,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 256.0,
+          "end": 273.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "know",
+          "start": 273.6600036621094,
+          "end": 274.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 274.1199951171875,
+          "end": 274.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "So",
+          "start": 280.0400085449219,
+          "end": 280.760009765625,
+          "prob": null
+        },
+        {
+          "word": "my",
+          "start": 280.760009765625,
+          "end": 281.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "father",
+          "start": 281.0799865722656,
+          "end": 281.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "has",
+          "start": 281.8599853515625,
+          "end": 282.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "high",
+          "start": 282.3399963378906,
+          "end": 283.260009765625,
+          "prob": null
+        },
+        {
+          "word": "well",
+          "start": 283.4800109863281,
+          "end": 283.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "used",
+          "start": 283.94000244140625,
+          "end": 283.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 283.9800109863281,
+          "end": 284.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 284.20001220703125,
+          "end": 284.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "high",
+          "start": 284.55999755859375,
+          "end": 285.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "blood",
+          "start": 285.05999755859375,
+          "end": 285.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "pressure",
+          "start": 285.3599853515625,
+          "end": 285.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "He",
+          "start": 286.70001220703125,
+          "end": 286.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "actually",
+          "start": 286.7200012207031,
+          "end": 287.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 287.5,
+          "end": 287.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "he",
+          "start": 287.8999938964844,
+          "end": 288.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "actually",
+          "start": 288.0799865722656,
+          "end": 288.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "died",
+          "start": 288.4200134277344,
+          "end": 288.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 288.67999267578125,
+          "end": 290.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "bowel",
+          "start": 290.1600036621094,
+          "end": 290.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "cancer",
+          "start": 290.3800048828125,
+          "end": 290.760009765625,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 290.760009765625,
+          "end": 291.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "10",
+          "start": 291.1199951171875,
+          "end": 291.260009765625,
+          "prob": null
+        },
+        {
+          "word": "years",
+          "start": 291.260009765625,
+          "end": 291.5,
+          "prob": null
+        },
+        {
+          "word": "ago",
+          "start": 291.5,
+          "end": 293.3999938964844,
+          "prob": null
+        },
+        {
+          "word": "Oh",
+          "start": 298.44000244140625,
+          "end": 299.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "yes",
+          "start": 299.1600036621094,
+          "end": 299.5,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 299.6400146484375,
+          "end": 300.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "probably",
+          "start": 300.1199951171875,
+          "end": 300.8399963378906,
+          "prob": null
+        },
+        {
+          "word": "it's",
+          "start": 300.8399963378906,
+          "end": 301.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "worth",
+          "start": 301.20001220703125,
+          "end": 301.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "mentioning",
+          "start": 301.32000732421875,
+          "end": 301.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "she",
+          "start": 302.5,
+          "end": 302.739990234375,
+          "prob": null
+        },
+        {
+          "word": "has",
+          "start": 302.739990234375,
+          "end": 303.29998779296875,
+          "prob": null
+        },
+        {
+          "word": "diabetes",
+          "start": 303.29998779296875,
+          "end": 303.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "It's",
+          "start": 307.760009765625,
+          "end": 308.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "type",
+          "start": 308.8800048828125,
+          "end": 309.3599853515625,
+          "prob": null
+        },
+        {
+          "word": "2",
+          "start": 309.3599853515625,
+          "end": 309.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "Sorry",
+          "start": 322.3999938964844,
+          "end": 322.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "Oh",
+          "start": 324.760009765625,
+          "end": 325.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 325.5199890136719,
+          "end": 326.05999755859375,
+          "prob": null
+        },
+        {
+          "word": "live",
+          "start": 326.05999755859375,
+          "end": 326.1400146484375,
+          "prob": null
+        },
+        {
+          "word": "alone",
+          "start": 326.1400146484375,
+          "end": 326.4800109863281,
+          "prob": null
+        },
+        {
+          "word": "Well",
+          "start": 330.82000732421875,
+          "end": 331.4599914550781,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 331.4599914550781,
+          "end": 331.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "haven't",
+          "start": 331.70001220703125,
+          "end": 331.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "been",
+          "start": 331.8599853515625,
+          "end": 332.1000061035156,
+          "prob": null
+        },
+        {
+          "word": "able",
+          "start": 332.1000061035156,
+          "end": 332.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 332.2799987792969,
+          "end": 332.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "work",
+          "start": 332.67999267578125,
+          "end": 333.0,
+          "prob": null
+        },
+        {
+          "word": "in",
+          "start": 333.0,
+          "end": 333.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 333.2200012207031,
+          "end": 333.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "past",
+          "start": 333.3800048828125,
+          "end": 333.5,
+          "prob": null
+        },
+        {
+          "word": "few",
+          "start": 333.5,
+          "end": 333.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 333.8800048828125,
+          "end": 333.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "but",
+          "start": 334.1400146484375,
+          "end": 334.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "yes",
+          "start": 334.1600036621094,
+          "end": 334.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 334.9200134277344,
+          "end": 335.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "in",
+          "start": 335.3399963378906,
+          "end": 335.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "my",
+          "start": 335.5799865722656,
+          "end": 336.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "I'm",
+          "start": 339.3800048828125,
+          "end": 339.760009765625,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 339.760009765625,
+          "end": 340.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "software",
+          "start": 340.1199951171875,
+          "end": 340.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "engineer",
+          "start": 340.1199951171875,
+          "end": 340.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "Yes",
+          "start": 347.9599914550781,
+          "end": 348.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "yes",
+          "start": 348.79998779296875,
+          "end": 349.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 349.3399963378906,
+          "end": 349.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "have",
+          "start": 349.6600036621094,
+          "end": 350.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "These",
+          "start": 351.20001220703125,
+          "end": 351.8399963378906,
+          "prob": null
+        },
+        {
+          "word": "last",
+          "start": 351.8399963378906,
+          "end": 352.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "three",
+          "start": 352.0799865722656,
+          "end": 352.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "days",
+          "start": 352.32000732421875,
+          "end": 352.5,
+          "prob": null
+        },
+        {
+          "word": "I've",
+          "start": 352.5,
+          "end": 352.7200012207031,
+          "prob": null
+        },
+        {
+          "word": "been",
+          "start": 352.7200012207031,
+          "end": 352.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "feeling",
+          "start": 352.8599853515625,
+          "end": 353.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 353.1600036621094,
+          "end": 353.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "unwell",
+          "start": 353.6600036621094,
+          "end": 353.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 353.94000244140625,
+          "end": 354.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 354.17999267578125,
+          "end": 354.5,
+          "prob": null
+        },
+        {
+          "word": "couldn't",
+          "start": 354.5,
+          "end": 354.739990234375,
+          "prob": null
+        },
+        {
+          "word": "work",
+          "start": 354.739990234375,
+          "end": 355.260009765625,
+          "prob": null
+        },
+        {
+          "word": "Not",
+          "start": 364.17999267578125,
+          "end": 364.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "really",
+          "start": 364.70001220703125,
+          "end": 365.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 365.5799865722656,
+          "end": 365.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 365.6600036621094,
+          "end": 365.94000244140625,
+          "prob": null
+        },
+        {
+          "word": "infrequently",
+          "start": 365.94000244140625,
+          "end": 366.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "like",
+          "start": 367.1600036621094,
+          "end": 367.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "socially",
+          "start": 367.5799865722656,
+          "end": 367.739990234375,
+          "prob": null
+        },
+        {
+          "word": "let's",
+          "start": 367.9200134277344,
+          "end": 368.1000061035156,
+          "prob": null
+        },
+        {
+          "word": "say",
+          "start": 368.1000061035156,
+          "end": 368.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 368.2799987792969,
+          "end": 368.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 368.44000244140625,
+          "end": 372.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "don't",
+          "start": 372.6000061035156,
+          "end": 372.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "smoke",
+          "start": 372.6400146484375,
+          "end": 372.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 382.6600036621094,
+          "end": 383.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "All",
+          "start": 393.17999267578125,
+          "end": 393.8399963378906,
+          "prob": null
+        },
+        {
+          "word": "right",
+          "start": 393.8399963378906,
+          "end": 394.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 404.05999755859375,
+          "end": 404.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "Sorry",
+          "start": 411.739990234375,
+          "end": 412.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "what's",
+          "start": 412.4200134277344,
+          "end": 412.6600036621094,
+          "prob": null
+        },
+        {
+          "word": "the",
+          "start": 412.6600036621094,
+          "end": 412.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "name",
+          "start": 412.9800109863281,
+          "end": 412.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 412.9800109863281,
+          "end": 413.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 413.1199951171875,
+          "end": 413.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 417.4200134277344,
+          "end": 418.82000732421875,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 429.79998779296875,
+          "end": 431.20001220703125,
+          "prob": null
+        },
+        {
+          "word": "That",
+          "start": 446.3800048828125,
+          "end": 446.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "sounds",
+          "start": 446.9800109863281,
+          "end": 447.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "good",
+          "start": 447.17999267578125,
+          "end": 447.5,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 447.5,
+          "end": 447.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "sounds",
+          "start": 447.9800109863281,
+          "end": 447.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "good",
+          "start": 447.9800109863281,
+          "end": 448.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "Thanks",
+          "start": 448.67999267578125,
+          "end": 449.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 449.1600036621094,
+          "end": 449.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "much",
+          "start": 449.4200134277344,
+          "end": 449.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "No",
+          "start": 451.9200134277344,
+          "end": 452.5199890136719,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 452.5199890136719,
+          "end": 452.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "think",
+          "start": 452.67999267578125,
+          "end": 452.79998779296875,
+          "prob": null
+        },
+        {
+          "word": "that's",
+          "start": 452.79998779296875,
+          "end": 453.1000061035156,
+          "prob": null
+        },
+        {
+          "word": "fine",
+          "start": 453.1000061035156,
+          "end": 453.55999755859375,
+          "prob": null
+        },
+        {
+          "word": "Yeah",
+          "start": 454.67999267578125,
+          "end": 455.2799987792969,
+          "prob": null
+        },
+        {
+          "word": "I'll",
+          "start": 455.2799987792969,
+          "end": 455.8800048828125,
+          "prob": null
+        },
+        {
+          "word": "try",
+          "start": 455.8800048828125,
+          "end": 456.1199951171875,
+          "prob": null
+        },
+        {
+          "word": "to",
+          "start": 456.1199951171875,
+          "end": 456.4200134277344,
+          "prob": null
+        },
+        {
+          "word": "write",
+          "start": 456.4200134277344,
+          "end": 456.5400085449219,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 456.5400085449219,
+          "end": 457.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "drink",
+          "start": 457.2200012207031,
+          "end": 457.760009765625,
+          "prob": null
+        },
+        {
+          "word": "plenty",
+          "start": 457.760009765625,
+          "end": 458.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "of",
+          "start": 458.3399963378906,
+          "end": 458.70001220703125,
+          "prob": null
+        },
+        {
+          "word": "fluid",
+          "start": 458.70001220703125,
+          "end": 458.8599853515625,
+          "prob": null
+        },
+        {
+          "word": "and",
+          "start": 458.8599853515625,
+          "end": 459.1000061035156,
+          "prob": null
+        },
+        {
+          "word": "I",
+          "start": 459.1000061035156,
+          "end": 459.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "hope",
+          "start": 459.44000244140625,
+          "end": 459.5,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 459.5,
+          "end": 459.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "goes",
+          "start": 459.67999267578125,
+          "end": 459.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "away",
+          "start": 459.8999938964844,
+          "end": 460.2200012207031,
+          "prob": null
+        },
+        {
+          "word": "If",
+          "start": 460.6400146484375,
+          "end": 460.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "it",
+          "start": 460.8999938964844,
+          "end": 461.0400085449219,
+          "prob": null
+        },
+        {
+          "word": "doesn't",
+          "start": 461.0400085449219,
+          "end": 461.3399963378906,
+          "prob": null
+        },
+        {
+          "word": "I'll",
+          "start": 461.6600036621094,
+          "end": 462.17999267578125,
+          "prob": null
+        },
+        {
+          "word": "call",
+          "start": 462.17999267578125,
+          "end": 462.67999267578125,
+          "prob": null
+        },
+        {
+          "word": "back",
+          "start": 462.67999267578125,
+          "end": 463.0199890136719,
+          "prob": null
+        },
+        {
+          "word": "is",
+          "start": 463.1199951171875,
+          "end": 463.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "that",
+          "start": 463.44000244140625,
+          "end": 463.44000244140625,
+          "prob": null
+        },
+        {
+          "word": "okay",
+          "start": 463.44000244140625,
+          "end": 463.6000061035156,
+          "prob": null
+        },
+        {
+          "word": "Thanks",
+          "start": 465.7200012207031,
+          "end": 466.32000732421875,
+          "prob": null
+        },
+        {
+          "word": "a",
+          "start": 466.32000732421875,
+          "end": 466.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "lot",
+          "start": 466.5799865722656,
+          "end": 466.5799865722656,
+          "prob": null
+        },
+        {
+          "word": "Thanks",
+          "start": 466.70001220703125,
+          "end": 466.9200134277344,
+          "prob": null
+        },
+        {
+          "word": "so",
+          "start": 466.9200134277344,
+          "end": 467.1600036621094,
+          "prob": null
+        },
+        {
+          "word": "much",
+          "start": 467.1600036621094,
+          "end": 467.3800048828125,
+          "prob": null
+        },
+        {
+          "word": "for",
+          "start": 467.3800048828125,
+          "end": 467.6400146484375,
+          "prob": null
+        },
+        {
+          "word": "your",
+          "start": 467.6400146484375,
+          "end": 467.8999938964844,
+          "prob": null
+        },
+        {
+          "word": "time",
+          "start": 467.8999938964844,
+          "end": 468.0799865722656,
+          "prob": null
+        },
+        {
+          "word": "Okay",
+          "start": 469.3800048828125,
+          "end": 469.9800109863281,
+          "prob": null
+        },
+        {
+          "word": "bye",
+          "start": 469.9800109863281,
+          "end": 470.1600036621094,
+          "prob": null
+        }
+      ]
+    }
+  }
+}

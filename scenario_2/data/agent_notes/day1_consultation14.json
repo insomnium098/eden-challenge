@@ -1,0 +1,44 @@
+{
+  "consultation_id": "day1_consultation14",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: April, 50F. IT developer (sedentary role). Lives with partner.\n\nPC: Cough + runny nose, ~5-6 days.\n\nHPC:\n- Cough: dry, continuous, all day, disturbing sleep. No purulent phlegm.\n- Coryzal: runny nose. Throat irritation secondary to coughing only - no true sore throat, no odynophagia.\n- ENT: ears not blocked, no otalgia, no discharge.\n- Resp: no breathlessness at rest (laboured only when coughing); no chest pain.\n- Systemic: subjective fevers/chills/rigors (shivering in bed despite warmth, layering clothes) - temperature not measured. Tired/lethargic. Generalised myalgia (arms, legs) - limiting usual Pilates.\n- GI: loose stool/diarrhoea at onset, now resolved. Appetite preserved. No nausea/vomiting.\n- GU: urinary symptoms nil, good oral fluid intake.\n- Other: no rash, no joint problems.\n\nBackground (EHR + transcript):\n- PMH: Type 2 diabetes; hypertension - both regularly monitored/under control.\n- DH: Metformin; Lisinopril.\n- Allergies: No known drug allergies.\n- FH: Father - type 2 diabetes.\n- SH: Ex-smoker (stopped 6 months). Alcohol: wine ~2-3 glasses on ~3 evenings/week (<14 units/week, just under recommended limit). Denies work stress. Took 1 day off, otherwise working. Partner well - no apparent transmission.\n\nImpression: Self-limiting viral illness (upper respiratory tract infection).\n\nPlan:\n- Reassurance - viral, typically 7-10 days; likely past the worst.\n- Rest, maintain fluids, regular paracetamol.\n- Advise 1-2 days off work / bed rest given possible infectivity; aim to return early next week.\n- Safety-net: review in 2-3 days if not improving; return sooner if cough worsens or shortness of breath develops/worsens; antibiotics may be considered if persistent fever and worsening cough (possible chest infection).\n- Lifestyle: advised to reduce alcohol given hypertension/diabetes - stepwise reduction discussed (->2 glasses/week, then 1, then review).\n\nNote: temperature not measured (fever subjective only); no examination/observations documented (likely remote consultation). Glucose status not specifically addressed despite diabetes background.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "mucky phlegm",
+      "standard": "purulent phlegm"
+    },
+    {
+      "term": "N&V",
+      "standard": "nausea and vomiting"
+    },
+    {
+      "term": "waterworks",
+      "standard": "urinary symptoms"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "sore throat (on swallow)",
+      "standard": "odynophagia"
+    },
+    {
+      "term": "ear pain",
+      "standard": "otalgia"
+    }
+  ],
+  "summary": "Checklist was unavailable, so no critical-item validation could be performed; the note reflects only what the transcript supports. The patient record matched the transcript (T2DM, hypertension, Metformin, Lisinopril, NKDA) and confirmed no allergy/interaction concerns since only OTC paracetamol was advised - no safety flags raised today.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

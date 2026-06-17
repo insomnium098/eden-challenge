@@ -1,0 +1,74 @@
+Patient: Okay. Oh, I can do that. Hello, can you hear me?
+Doctor: Hello. Hello. Just before we go any further, can I confirm your name and age, please?
+Patient: My name is Fiza and I'm 26.
+Doctor: Okay, and how can I help you this afternoon?
+Patient: So basically, I've been really stressed at work for the past few days and I've realised that I've got really dry, itchy skin.
+Doctor: Okay. Sorry to hear work's been so stressful. Tell me more about your skin firstly. You mentioned it's been dry and itchy. Whereabouts on your skin?
+Patient: All over my arms and my hands mainly.
+Doctor: Okay. Is this something you've had before? Did it come about quite suddenly or was it more kind of a gradual thing?
+Patient: I know.
+Patient: I think it started a few days ago.
+Doctor: Okay. And has it spread anywhere else? Has it spread to your chest, your legs, your face?
+Doctor: No. Okay. So apart from being dry and itchy, any other symptoms? Has it been sore? Has it been, have you noticed any cracked skin?
+Patient: So my skin's quite red and I'm using coconut butter for the past few days.
+Doctor: Okay. Okay. Thank you for mentioning all those. Okay. So the coconut butter hasn't helped with the itch. Okay. And you mentioned work's been quite stressful. What do you do for work?
+Patient: I don't have any spots, no fevers and I'm not sweating either.
+Patient: No, I haven't.
+Patient: I work as a teacher.
+Patient: No.
+Doctor: Okay. And in what way has work been stressful? Okay. Okay. All right. Well, I'm sorry to hear that and I hope it gets better. Going back to your skin, is it anything you've done perhaps which may have triggered your symptoms?
+Patient: I think the kids have been really annoying these days.
+Patient: I've been working really hard.
+Doctor: Anything you've touched or, for example, shower gel, soaps, fabric cleaners? Okay. Is that the first time in your life or have you been before? Okay. And did your symptoms start after you went swimming?
+Patient: I went swimming a few days ago.
+Patient: And now I've been before.
+Patient: Yes.
+Doctor: Okay. All right. You mentioned you've had no other fevers. Is that right? No fevers, no vomiting? No. How's your health otherwise? We'll get to medication in just a second. Do you feel generally run down? Do you feel tired?
+Patient: No.
+Patient: No.
+Patient: It's pretty good, yeah. I'm not on any medication.
+Patient: Yeah, I think I have been quite tired.
+Doctor: Okay. Okay. Are you eating and drinking okay? Your appetite's fine, is it? Okay. And your bowels, are your bowels working okay? No problems with vomiting or loose stools? Okay. And your waterworks are all okay? You're passing urine okay?
+Patient: Yeah, I've been drinking and eating as normal.
+Patient: Yeah.
+Patient: No.
+Doctor: Okay. All right. So just moving on, in terms of your other medical histories, anything else I should be aware of? Micogynon? Okay. Do you know what that is? Okay. It's a contraceptive pill. Does that make sense? Does that ring a bell now?
+Patient: Yep.
+Patient: I'm currently taking microchips.
+Patient: Yeah.
+Patient: No.
+Patient: Yeah.
+Doctor: Okay. Is it any other medications that you take? No. So in terms of your medication, there's no problems of skin problems in the past, things like eczema or dermatitis?
+Patient: Oh, no.
+Patient: No, I think it might just be the weather.
+Doctor: Sorry, what was that? You think it's the weather? Oh, you think the weather. Okay. No, it's okay. No problems. Do you suffer from allergies? Are you someone who suffers from allergies?
+Patient: I think it might just be the weather.
+Patient: Yeah.
+Patient: No.
+Doctor: Allergies, medication allergies? That is intolerant. Okay. That could be helpful to know. Fine. In terms of family history, is there anything in the family that you're aware of?
+Patient: I think I might have lactose intolerance.
+Patient: Yeah, so my dad has asthma and my mum has high fever.
+Doctor: Hay fever. Okay. Fine. Again, any skin problems I should be aware of? No. Okay. All right. Socially, who do you live with at home? Do you live alone? And do you smoke at all? Can I ask, do you smoke? Are you a smoker?
+Patient: Yep.
+Patient: No.
+Patient: It's just me.
+Patient: Yep.
+Patient: Oh, no, I don't smell.
+Doctor: Do you drink much and a lot of alcohol? Recreational drugs? Okay. And you said you work as a primary school teacher. The reason I ask is sometimes stress can be a contributing factor. You noticed yourself, life's been more stressful recently. All right. Do you think that might have any correlation to your symptoms?
+Patient: I know.
+Patient: Yes, that's right.
+Patient: I don't think so.
+Doctor: Okay. All right. Fine. Okay. Well, normally at this stage I'd like to proceed to examination. But based on your story, it's difficult. I think, you know, essentially the story is you've got dry, itchy rash on your, mainly on your hands, you mentioned, and your arms, which started
+Doctor: perhaps after swimming a few days ago, but no other symptoms you're feeling otherwise. Well, no fevers, no bleeding or discharge from skin. I wonder whether you may have something called dermatitis. Have you heard of that condition before?
+Patient: Yep.
+Patient: I have, yes.
+Doctor: Okay. Great. Well, I can give you a patient information leaflet about that, which gives a bit more information about the disease, but it's something that we can readily treat it with a couple of options. We have steroid creams I can give you, which will help with inflammation and something called emollients, which can help with the dry, dry skin. And that's something you just need to kind of paste on, onto your skin throughout the day for the next few days.
+Doctor: And hopefully that helps your symptoms. You can also try antihistamines, so you can get things over the counter. Pyriton, loratadine, that can sometimes help with the itchiness. Okay. And that's probably what I recommend. Paracetamol on this occasion wouldn't be helpful.
+Patient: Okay.
+Patient: Oh, thank you very much.
+Patient: Yeah, that sounds good.
+Doctor: Painkillers wouldn't be helpful on this occasion, but let's see how the next few days go. And if it's still not getting better, come back and see me next week and we can have another look again at your symptoms. Do you have any questions for me? Okay. Well, I wish you all the best. Have a good day. Thank you. Bye-bye.
+Patient: Okay, perfect. Thank you very much.
+Patient: I know.
+Patient: Oh, thank you very much.
+Patient: Bye.

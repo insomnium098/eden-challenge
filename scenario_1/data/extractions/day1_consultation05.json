@@ -1,0 +1,63 @@
+{
+  "cid": "day1_consultation05",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:05:31.080603+00:00",
+  "note": {
+    "presenting_complaint": "Lower abdominal pain and feeling hot and sweaty",
+    "history_of_presenting_complaint": "2/7 Hx of gradual-onset lower abdominal pain below the umbilicus. Burning in character, constant, and progressively worsening. Tender on self-palpation. Patient still ambulatory but pain is persistent. Associated pink urine noted, increased urinary frequency, and mild nausea. Feeling hot and sweaty but temperature not measured. Recent constipation (since last week) now resolved. Sexually active with single long-term partner, last contact 4/7 ago. LMP 2/52 ago. Implanon in situ ~1 year. Last STI screen 6/12 ago \u2014 normal.",
+    "associated_symptoms": [
+      "Pink urine (possible haematuria)",
+      "Increased urinary frequency",
+      "No dysuria / burning on micturition",
+      "Mild nausea",
+      "No vomiting",
+      "Feeling hot and sweaty (temperature not measured)",
+      "No diarrhoea",
+      "Recent constipation (now resolved)",
+      "No shortness of breath",
+      "No cough",
+      "No palpitations",
+      "No headaches",
+      "No visual disturbance"
+    ],
+    "past_medical_history": [
+      "No previous medical history",
+      "No previous surgical history",
+      "No previous similar episodes"
+    ],
+    "medications": [
+      "Implanon (etonogestrel subdermal implant) \u2014 inserted approximately 1 year ago"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Social drinker; recent increased wine intake noted",
+      "occupation": "Accountant, currently working",
+      "living_situation": "Shared house with two roommates",
+      "other": [
+        "Sexually active, single long-term partner",
+        "Last STI screen 6/12 ago \u2014 normal",
+        "LMP 2/52 ago"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Likely urinary tract infection (UTI)",
+      "Differential: pelvic inflammatory disease (PID)",
+      "Differential: bowel-related pathology",
+      "Differential: pregnancy-related cause \u2014 to be excluded"
+    ],
+    "management_plan": [
+      "Trimethoprim 200mg BD x 3/7 \u2014 prescription sent to pharmacy, to start today",
+      "Urine pregnancy test to be arranged to exclude pregnancy",
+      "Paracetamol for analgesia",
+      "Increase fluid intake",
+      "Cranberry juice advised for urinary symptoms",
+      "Review in a few days if symptoms not improving or worsening"
+    ],
+    "safety_netting": "Patient advised to return if symptoms not improving within a few days or if worsening. Red flags discussed: worsening abdominal pain, persistent or worsening fever/sweats, onset of vomiting. Advised to call if concerned at any point.",
+    "narrative_note": "Kim, F. 2/7 Hx gradual-onset lower abdominal pain below umbilicus \u2014 burning, constant, worsening. Pink urine, \u2191 urinary frequency, no dysuria. Mild nausea, no vomiting. Hot/sweaty, temp not measured. Bowels normal (recent resolved constipation). Sexually active, single partner, last contact 4/7 ago. Implanon in situ ~1yr. LMP 2/52. STI screen 6/12 ago \u2014 normal. No PMHx. No surgical Hx. No other medications. Non-smoker. Social drinker. Systems review unremarkable. Imp: likely UTI; differentials include PID, bowel cause, pregnancy-related pathology. Plan: trimethoprim 200mg BD x3/7 (eScript to pharmacy), arrange pregnancy test, paracetamol, \u2191 fluids, cranberry juice. Safety-net: return if not improving in few days or sooner if worsening pain, persistent fever, or vomiting."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cid": "day4_consultation07",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:27:09.775132+00:00",
+  "note": {
+    "presenting_complaint": "Cough and sore throat for approximately one week",
+    "history_of_presenting_complaint": "25-year-old male presenting with 1/52 history of sore throat, which came first, followed by a dry cough after 1-2 days. Cough is dry with no sputum production. Shortness of breath on exertion developed approximately 3-4/7 ago; not limiting normal activity but unusual for him. Wheeze and chest pain also reported. Fever present initially but now resolved. Intermittent headaches, currently resolved. Reduced appetite noted. No weight loss. Symptoms have been variable \u2014 had 3-4 days off work (Tuesday and Thursday this week). Patient Googled symptoms and concerned about TB or lung cancer given maternal history.",
+    "associated_symptoms": [
+      "Shortness of breath on exertion (onset ~3-4/7 ago, not severely limiting)",
+      "Wheeze",
+      "Chest pain",
+      "Fever \u2014 now resolved",
+      "Intermittent headaches \u2014 currently resolved",
+      "Reduced appetite",
+      "No haemoptysis",
+      "No sputum (dry cough)",
+      "No significant weight loss",
+      "No rash",
+      "No sinus congestion (mild runny nose only, symptoms predominantly throat)",
+      "No neck lumps (patient self-reported)"
+    ],
+    "past_medical_history": [
+      "No known medical conditions",
+      "No asthma",
+      "No personal history of DVT or PE"
+    ],
+    "medications": [],
+    "allergies": [
+      "Peanuts"
+    ],
+    "family_history": [
+      "Mother: lung cancer"
+    ],
+    "social_history": {
+      "smoking": "Non-smoker; tried once or twice recreationally (Amsterdam) but does not smoke",
+      "alcohol": "",
+      "occupation": "Working (had 3-4 days off sick this week)",
+      "living_situation": "",
+      "other": [
+        "Born in US; moved to UK approximately 12 years ago",
+        "Recent travel to Europe only; no exotic or high-risk travel"
+      ]
+    },
+    "examination_findings": [
+      "Remote consultation \u2014 no formal examination performed",
+      "No palpable neck lumps (patient self-reported)"
+    ],
+    "impression": [
+      "Viral upper respiratory tract infection with possible lower respiratory tract involvement",
+      "TB and lung cancer raised as patient concerns; doctor reassured these were not the likely diagnosis given clinical picture"
+    ],
+    "management_plan": [
+      "Paracetamol for symptom relief",
+      "Encourage increased fluid intake and rest",
+      "Sick note issued for additional days off work",
+      "Advised to seek in-person GP review if not improving within 4-5 days or if symptoms worsen"
+    ],
+    "safety_netting": "Advised to seek urgent in-person medical attention if shortness of breath worsens significantly, there is a sudden change in breathlessness, or patient is concerned. If symptoms not resolving within 4-5 days, to contact a medical professional again.",
+    "narrative_note": "25M. HPC: 1/52 sore throat \u2192 dry cough after 1-2/7. SOB on exertion since ~3-4/7 \u2014 able to walk and exercise but unusual. Wheeze and chest pain affirmed. Fever now resolved. Intermittent HA (currently fine). \u2193 appetite; no weight loss. No sputum, no haemoptysis, no rash. No neck lumps (self-reported). Symptoms variable \u2014 off work Tue & Thu this week. PMH: Nil. No asthma, no VTE hx. DH: Nil. Allergic to peanuts. FH: Mother \u2014 lung cancer. SH: Non-smoker (tried once or twice recreationally). Recent travel to Europe only; in UK 12 yrs. O/E: Remote \u2014 no formal examination. Imp: Likely viral URTI +/- LRTI. Reassured re TB and lung cancer. Plan: Paracetamol, fluids, rest. Sick note issued. Safety net: if SOB significantly worsens or not improving in 4-5/7 \u2192 in-person review."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "consultation_id": "day5_consultation02",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "S: Susan, c/o dysuria - pain/stinging on passing urine x6/7. Foul-smelling urine. Lower central abdominal pain, 7/10, intermittent. Pain on eating and on defecation. Spots of blood in urine, within last 6 days. Able to pass urine. Eating & drinking OK. No fever/feverishness. No loin pain. No lower back pain. No vaginal discharge. Regular periods. Never had these symptoms before; no identifiable trigger (no excess exercise, dehydration, or regular sexual intercourse).\n\nPMH: IBS. No prior urine infections/kidney problems. No change in bowel habit, no PR bleeding, no weight loss. No prior surgery.\n\nDH: Mebeverine 200mg TDS (regular). Allergy: clindamycin (NB record states NKDA - discrepancy, reconcile before prescribing).\n\nFH: Nil.\n\nSH: Lives with friends. Works as support worker. Alcohol occasional ~1 glass wine/week. Non-smoker.\n\nO: Remote (telephone) consultation - no examination. No thermometer at home.\n\nA: Likely uncomplicated lower urinary tract infection.\n\nP:\n1. Empirical antibiotics, 3-day course - prescription to requested pharmacy (Bridge practice).\n2. Advise purchase thermometer; monitor temperature.\n3. Fluids 2.5-3 L/day; cranberry juice; urine-alkalinising sachets from pharmacy.\n4. Safety-net: return if pain worsening/not settling, lower back/loin pain, high temperature, difficulty passing urine, or recurrent/non-resolving symptoms.",
+  "critical_coverage": [
+    {
+      "item": "Hurts when pees",
+      "covered": true,
+      "evidence": "dysuria - pain/stinging on passing urine"
+    },
+    {
+      "item": "*6 days",
+      "covered": true,
+      "evidence": "dysuria ... x6/7"
+    },
+    {
+      "item": "*sting when pees",
+      "covered": true,
+      "evidence": "pain/stinging on passing urine"
+    },
+    {
+      "item": "Unpleasant smell when passing urine",
+      "covered": true,
+      "evidence": "Foul-smelling urine"
+    },
+    {
+      "item": "Pain in abdomen",
+      "covered": true,
+      "evidence": "Lower central abdominal pain"
+    },
+    {
+      "item": "*lower",
+      "covered": true,
+      "evidence": "Lower central abdominal pain"
+    },
+    {
+      "item": "*middle",
+      "covered": true,
+      "evidence": "Lower central abdominal pain"
+    },
+    {
+      "item": "*7/10",
+      "covered": true,
+      "evidence": "7/10"
+    },
+    {
+      "item": "intermittent",
+      "covered": true,
+      "evidence": "7/10, intermittent"
+    },
+    {
+      "item": "Able to pass urine",
+      "covered": true,
+      "evidence": "Able to pass urine"
+    },
+    {
+      "item": "Spots of blood",
+      "covered": true,
+      "evidence": "Spots of blood in urine"
+    },
+    {
+      "item": "*in last 6 days",
+      "covered": true,
+      "evidence": "Spots of blood in urine, within last 6 days"
+    },
+    {
+      "item": "Able to E+D",
+      "covered": true,
+      "evidence": "Eating & drinking OK"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "No fever/feverishness"
+    },
+    {
+      "item": "No lower back pain",
+      "covered": true,
+      "evidence": "No lower back pain"
+    },
+    {
+      "item": "*or loin pain",
+      "covered": true,
+      "evidence": "No loin pain"
+    },
+    {
+      "item": "No vaginal discharge",
+      "covered": true,
+      "evidence": "No vaginal discharge"
+    },
+    {
+      "item": "regular periods",
+      "covered": true,
+      "evidence": "Regular periods"
+    },
+    {
+      "item": "no other medical problems",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "IBS",
+      "covered": true,
+      "evidence": "PMH: IBS"
+    },
+    {
+      "item": "mebeverine",
+      "covered": true,
+      "evidence": "Mebeverine 200mg TDS (regular)"
+    },
+    {
+      "item": "Clindamycin allergy",
+      "covered": true,
+      "evidence": "Allergy: clindamycin"
+    }
+  ],
+  "gaps": [
+    "no other medical problems - patient said 'No medical' but record confirms IBS, so note reflects IBS rather than 'no PMH'; this critical item is contradicted by the prior record"
+  ],
+  "safety_flags": [
+    "Allergy discrepancy: transcript explicitly confirms clindamycin allergy but EHR records NKDA - reconcile before prescribing; do not rely on EHR 'no allergies'. Avoid clindamycin/lincosamides and verify chosen UTI antibiotic is safe.",
+    "Antibiotic agent not named in transcript - ensure specific drug is documented and cross-checked against the clindamycin allergy before dispensing.",
+    "Patient already on Mebeverine 200mg TDS for IBS - check chosen UTI antibiotic for interactions, though none expected with mebeverine.",
+    "No examination/observations (remote, no thermometer) - diagnosis is presumptive; safety-netting given."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "c/o",
+      "standard": "complains of"
+    },
+    {
+      "term": "wee",
+      "standard": "urine"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "TDS",
+      "standard": "three times daily"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "UTI",
+      "standard": "urinary tract infection"
+    }
+  ],
+  "summary": "Checklist validation confirmed 21/22 critical items are supported by the transcript and woven into the note. The patient record added confirmed PMH of IBS and clarified the \"200mg three times daily\" regular medication as Mebeverine. The key flag is an allergy discrepancy: the transcript confirms a clindamycin allergy while the EHR records NKDA, which must be reconciled before the (unnamed) antibiotic is dispensed.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

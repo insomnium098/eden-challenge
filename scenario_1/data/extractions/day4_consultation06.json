@@ -1,0 +1,52 @@
+{
+  "cid": "day4_consultation06",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:26:32.408436+00:00",
+  "note": {
+    "presenting_complaint": "Severe left-sided headache with visual disturbance",
+    "history_of_presenting_complaint": "Maria, 34F, presents with sudden onset left-sided headache starting ~4h ago this morning, located behind the left eye, 6/10 severity (patient uses renal colic as reference 10/10). Associated blurry vision with zigzag lines. Photosensitivity \u2014 unable to tolerate screens. Headache worse on movement; prefers to keep head still. Vomited x2 from onset of headache. Remains nauseous. Tried paracetamol ~3h ago with no benefit. First ever episode of this type; no prior headache history.",
+    "associated_symptoms": [
+      "Left-sided visual disturbance \u2014 blurry vision with zigzag lines (aura)",
+      "Dizziness",
+      "Nausea ongoing",
+      "Vomiting x2 from onset",
+      "Photosensitivity",
+      "Headache worse on movement",
+      "No limb weakness",
+      "No gait disturbance"
+    ],
+    "past_medical_history": [
+      "Renal calculi"
+    ],
+    "medications": [],
+    "allergies": [],
+    "family_history": [
+      "Mother: migraines",
+      "Mother: hypothyroidism"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": [
+        "Pregnancy considered unlikely by patient"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "First presentation migraine with visual aura"
+    ],
+    "management_plan": [
+      "OTC ibuprofen for analgesia",
+      "OTC anti-emetic from pharmacy",
+      "Sugary carbonated drink (e.g. Coca-Cola)",
+      "F2F appointment arranged today for full neurological examination",
+      "Patient advised to cancel appointment if symptoms fully resolve with above measures",
+      "If no improvement, consider escalation to specific migraine therapy (triptans)"
+    ],
+    "safety_netting": "F2F appointment booked today for neurological assessment. Patient advised to cancel if symptoms resolve with OTC treatment. To contact surgery if symptoms worsen or new concerns arise before appointment.",
+    "narrative_note": "Maria, 34F. HPC: Sudden onset L-sided headache behind L eye ~4h ago this morning. 6/10 severity (cf. renal colic). Visual aura \u2014 blurry vision + zigzag lines. Photophobic, cannot tolerate screens. Headache worse on movement; prefers head still. N&V x2 from onset, ongoing nausea. Dizziness. Paracetamol 3h ago \u2014 no relief. First ever episode. No focal neuro: no limb weakness, gait unaffected. PMH: renal calculi. DH: nil. Allergies: nil known. FH: mother \u2014 migraines + hypothyroidism. Pregnancy unlikely (patient's own assessment). O/E: remote consultation, nil examined. Impression: First presentation migraine with aura. Plan: ibuprofen + OTC anti-emetic + sugary carbonated drink. F2F appt arranged today for neuro exam \u2014 can cancel if resolves. Escalation to triptans if required."
+  }
+}

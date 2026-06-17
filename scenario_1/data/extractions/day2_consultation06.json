@@ -1,0 +1,56 @@
+{
+  "cid": "day2_consultation06",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:14:45.021877+00:00",
+  "note": {
+    "presenting_complaint": "Difficulty breathing and rash following wasp/bee sting a few minutes ago",
+    "history_of_presenting_complaint": "27M presenting via video consultation minutes after being stung by a wasp or bee on the arm. Developed localised rash at sting site (red, blotchy, puncture mark visible, no significant swelling on examination). Reports mild soreness/possible swelling of right lip. Also reports difficulty breathing, though this was not apparent on video \u2014 patient describes it as not acutely severe and is anxious it may worsen. No prior history of anaphylaxis, no EpiPen history. No antihistamines taken yet.",
+    "associated_symptoms": [
+      "Localised arm rash \u2014 red, blotchy, puncture mark, no significant swelling",
+      "Mild right-sided lip soreness, possible early swelling (not confirmed on video examination)",
+      "Breathing difficulty \u2014 not apparent on video consultation",
+      "Anxiety",
+      "No stridor",
+      "No visible lip or oropharyngeal swelling on remote examination"
+    ],
+    "past_medical_history": [
+      "Eczema",
+      "Occasional anxiety/panic attacks (not medicated)"
+    ],
+    "medications": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "Computer scientist",
+      "living_situation": "Lives alone; has a cat at home",
+      "other": [
+        "No known food allergies",
+        "No known pet allergies despite owning a cat"
+      ]
+    },
+    "examination_findings": [
+      "Remote video examination",
+      "Breathing visually normal",
+      "Lips: no visible swelling",
+      "Oropharynx: soft tissues, lips and airway visualised \u2014 no angioedema identified",
+      "Arm sting site: localised redness/blotchy rash with puncture mark, no significant swelling"
+    ],
+    "impression": [
+      "Localised allergic reaction to insect sting (bee/wasp)",
+      "No evidence of systemic allergic reaction or anaphylaxis at time of consultation"
+    ],
+    "management_plan": [
+      "OTC chlorphenamine (Piriton) 4mg up to 6x daily OR once-daily antihistamine \u2014 available OTC without prescription",
+      "Advise to monitor sting site: if redness spreads and becomes hot, consider antibiotics for localised infection \u2014 re-consult",
+      "Information link re anaphylaxis symptoms to be sent to patient",
+      "Allergy testing not indicated at present; to be reconsidered if reactions become recurrent"
+    ],
+    "safety_netting": "If any deterioration in breathing, onset of stridor, or progressive lip/tongue swelling \u2014 attend A&E immediately without waiting for a GP appointment. If less urgent concerns or rash worsens, re-consult GP. Low threshold to re-contact if anxious.",
+    "narrative_note": "27M, Juan Do, DOB 17/11/1991. Babylon video consult. PC: stung by bee/wasp on arm few minutes prior. Anxious re possible anaphylaxis. Rash at sting site, mild R lip soreness, reports breathing difficulty. HPC: sting occurred minutes before call, no prior anaphylaxis, no EpiPen. No antihistamines taken. On video: breathing visually normal, no lip/tongue swelling, oropharynx clear, arm rash localised \u2014 red/blotchy, puncture mark, no swelling. PMH: eczema, occasional anxiety/panic attacks (no medication). Allergy: penicillin. SH: computer scientist, lives alone, cat at home. No food/pet allergies known. Impression: localised reaction to insect sting, no features of anaphylaxis. Plan: OTC antihistamine (chlorphenamine 4mg up to 6x/day or OD alternative). Safety net: A&E immediately if stridor, breathing deterioration or progressive angioedema; re-consult if sting site develops spreading redness/warmth (may need abx). Link re anaphylaxis signs sent. No allergy testing indicated at present."
+  }
+}

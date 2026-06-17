@@ -1,0 +1,55 @@
+{
+  "cid": "day4_consultation05",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:26:01.514683+00:00",
+  "note": {
+    "presenting_complaint": "Diarrhoea and abdominal pain for 3 days",
+    "history_of_presenting_complaint": "48M presenting via remote consultation with 3/7 diarrhoea, central abdominal pain, and vomiting. Symptoms static in course \u2014 not improving or worsening. Diarrhoea is very frequent (~every 10 mins), associated with tenesmus (sensation of incomplete emptying). Unable to attend work. Vomited x1 this morning after eating strawberries; has not vomited since stopping eating. No clear dietary trigger identified. Pain is central/periumbilical with audible cramping/borborygmi; does not radiate. Possibly not drinking adequate fluids. Patient wondered whether recently changed inhaler brand could be causative. Main concern is family history of cancer.",
+    "associated_symptoms": [
+      "No blood per rectum",
+      "No haematemesis (initial concern about red discolouration attributed to strawberries)",
+      "Nausea",
+      "Abdominal cramping with audible borborygmi",
+      "Tenesmus",
+      "No fever (patient uncertain \u2014 possibly very mild)",
+      "No chest pain",
+      "No change from baseline respiratory symptoms beyond usual asthma"
+    ],
+    "past_medical_history": [
+      "Asthma"
+    ],
+    "medications": [
+      "Inhaler (type/name not specified; recently changed to a new brand)"
+    ],
+    "allergies": [],
+    "family_history": [
+      "Father died of cancer approximately 10 years ago (type not specified); patient has background anxiety about this"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "Currently unable to attend work due to symptoms",
+      "living_situation": "",
+      "other": [
+        "Patient is from overseas; recently acquired a new inhaler brand locally"
+      ]
+    },
+    "examination_findings": [
+      "Self-reported tenderness on pressing abdomen"
+    ],
+    "impression": [
+      "Likely infective gastroenteritis"
+    ],
+    "management_plan": [
+      "Increase oral fluid intake \u2014 drinking more water and fluids to replace losses",
+      "Monitor for fever; take paracetamol if temperature develops",
+      "Rest at home until symptoms improve",
+      "Antibiotics not indicated \u2014 likely to worsen symptoms",
+      "If no improvement or symptoms worsen, book in-person GP appointment",
+      "Longer-term cancer-related concerns to be addressed with GP if symptoms persist"
+    ],
+    "safety_netting": "Patient advised to wait 1\u20132 days; if symptoms worsen or do not resolve, to book in-person GP appointment. To take paracetamol if fever develops. Reassured that presentation is more consistent with infective gastroenteritis than malignancy, but GP review appropriate if ongoing concerns.",
+    "narrative_note": "48M, remote consult. PC: 3/7 diarrhoea + central abdo pain + vomiting. HPC: Sudden onset, static course. Frequent loose stools (~q10min), tenesmus. Central/periumbilical cramp, borborygmi, no radiation. Vomited x1 this morning post-breakfast (strawberries \u2014 no haematemesis). Not eating since. Possibly inadequately hydrated. No clear food trigger; patient queried new inhaler brand as cause. Self-reports tenderness on pressing abdomen. Associated sx: nausea, no PR blood, no fever (uncertain), no chest pain, baseline respiratory sx only. PMH: asthma. DH: inhaler (brand recently changed). FH: father died of Ca ~10yrs ago \u2014 patient anxious re: this. SH: unable to work. Imp: Infective gastroenteritis. Plan: increase fluids, paracetamol if febrile, rest at home, no antibiotics. Safety net: in-person GP if worsening/no improvement in 1\u20132/7. Reassured re: cancer concern but advised to raise with GP if symptoms persist."
+  }
+}

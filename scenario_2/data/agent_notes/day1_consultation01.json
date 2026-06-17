@@ -1,0 +1,370 @@
+{
+  "consultation_id": "day1_consultation01",
+  "checklist_available": true,
+  "note": "**PC:** Diarrhoea x3/7\n\n**HPC:**\n- Loose, watery stool ~6\u20137x/day x3/7; going to toilet often; no blood in stool\n- Lower abdominal pain, L-sided, crampy/muscular in nature, intermittent (comes & goes), no radiation to back\n- Generally weak & shaky, lethargic\n- Subjective fever at onset (~3\u20134/7 ago), not measured, \"felt hot\"; no current fever; no sweating, no night sweats\n- Vomiting at onset, now stopped; normal food colour, no blood in vomit\n- \u2193 appetite, not eating as much; tolerating fluids + light/liquid foods (soups, smoothies)\n- Onset 3/7 ago; ?trigger Chinese takeaway 4/7 ago; otherwise eating normally\n- 1 child at home vomiting (no diarrhoea); no one else with same symptoms; rest of family/dining friends well\n- Staying close to toilet, affecting day-to-day activities\n\n**PMH:** Asthma \u2014 well controlled. Otherwise general health reported as \"fine.\"\n\n**DH:** Inhaler only; no other medications. NKDA (not explicitly asked).\n\n**SH:** Accountant; continued working past 3/7 (difficult); lives with wife + 2 children; non-smoker; no alcohol.\n\n**O/E:** Examination offered; not documented in transcript.\n\n**Impression:** Gastroenteritis \u2014 likely viral, possible bacterial; ?takeaway-related.\n\n**Plan:**\n- Conservative mgmt; no antibiotics\n- Hydration; oral rehydration salts (Dioralyte) from pharmacy\n- Paracetamol 2 tabs QDS PRN for fever/malaise\n- Advised 2\u20133 days off work to rest\n- Safety-net: review if not improving in 3\u20134/7 \u2192 consider stool sample/further Ix\n- Pt understood, no further questions",
+  "critical_coverage": [
+    {
+      "item": "Diarrhoea",
+      "covered": true,
+      "evidence": "Diarrhoea x3/7"
+    },
+    {
+      "item": "*3days",
+      "covered": true,
+      "evidence": "Diarrhoea x3/7"
+    },
+    {
+      "item": "*loose watery stool",
+      "covered": true,
+      "evidence": "Loose, watery stool ~6\u20137x/day x3/7"
+    },
+    {
+      "item": "*going toilet often",
+      "covered": true,
+      "evidence": "going to toilet often"
+    },
+    {
+      "item": "*no blood",
+      "covered": true,
+      "evidence": "no blood in stool"
+    },
+    {
+      "item": "*6-7 times/day",
+      "covered": true,
+      "evidence": "~6\u20137x/day"
+    },
+    {
+      "item": "Pain in lower stomach",
+      "covered": true,
+      "evidence": "Lower abdominal pain"
+    },
+    {
+      "item": "*lower abdomen",
+      "covered": true,
+      "evidence": "Lower abdominal pain"
+    },
+    {
+      "item": "*muscular cramp",
+      "covered": true,
+      "evidence": "crampy/muscular in nature"
+    },
+    {
+      "item": "*not radiating to back",
+      "covered": true,
+      "evidence": "no radiation to back"
+    },
+    {
+      "item": "*one side",
+      "covered": true,
+      "evidence": "L-sided"
+    },
+    {
+      "item": "**left",
+      "covered": true,
+      "evidence": "L-sided"
+    },
+    {
+      "item": "*comes and goes",
+      "covered": true,
+      "evidence": "intermittent (comes & goes)"
+    },
+    {
+      "item": "Weak",
+      "covered": true,
+      "evidence": "Generally weak & shaky, lethargic"
+    },
+    {
+      "item": "*shaky",
+      "covered": true,
+      "evidence": "weak & shaky"
+    },
+    {
+      "item": "No fever",
+      "covered": true,
+      "evidence": "no current fever"
+    },
+    {
+      "item": "*temperature 3-4 days ago when started",
+      "covered": true,
+      "evidence": "Subjective fever at onset (~3\u20134/7 ago)"
+    },
+    {
+      "item": "*not measured",
+      "covered": true,
+      "evidence": "not measured"
+    },
+    {
+      "item": "*felt hot",
+      "covered": true,
+      "evidence": "\"felt hot\""
+    },
+    {
+      "item": "*no sweating",
+      "covered": true,
+      "evidence": "no sweating, no night sweats"
+    },
+    {
+      "item": "Vomited",
+      "covered": true,
+      "evidence": "Vomiting at onset"
+    },
+    {
+      "item": "*at start",
+      "covered": true,
+      "evidence": "Vomiting at onset"
+    },
+    {
+      "item": "*stopped now",
+      "covered": true,
+      "evidence": "now stopped"
+    },
+    {
+      "item": "*normal vomit",
+      "covered": true,
+      "evidence": "normal food colour"
+    },
+    {
+      "item": "*no blood",
+      "covered": true,
+      "evidence": "no blood in vomit"
+    },
+    {
+      "item": "Loss of appetite",
+      "covered": true,
+      "evidence": "\u2193 appetite, not eating as much"
+    },
+    {
+      "item": "*holding down fluids",
+      "covered": true,
+      "evidence": "tolerating fluids + light/liquid foods"
+    },
+    {
+      "item": "Started 3 days ago",
+      "covered": true,
+      "evidence": "Onset 3/7 ago"
+    },
+    {
+      "item": "Had take away",
+      "covered": true,
+      "evidence": "?trigger Chinese takeaway 4/7 ago"
+    },
+    {
+      "item": "*4 days ago",
+      "covered": true,
+      "evidence": "Chinese takeaway 4/7 ago"
+    },
+    {
+      "item": "*otherwise eating normally",
+      "covered": true,
+      "evidence": "otherwise eating normally"
+    },
+    {
+      "item": "* 1 child in family vomiting",
+      "covered": true,
+      "evidence": "1 child at home vomiting (no diarrhoea)"
+    },
+    {
+      "item": "Asthma",
+      "covered": true,
+      "evidence": "Asthma \u2014 well controlled"
+    },
+    {
+      "item": "*well controlled",
+      "covered": true,
+      "evidence": "Asthma \u2014 well controlled"
+    },
+    {
+      "item": "*use inhaler",
+      "covered": true,
+      "evidence": "Inhaler only"
+    },
+    {
+      "item": "Otherwise fit and well",
+      "covered": true,
+      "evidence": "Otherwise general health reported as \"fine\""
+    },
+    {
+      "item": "No bowel problems",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "No other medications",
+      "covered": true,
+      "evidence": "no other medications"
+    },
+    {
+      "item": "Non smoker",
+      "covered": true,
+      "evidence": "non-smoker"
+    },
+    {
+      "item": "No alcohol",
+      "covered": true,
+      "evidence": "no alcohol"
+    },
+    {
+      "item": "Diarrhoea",
+      "covered": true,
+      "evidence": "Diarrhoea x3/7"
+    },
+    {
+      "item": "**Loose stool",
+      "covered": true,
+      "evidence": "Loose, watery stool"
+    },
+    {
+      "item": "**Watery stool",
+      "covered": true,
+      "evidence": "Loose, watery stool"
+    },
+    {
+      "item": "**Going toilet more often",
+      "covered": true,
+      "evidence": "going to toilet often"
+    },
+    {
+      "item": "**7 times/day",
+      "covered": true,
+      "evidence": "~6\u20137x/day"
+    },
+    {
+      "item": "**No blood in stool",
+      "covered": true,
+      "evidence": "no blood in stool"
+    },
+    {
+      "item": "**3 days",
+      "covered": true,
+      "evidence": "x3/7"
+    },
+    {
+      "item": "Abdominal pain - lower",
+      "covered": true,
+      "evidence": "Lower abdominal pain"
+    },
+    {
+      "item": "**Location - Left sided abdominal pain",
+      "covered": true,
+      "evidence": "L-sided"
+    },
+    {
+      "item": "**Nature - Cramping pain",
+      "covered": true,
+      "evidence": "crampy/muscular in nature"
+    },
+    {
+      "item": "**Pain intermittent",
+      "covered": true,
+      "evidence": "intermittent (comes & goes)"
+    },
+    {
+      "item": "**No radiation of the pain",
+      "covered": true,
+      "evidence": "no radiation to back"
+    },
+    {
+      "item": "Vomitted at the start",
+      "covered": true,
+      "evidence": "Vomiting at onset"
+    },
+    {
+      "item": "**Now stopped vomiting",
+      "covered": true,
+      "evidence": "now stopped"
+    },
+    {
+      "item": "**No blood in vomit",
+      "covered": true,
+      "evidence": "no blood in vomit"
+    },
+    {
+      "item": "Fever 3 or 4 days ago - subjective",
+      "covered": true,
+      "evidence": "Subjective fever at onset (~3\u20134/7 ago)"
+    },
+    {
+      "item": "No sweating,",
+      "covered": true,
+      "evidence": "no sweating"
+    },
+    {
+      "item": "no night sweats",
+      "covered": true,
+      "evidence": "no night sweats"
+    },
+    {
+      "item": "No fever now",
+      "covered": true,
+      "evidence": "no current fever"
+    },
+    {
+      "item": "Feels weak and shaky",
+      "covered": true,
+      "evidence": "weak & shaky"
+    },
+    {
+      "item": "loss of appetite",
+      "covered": true,
+      "evidence": "\u2193 appetite, not eating as much"
+    },
+    {
+      "item": "drinking fluids",
+      "covered": true,
+      "evidence": "tolerating fluids"
+    },
+    {
+      "item": "managing to eat liquid foods",
+      "covered": true,
+      "evidence": "light/liquid foods (soups, smoothies)"
+    },
+    {
+      "item": "had takeaway food 4/7 ago",
+      "covered": true,
+      "evidence": "Chinese takeaway 4/7 ago"
+    },
+    {
+      "item": "Asthma",
+      "covered": true,
+      "evidence": "Asthma \u2014 well controlled"
+    },
+    {
+      "item": "**well controlled",
+      "covered": true,
+      "evidence": "well controlled"
+    },
+    {
+      "item": "No stomach/bowel issues",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "Inhaler",
+      "covered": true,
+      "evidence": "Inhaler only"
+    },
+    {
+      "item": "No other medications",
+      "covered": true,
+      "evidence": "no other medications"
+    },
+    {
+      "item": "Non-smoker",
+      "covered": true,
+      "evidence": "non-smoker"
+    },
+    {
+      "item": "Does not drink alcohol",
+      "covered": true,
+      "evidence": "no alcohol"
+    }
+  ],
+  "gaps": [
+    "No bowel problems / No stomach/bowel issues (PMH) \u2014 past bowel/GI history was never asked about or stated in the consultation; cannot be assumed."
+  ],
+  "summary": "Validation confirmed strong coverage of HPC, PMH, DH and SH critical items; added \"otherwise eating normally\" which was supported but missing from the draft. Flagged one genuine gap: past bowel/GI history (\"no bowel problems\") was never explored, so it could not be documented.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

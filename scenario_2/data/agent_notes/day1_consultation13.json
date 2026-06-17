@@ -1,0 +1,47 @@
+{
+  "consultation_id": "day1_consultation13",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "26yo F, works in IT, lives with 3 housemates. Presents with headache x3 days.\n\nHistory of presenting complaint:\n- Onset 3 days ago at work, gradual onset, worsening day-on-day\n- Generalised, mainly around right eye; comes and goes with constant background and fluctuating intensity\n- Severity 8/10; dull, occasionally sharp\n- Photophobia - bright lights painful; initial visual disturbance (\"shooting lights\"/aura)\n- Nausea, no vomiting\n- Difficulty concentrating - 2 days off work\n- Ibuprofen tried x2 days (taking 3/day) - not helping this episode; has helped previously\n- No vision loss/blurring, no neck pain/stiffness, no speech difficulty, no limb weakness, no head injury, no fever, no rash\n\nPast medical history: nil\nFamily history: mother and sister have migraines (mother poorly controlled/seasonal, \"out for days\"; sister mild/rare)\nMedications: none regular; not on combined oral contraceptive pill\nAllergies: no known drug allergies\nSocial history: lives with 3 housemates; IT work, heavy screen use (reduced screen brightness to cope); recent work stress (new project); social smoker; drinks alcohol; wears glasses since age 5, no recent eye test\nIdeas/concerns/expectations: initially considered stress/dehydration; concerned about inherited migraine; would like stronger analgesia\n\nImpression: Headache consistent with migraine (visual aura, photophobia, nausea, unilateral predominance). Supportive family history. No red-flag features elicited on history.\n\nPlan:\n- Optimise ibuprofen - up to 2 tablets three times daily (current dosing suboptimal)\n- Offer naproxen +/- paracetamol/codeine; prescription today\n- Headache diary to identify triggers\n- Review in 1-2 weeks; consider prophylaxis if episodes become frequent\n- Safety-net: return/call sooner if headache worsens, vision problems, limb weakness, or feeling generally unwell\n- Advise repeat eye test given screen strain",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Codeine was offered for migraine: opioids are generally not first-line and can contribute to medication-overuse headache, especially with recurrent headaches - consider reviewing.",
+    "No examination documented (e.g. neurological exam, fundoscopy, BP); assessment is history-based only."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    },
+    {
+      "term": "ICE",
+      "standard": "ideas, concerns and expectations"
+    },
+    {
+      "term": "TDS",
+      "standard": "three times daily"
+    },
+    {
+      "term": "OCP",
+      "standard": "combined oral contraceptive pill"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated; the note is drawn solely from the transcript. The patient record confirmed occupation, living situation, glasses, social history, migraine family history and NKDA with no regular meds, so the proposed analgesia poses no allergy/interaction conflict - though codeine for migraine is flagged for medication-overuse-headache caution and no examination was documented.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "consultation_id": "day4_consultation03",
+  "checklist_available": true,
+  "patient_record_available": true,
+  "note": "Pt: Sarah Smith \u2014 DOB 20/04/1983 \u2014 Female. Telephone consultation, Dr Gohil (Babylon). In private/quiet space, able to talk.\n\nPC: Shortness of breath, ~1 hour duration.\n\nHPC:\n- Shortness of breath onset ~1 hour ago, whilst sitting watching TV (at rest). Nothing like this before.\n- Cough started yesterday; non-productive (nothing brought up).\n- C-section ~2-4 weeks ago (recent; record states 2-3 weeks, no complications).\n- Feeling heart going faster / more than normal (palpitations).\n- No chest pain as such, but chest sore \u2014 though C-section scar also sore/tender.\n- No specific pain on taking deep breath reported.\n- With baby now; baby well, no coughs/colds.\n- Recurrent coughs/colds; last flu-like illness a few months ago.\n\nPMH: Nil of note (besides recent C-section).\n\nDH:\n- Codeine post C-section \u2014 taken fairly regularly, but none for ~1 week. Wound healing (pinkness only).\n- Allergy: Ibuprofen (NSAID) \u2014 pt unsure of reaction. (Confirmed in record.)\n\nFH: Mother \u2014 clots in legs (DVT).\n\nSH: Partner at work; home alone with baby.\n\nO/E (telephone):\n- Had not measured HR before/recently.\n- HR by self-palpation: 30 beats in 15s \u2192 ~120 bpm (mild tachycardia).\n\nImpression: Acute shortness of breath + tachycardia + recent C-section + FHx VTE. ?Pulmonary embolism / post-operative VTE.\n\nPlan:\n- Advised urgent hospital assessment to rule out clot (PE/DVT). Pt initially felt ambulance dramatic; agreed to attend hospital \u2014 confirm safe transport given home alone + acute SOB.\n- Take baby and supplies.\n- Hold codeine for now.\n- Safety-netted re: clots in legs/lungs; treatment available if confirmed.\n- Avoid NSAIDs/ibuprofen (documented allergy) if analgesia considered.",
+  "critical_coverage": [
+    {
+      "item": "feeling sob",
+      "covered": true,
+      "evidence": "Shortness of breath, ~1 hour duration"
+    },
+    {
+      "item": "*whilst sitting watching tv",
+      "covered": true,
+      "evidence": "whilst sitting watching TV (at rest)"
+    },
+    {
+      "item": "*over last 1 hour",
+      "covered": true,
+      "evidence": "Shortness of breath onset ~1 hour ago"
+    },
+    {
+      "item": "*nothing like this before",
+      "covered": true,
+      "evidence": "Nothing like this before"
+    },
+    {
+      "item": "started with cough yesterday",
+      "covered": true,
+      "evidence": "Cough started yesterday"
+    },
+    {
+      "item": "*not brought anything up",
+      "covered": true,
+      "evidence": "non-productive (nothing brought up)"
+    },
+    {
+      "item": "c-section",
+      "covered": true,
+      "evidence": "C-section ~2-4 weeks ago"
+    },
+    {
+      "item": "*4 weeks ago",
+      "covered": true,
+      "evidence": "C-section ~2-4 weeks ago (recent; record states 2-3 weeks)"
+    },
+    {
+      "item": "You feel you are getting stressed out",
+      "covered": false,
+      "evidence": ""
+    },
+    {
+      "item": "*as Feeling your heart going",
+      "covered": true,
+      "evidence": "Feeling heart going faster / more than normal (palpitations)"
+    },
+    {
+      "item": "**more than normal",
+      "covered": true,
+      "evidence": "more than normal (palpitations)"
+    },
+    {
+      "item": "No chest pain",
+      "covered": true,
+      "evidence": "No chest pain as such"
+    },
+    {
+      "item": "On taking deep breath",
+      "covered": true,
+      "evidence": "No specific pain on taking deep breath reported"
+    },
+    {
+      "item": "*chest sore",
+      "covered": true,
+      "evidence": "chest sore"
+    },
+    {
+      "item": "*but also c-section scar sore",
+      "covered": true,
+      "evidence": "C-section scar also sore/tender"
+    },
+    {
+      "item": "You have been taking pain killers",
+      "covered": true,
+      "evidence": "Codeine post C-section \u2014 taken fairly regularly"
+    },
+    {
+      "item": "* was given codeine",
+      "covered": true,
+      "evidence": "Codeine post C-section"
+    },
+    {
+      "item": "nil",
+      "covered": true,
+      "evidence": "PMH: Nil of note (besides recent C-section)"
+    },
+    {
+      "item": "nil",
+      "covered": true,
+      "evidence": "DH: Codeine post C-section ... none for ~1 week"
+    },
+    {
+      "item": "ibuprofen allergy",
+      "covered": true,
+      "evidence": "Allergy: Ibuprofen (NSAID)"
+    },
+    {
+      "item": "your mother had clots before",
+      "covered": true,
+      "evidence": "Mother \u2014 clots in legs (DVT)"
+    },
+    {
+      "item": "*in legs",
+      "covered": true,
+      "evidence": "clots in legs (DVT)"
+    },
+    {
+      "item": "counted beats now",
+      "covered": true,
+      "evidence": "HR by self-palpation: 30 beats in 15s"
+    },
+    {
+      "item": "* 30",
+      "covered": true,
+      "evidence": "30 beats in 15s \u2192 ~120 bpm"
+    }
+  ],
+  "gaps": [
+    "'You feel you are getting stressed out' \u2014 anxiety/stress not clearly stated in transcript; recommend clarifying whether stress is a factor."
+  ],
+  "safety_flags": [
+    "Documented ibuprofen (NSAID) allergy \u2014 avoid NSAIDs for any analgesia; ensure hospital is aware.",
+    "Recent C-section (~2-3 weeks) + acute SOB + tachycardia + FHx DVT and not on blood thinners \u2014 high suspicion for VTE/PE; requires urgent assessment.",
+    "Patient home alone with newborn and acute SOB \u2014 confirm safe transport to hospital rather than unaccompanied self-transport."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "O/E",
+      "standard": "on examination"
+    },
+    {
+      "term": "PE",
+      "standard": "pulmonary embolism"
+    }
+  ],
+  "summary": "Checklist validation confirmed coverage of all but one critical item; the only genuine gap is whether the patient feels stressed/anxious (not addressed in transcript). Patient record corroborated recent C-section (2-3 weeks) and ibuprofen allergy, prompting safety flags re: high VTE/PE suspicion, NSAID avoidance, and ensuring safe transport given she is home alone with a newborn.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

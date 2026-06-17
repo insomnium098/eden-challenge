@@ -1,0 +1,50 @@
+{
+  "cid": "day5_consultation03",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:30:59.899645+00:00",
+  "note": {
+    "presenting_complaint": "Anxiety and nervousness about leaving the house every morning, ongoing for approximately 2 months.",
+    "history_of_presenting_complaint": "30-year-old female presenting with a 2-month history of generalised anxiety, coinciding with starting a new job at a fashion retailer head office \u2014 a new sector for her. Reports a stressful work environment with a difficult line manager, and constant dread about attending work. Struggles to get out of bed in the mornings. Sleep significantly disrupted: takes hours to fall asleep after work, wakes before alarm with racing heart, estimates only 3\u20134 hours of shallow sleep per night. Experiences episodes of irregular palpitations, lasting 2\u201310 minutes, predominantly in the mornings; on one occasion felt she might be having a heart attack. Low mood throughout, with pervasive anhedonia \u2014 no longer enjoying previously pleasurable activities (running, tennis, socialising). Social withdrawal from friends. Still attending work but considers calling in sick most mornings. Never had a full panic attack. Anxiety also triggered on the tube/public transport. No previous similar episodes.",
+    "associated_symptoms": [
+      "Palpitations \u2014 irregular, rapid, 2\u201310 min episodes, predominantly on waking",
+      "Sleep disturbance \u2014 difficulty initiating sleep, early waking, approx 3\u20134 hrs shallow sleep per night",
+      "Low mood \u2014 persistent, including at weekends",
+      "Anhedonia \u2014 no enjoyment from previously pleasurable activities",
+      "Low energy / fatigue throughout the day",
+      "Social withdrawal",
+      "No suicidal ideation \u2014 explicitly denied, states has good support system",
+      "No panic attacks",
+      "Chest discomfort associated with palpitations (unclear if true chest pain vs sensation of fast heartbeat)"
+    ],
+    "past_medical_history": [],
+    "medications": [],
+    "allergies": [],
+    "family_history": [
+      "Mother: history of depression"
+    ],
+    "social_history": {
+      "smoking": "Occasional smoker; tries not to smoke",
+      "alcohol": "Drinks Friday and Saturday evenings (likely exceeds recommended limits on those days); occasional glass of wine during the week with parents; does not track intake precisely",
+      "occupation": "Works at fashion retailer head office \u2014 new role, new sector, started approximately 2 months ago",
+      "living_situation": "Lives with retired parents",
+      "other": []
+    },
+    "examination_findings": [],
+    "impression": [
+      "Generalised anxiety disorder / work-related stress and anxiety",
+      "Low mood with depressive features",
+      "Palpitations \u2014 likely anxiety-related; organic cause to be excluded"
+    ],
+    "management_plan": [
+      "Self-referral to NHS talking therapies (IAPT) for CBT \u2014 link to be sent to patient",
+      "Online mental health resources provided for use while awaiting therapy",
+      "Blood tests to investigate palpitations and exclude organic cause",
+      "GP follow-up approximately 1 week after blood test results",
+      "Sleep hygiene information to be added to notes",
+      "Medication for anxiety discussed but deferred at this stage \u2014 to be reconsidered if symptoms not improving"
+    ],
+    "safety_netting": "Patient advised to call back if anxiety worsens to the point of being unable to attend work or manage daily activities, or if palpitations worsen. To contact support line to arrange blood tests. GP follow-up arranged 1 week after blood tests.",
+    "narrative_note": "30F. PC: anxiety x2/12 \u2014 onset coinciding with new job (fashion retail HO). Work stressful, difficult relationship with line manager; constant dread attending work every morning. Sleep: difficulty initiating (lies awake hrs), wakes pre-alarm with palpitations, ~3\u20134hrs shallow sleep/night. Palpitations: irregular, rapid, 2\u201310min episodes predominantly AM; on one occasion feared MI. Low mood, anhedonia, social withdrawal, stopped running/tennis. Still attending work. No panic attacks. Also anxious on tube. No SI \u2014 good family support. FH: mother with depression. SH: lives with retired parents; occasional smoker; alcohol likely >recommended limits Fri/Sat + glass wine weekday with parents. No illicit drugs. Imp: GAD / work-related anxiety disorder with low mood; palpitations likely anxiety-driven \u2014 organic cause to exclude. Plan: self-refer IAPT for CBT (link sent); online resources; bloods (to exclude organic cause for palpitations); GP f/u ~1/52 post-bloods; medication deferred pending therapy response. Safety net: re-contact if unable to cope or symptoms escalate."
+  }
+}

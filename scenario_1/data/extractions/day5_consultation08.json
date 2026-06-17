@@ -1,0 +1,52 @@
+{
+  "cid": "day5_consultation08",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:33:59.844504+00:00",
+  "note": {
+    "presenting_complaint": "Shortness of breath for 2-3 days",
+    "history_of_presenting_complaint": "Patient presents with SOB of 2-3 days duration. Background of childhood asthma \u2014 described as quite bad; required inhalers, had occasional hospital attendances and missed school. Also had adult exacerbation(s) previously (timing unclear). Had stopped salbutamol approximately 3-4 years ago. Currently using salbutamol PRN every few weeks and with exertion. Current episode: SOB on exertion \u2014 unable to walk to work (now WFH or on sick leave), occasionally unable to complete sentences. Associated cough and subjective fever; self-measured temperature 37\u00b0C at home. SOB predominantly exertional; not present at rest during consultation. No nocturnal symptoms. No peak flow meter or spacer at home.",
+    "associated_symptoms": [
+      "Cough \u2014 no sputum, no haemoptysis",
+      "Fever (reported subjectively; self-measured temp 37\u00b0C)",
+      "SOB on exertion limiting walking to work",
+      "Occasional difficulty completing sentences due to breathlessness",
+      "No chest pain",
+      "No nocturnal symptoms / not woken at night",
+      "No symptoms at rest at time of consultation"
+    ],
+    "past_medical_history": [
+      "Childhood asthma \u2014 moderate-severe; required inhalers, occasional hospital attendances, occasional school absence",
+      "Hay fever"
+    ],
+    "medications": [
+      "Salbutamol inhaler PRN \u2014 approximately every few weeks and with exercise"
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Approximately 1 glass of wine every 2-3 days",
+      "occupation": "Engineer",
+      "living_situation": "Lives with partner",
+      "other": [
+        "Currently working from home / on sick leave due to symptoms"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Acute exacerbation of asthma \u2014 likely triggered by viral upper respiratory tract infection and/or pollen exposure"
+    ],
+    "management_plan": [
+      "Increase salbutamol to 2-4 puffs every 4 hours",
+      "Prescribe spacer \u2014 pharmacist to demonstrate correct use at collection",
+      "Prescribe peak flow meter \u2014 patient to record morning and evening values daily for 1 week",
+      "Regular antihistamine \u2014 to obtain OTC from pharmacy (details to be noted in records)",
+      "Telephone review in approximately 1 week to discuss peak flow diary and consider step-up therapy (e.g. preventer inhaler)"
+    ],
+    "safety_netting": "Return immediately if temperature rises, wheeze worsens, or breathlessness deteriorates. Telephone review booked in approximately 1 week to review peak flow values and reassess ongoing asthma management.",
+    "narrative_note": "37F (DOB stated ~Dec/Feb 1990). PC: SOB x 2-3/7. HPC: Background of childhood asthma (moderate-severe \u2014 required inhalers, occ hospital attendances, school absences); also adult flares previously. Stopped salbutamol ~3-4yrs ago. Currently using salbutamol PRN q few weeks + exertional use. Presenting with SOB on exertion \u2014 unable to walk to work, occ unable to complete sentences. Cough. Subjective fever; self-measured temp 37\u00b0C. No sputum, no haemoptysis, no CP, no nocturnal symptoms. SOB at rest minimal at time of consultation. No peak flow meter or spacer at home. PMH: Asthma (childhood/adult), hay fever. DH: Salbutamol PRN. NKDA. SH: Non-smoker. Alcohol ~1 glass wine q2-3/7. Engineer \u2014 currently WFH/sick leave. Lives with partner. Remote consultation \u2014 no examination. Impression: Acute asthma exacerbation, likely viral/pollen triggered. Plan: Salbutamol 2-4 puffs q4h. Rx spacer + peak flow meter (pharmacist to advise). OTC regular antihistamine. Peak flow diary AM+PM x 1/52. Tel review ~1/52 to review values and consider preventer inhaler. Safety net: call back urgently if temp rises, wheeze worsens or breathlessness deteriorates."
+  }
+}

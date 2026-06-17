@@ -1,0 +1,68 @@
+{
+  "cid": "day5_consultation11",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:36:37.709972+00:00",
+  "note": {
+    "presenting_complaint": "Right knee pain and clicking, with an episode of tingling in right toes \u2014 believes related to increased running training.",
+    "history_of_presenting_complaint": "2/52 history of right knee pain and clicking, onset coinciding with ramping up marathon training. Patient has been training for a June marathon, building from 4\u20135 miles to 7\u20138 mile runs over the past month, plus gym 3\u00d7/week. Pain is central-lateral in the right knee, onset approximately 20 minutes into a run (~2.5\u20133 miles). Progressively worsening \u2014 had to stop running on last session. Clicking noted on knee flex/extension during gym abs workout. Transient right knee swelling after first symptomatic run, resolved with self-applied ice. Currently no pain at rest, no swelling at rest. Single episode of tingling in right toes post-run, resolved spontaneously. Previous ice hockey fall a few months ago with bruising but no formal injury diagnosis. No prior knee problems.",
+    "associated_symptoms": [
+      "Single episode tingling right toes post-run, now resolved",
+      "Transient right knee swelling after first run, resolved with ice",
+      "No swelling currently",
+      "No pain at rest",
+      "No giving way",
+      "No locking",
+      "No problems on stairs or normal walking",
+      "Full active range of movement \u2014 full flexion and extension",
+      "No colour or temperature change in lower legs",
+      "No pitting oedema",
+      "No calf pain",
+      "No foot or arch pain",
+      "Intermittent lower leg/ankle swelling with prolonged standing (sock indentation noted)",
+      "No back pain",
+      "No small joint swelling (hands, wrists, elbows, feet)",
+      "No fever or systemic upset"
+    ],
+    "past_medical_history": [
+      "Hyperopia \u2014 previous LASIK surgery",
+      "Previous severe UTI with ER attendance (initially queried renal calculi)"
+    ],
+    "medications": [
+      "Ibuprofen 400mg PRN (joint pain, cramps)",
+      "Naproxen (Aleve) PRN (cramps/pain \u2014 patient unsure of drug class)",
+      "Vitamin D (dose not stated)",
+      "Melatonin PRN (sleep)",
+      "Alprazolam (Xanax) occasional PRN (sleep when melatonin insufficient)",
+      "Cannabis \u2014 occasional recreational use (smoked)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Occasional cannabis smoking; no tobacco discussed.",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": [
+        "Marathon training \u2014 running 7\u20138 miles, building over last month",
+        "Ice hockey player",
+        "Gym 3\u00d7/week"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Likely overuse knee injury in context of rapid increase in running load \u2014 patellofemoral pain syndrome or iliotibial band syndrome most probable",
+      "Cartilage pathology cannot be excluded \u2014 requires in-person examination and possible imaging",
+      "ACL injury considered less likely given mechanism and symptom profile but cannot be ruled out without examination"
+    ],
+    "management_plan": [
+      "Continue ice therapy to right knee",
+      "Reduce running load \u2014 advised to stop if pain requires cessation",
+      "Prescribe stronger NSAID (to be sent to pharmacy) \u2014 take with food; do not use concurrently with ibuprofen or Aleve",
+      "Referral to physiotherapist for full assessment and examination of right knee",
+      "Physio to determine need for imaging (e.g. MRI) to assess cartilage"
+    ],
+    "safety_netting": "Patient advised to seek urgent medical attention if she develops persistent swelling, heat, redness, high temperature, feels systemically unwell, or if the knee locks and cannot be bent or straightened. Call back in any of these circumstances.",
+    "narrative_note": "Mary Jo, F, DOB 01/01/1980. R knee pain + clicking x 2/52. Marathon training \u2014 building to 7\u20138 mile runs over last month, gym 3\u00d7/week. Pain onset ~20 min into run, central-lateral R knee, progressive \u2014 had to stop running last session. Clicking on flex/ext noted at gym. Transient R knee swelling after first run \u2192 resolved with ice; nil swelling/pain at rest now. One episode tingling R toes post-run, self-resolving. Intermittent lower leg swelling with prolonged standing. Hx ice hockey fall few months ago, bruised, no formal Dx. No giving way, locking, stair difficulty, or ROM restriction. No other joint involvement, no systemic features. PMH: hyperopia (LASIK), prev severe UTI (ER). DH: ibuprofen 400mg PRN, naproxen (Aleve) PRN, vit D, melatonin PRN, alprazolam PRN, cannabis occasional. No allergies stated. Impression: likely overuse knee injury (patellofemoral pain syndrome / ITB syndrome); cartilage pathology to exclude. Plan: continue ice, \u2193 running load, Rx stronger NSAID (with food, not alongside OTC NSAIDs) to pharmacy, refer to physio for examination \u00b1 imaging. Safety-netted re: persistent swelling/heat/redness/fever/locking \u2192 seek urgent review."
+  }
+}

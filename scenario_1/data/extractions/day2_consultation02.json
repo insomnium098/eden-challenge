@@ -1,0 +1,58 @@
+{
+  "cid": "day2_consultation02",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:12:16.238466+00:00",
+  "note": {
+    "presenting_complaint": "Swelling on left elbow, noticed ~1 week ago",
+    "history_of_presenting_complaint": "53M presents with ~1/52 history of painless swelling of the left olecranon, noticed incidentally in the shower. Describes the swelling as slightly warm and fluctuant. No preceding trauma or injury. No previous episodes. Full range of movement maintained. Desk-based occupation. Runs 2-3x/week.",
+    "associated_symptoms": [
+      "No pain at rest or on movement",
+      "Warmth over swelling",
+      "Fluctuant sensation",
+      "Dry skin noted on tip of olecranon (observed on examination)",
+      "No dry skin elsewhere",
+      "No eczema"
+    ],
+    "past_medical_history": [
+      "Osteoarthritis \u2014 diagnosed by GP a few years ago",
+      "Peanut allergy"
+    ],
+    "medications": [],
+    "allergies": [
+      "Peanut allergy",
+      "No known drug allergies"
+    ],
+    "family_history": [
+      "No known family history of rheumatological disease (patient unsure)"
+    ],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "Desk-based office worker",
+      "living_situation": "",
+      "other": [
+        "Runs regularly 2-3x/week"
+      ]
+    },
+    "examination_findings": [
+      "Left elbow \u2014 swelling over olecranon, fluctuant",
+      "Mildly warm on palpation",
+      "Tender adjacent to swelling; less so directly over tip",
+      "Dry skin noted on tip of olecranon",
+      "No severe erythema, spreading redness, or features to suggest septic arthritis"
+    ],
+    "impression": [
+      "Olecranon bursitis (left) \u2014 likely idiopathic/inflammatory; septic arthritis not suspected clinically",
+      "Differentials to exclude: gout, inflammatory/rheumatological arthropathy, infection"
+    ],
+    "management_plan": [
+      "OTC ibuprofen 400mg BD with food; stop if heartburn develops",
+      "Blood test forms to be posted to patient \u2014 to include: inflammatory markers (CRP/ESR), FBC, infection screen, rheumatological antibodies (RF, ANA), uric acid (gout screen)",
+      "Results expected ~5-6 days; patient to contact surgery after tests completed",
+      "Follow-up appointment (phone or video) to review bloods and clinical progress \u2014 patient's preference"
+    ],
+    "safety_netting": "Advised to contact GP urgently (same day) if elbow becomes very red, increasingly painful, or erythema spreads \u2014 these features would raise concern for septic arthritis requiring immediate assessment and treatment. Patient reassured no sinister features currently present.",
+    "narrative_note": "53M, 1/52 hx painless fluctuant swelling L olecranon, noted incidentally in shower. No trauma. Mildly warm; fluctuant; tender adjacent to swelling. Dry skin tip of olecranon. No eczema. Full ROM. No prior episodes. PMH: OA (GP-diagnosed few years ago), peanut allergy. No regular Rx. No drug allergies. FH: no known rheumatological disease. SH: desk job; runs 2-3x/week. O/E: olecranon bursitis \u2014 no features of septic arthritis. Imp: L olecranon bursitis. Plan: ibuprofen 400mg BD pc (OTC); bloods (FBC, CRP, ESR, RF/ANA, uric acid) \u2014 forms posted; f/u phone/video after results (~6/7). Safety net: urgent review if \u2191 pain, erythema, spreading redness \u2192 ?septic arthritis."
+  }
+}

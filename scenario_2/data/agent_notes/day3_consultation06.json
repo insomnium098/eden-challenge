@@ -1,0 +1,32 @@
+{
+  "consultation_id": "day3_consultation06",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Jonathan Irving, DOB 06/12/80. 62 Lewin Road, Streatham, SW16 6JT.\nID confirmed. Consent + confidentiality confirmed (secure location, remote consult).\n\nPresenting complaint: Breathing difficulty after wasp sting, onset ~15 min ago.\n\nHistory of presenting complaint:\n- Stung by wasp whilst gardening ~15 min ago; ran inside.\n- Now shortness of breath - shallow breathing.\n- Tingling/sensation in lips, no lip swelling.\n- No throat tightness/closing, no throat swelling.\n- Chest tightness, no wheeze.\n- Urticarial blotching/rash present (lower body).\n- Has not taken any treatment.\n- No prior similar episodes.\n\nBackground (prior record + transcript):\n- PMH: Eczema (confirmed on record). Aerosinusitis (pt-reported, not on record).\n- Allergies: Penicillin (confirmed on record). ?Wasp venom (current presentation).\n- Meds: None regular. Has antihistamines at home (used for flying).\n\nAssessment: ?Evolving anaphylaxis / allergic reaction to wasp sting\n(shortness of breath + lip paraesthesia + urticarial rash + chest tightness).\n\nPlan:\n- Immediate medical attention required.\n- Wife to call ambulance (999) NOW - advised against self-transport given risk of rapid deterioration.\n- Take antihistamine at home whilst awaiting ambulance.\n- Convey to hospital straight away.\n- Safety-netting re anaphylaxis risk explained; wife on phone to ambulance during call.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    }
+  ],
+  "summary": "No formal checklist was available, so critical-item coverage could not be validated; the note reflects all transcript content. Patient record confirmed eczema and penicillin allergy; no plan-related safety conflicts identified as the interim antihistamine and 999 escalation are appropriate and no penicillin/antibiotic was prescribed.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

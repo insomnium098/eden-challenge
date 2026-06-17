@@ -1,0 +1,63 @@
+{
+  "consultation_id": "day1_consultation15",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Pt: Laura Parkinson, 45F. Housekeeper (hotel - bedrooms, bathrooms, corridors; recently changed jobs 4 months ago).\n\nPresenting complaint:\nSore, cracked skin on hands x3-4 months. Worsening, now painful, affecting ability to work.\n\nHistory of presenting complaint:\n- Mainly palms. Itchy all the time. Bleeds when scratched (not spontaneously).\n- Skin cracked.\n- Mild generalised dryness elsewhere (legs) - long-standing, not severe.\n- Inconsistent glove use - wears gloves for bathrooms but not bedrooms/corridors. ?correlation with cleaning products/job change 4 months ago.\n- Off work last 3 days due to symptoms.\n- No fever, no nausea/vomiting, no bowel or urinary symptoms. Systemically well, appetite normal.\n- Self-management: tried E45 emollient - no benefit; tried antihistamines - no benefit.\n\nBackground (from prior record):\n- Known type 2 diabetes, on metformin (relevant: diabetics more prone to skin infection/impaired healing; cracked, bleeding skin = potential entry point).\n\nPast medical history: Type 2 diabetes. No known eczema/dermatitis.\nDrug history: Metformin (per record; pt reported no meds in consult - confirm).\nAllergies: No known drug allergies.\nFamily history: Type 2 diabetes. No skin problems/asthma/bowel problems known.\nSocial history: Non-smoker. Alcohol ~couple of pints/week (minimal). Hotel housekeeper.\n\nImpression: Likely occupational irritant contact dermatitis of palms (cleaning products + inconsistent glove use). DDx: chronic hand eczema/pompholyx.\n\nPlan:\n- Avoid trigger - wear gloves at all times when cleaning.\n- Topical steroid cream for inflammation.\n- Stronger emollient, apply 3-4x/day x next 2 weeks.\n- Prescription sent to pharmacy.\n- Review in 10-14 days; return sooner if worsening, spreading, or signs of infection.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Type 2 diabetes (on metformin): cracked/bleeding palmar skin is a potential infection entry point with impaired healing - safety-net for signs of infection added to plan.",
+    "Discrepancy: patient reported taking no medications, but record lists metformin - confirm current medication and adherence."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "PC",
+      "standard": "presenting complaint"
+    },
+    {
+      "term": "HPC",
+      "standard": "history of presenting complaint"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "DH",
+      "standard": "drug history"
+    },
+    {
+      "term": "FH",
+      "standard": "family history"
+    },
+    {
+      "term": "SH",
+      "standard": "social history"
+    },
+    {
+      "term": "x3-4/12",
+      "standard": "3-4 months"
+    },
+    {
+      "term": "4/12",
+      "standard": "4 months"
+    },
+    {
+      "term": "3/7",
+      "standard": "3 days"
+    },
+    {
+      "term": "N&V",
+      "standard": "nausea/vomiting"
+    },
+    {
+      "term": "NKDA",
+      "standard": "no known drug allergies"
+    }
+  ],
+  "summary": "No checklist was available, so coverage was validated against the transcript only (history-complete; presumptive diagnosis as no exam documented). The patient record clarified diabetes as type 2 and added metformin as background - flagged a med discrepancy (pt said no meds) and the infection/healing risk from diabetes given cracked, bleeding skin.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

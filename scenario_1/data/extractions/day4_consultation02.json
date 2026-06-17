@@ -1,0 +1,52 @@
+{
+  "cid": "day4_consultation02",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:23:59.139450+00:00",
+  "note": {
+    "presenting_complaint": "Headaches, palpitations, bilateral arm tingling, shortness of breath, reduced appetite, and loss of libido \u2014 all since changing jobs.",
+    "history_of_presenting_complaint": "35-year-old male lawyer presenting with multiple symptoms that began around the time he changed jobs. Frontal headaches occurring predominantly at work (during meetings and computer use), not on commute; no warning. Associated mild nausea. Bilateral arm tingling (not legs) \u2014 new symptom. Shortness of breath at rest, not on exertion. Palpitations noted especially in the lift/elevator, occurring approximately once daily or more. Reduced appetite with ~5lb unintentional weight loss (clothes not noticeably looser, no one else has commented). Loss of libido \u2014 same timeframe. Symptoms occur discretely rather than simultaneously. Self-reported stress level 7\u20138/10 in current role. Previously felt health was under control.",
+    "associated_symptoms": [
+      "Mild nausea with headaches",
+      "~5lb unintentional weight loss",
+      "Bilateral upper limb tingling \u2014 no lower limb tingling",
+      "Shortness of breath at rest \u2014 not on exertion",
+      "Palpitations ~once daily or more",
+      "Loss of libido",
+      "Reduced appetite"
+    ],
+    "past_medical_history": [
+      "Hypothyroidism"
+    ],
+    "medications": [
+      "Levothyroxine (thyroxine) \u2014 reports compliance"
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "family_history": [],
+    "social_history": {
+      "smoking": "Non-smoker",
+      "alcohol": "Approximately once a week, a couple of glasses of wine",
+      "occupation": "Lawyer, working in London. High-stress role; stress rated 7\u20138/10.",
+      "living_situation": "",
+      "other": [
+        "Denies recreational drug use including cocaine and cannabis"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Possible thyroid dysfunction (undertreated/over-treated hypothyroidism) \u2014 symptoms of palpitations, unintentional weight loss, tingling, dyspnoea, loss of libido warrant TFT review",
+      "Stress/tension-related headaches \u2014 plausible given strong temporal correlation with new job and high occupational stress",
+      "Anxiety \u2014 palpitations, dyspnoea, headaches in context of high stress"
+    ],
+    "management_plan": [
+      "Face-to-face appointment in clinic for full clinical examination including cardiovascular and respiratory assessment",
+      "Blood tests including thyroid function tests (TFTs) / thyroxine levels",
+      "No new medications until reviewed in person",
+      "Patient to book appointment via practice app; doctor will forward today's history to the reviewing clinician"
+    ],
+    "safety_netting": "Patient advised to book a face-to-face appointment via the app. Reviewing clinician will be briefed on today's consultation so the patient does not need to repeat history.",
+    "narrative_note": "35yo male lawyer. HPC: Multiple new symptoms since changing jobs ~same timeframe. Frontal HA at work during computer/meeting use, no aura, mild nausea. Bilateral arm tingling (not legs). SOB at rest, not on exertion. Palpitations ~1x/day+ (noted in elevator). Reduced appetite, ~5lb unintentional wt loss. Loss of libido. Symptoms discrete, not concurrent. Stress 7-8/10. PMH: Hypothyroidism. DH: Levothyroxine \u2014 reports compliance. All: NKDA. SH: Lawyer, London. ETOH ~1x/week, couple glasses wine. Non-smoker. No recreational drugs. Imp: ? thyroid dysfunction (TFTs needed); ? stress/tension HA; ? anxiety. Plan: F2F appt \u2014 CVS + resp exam + bloods incl. TFTs. No new Rx until reviewed. Pt to book via app."
+  }
+}

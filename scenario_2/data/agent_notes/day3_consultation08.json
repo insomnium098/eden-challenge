@@ -1,0 +1,63 @@
+{
+  "consultation_id": "day3_consultation08",
+  "checklist_available": false,
+  "patient_record_available": true,
+  "note": "Patient: John Jones | DOB 29/09/1980 | Male\n\nS: Complains of cough & cold, ~5 days (since start of weekend). Symptoms: dry hacking cough, runny nose (coryzal), myalgia, hot/cold chills. No phlegm, no haemoptysis, no shortness of breath, no wheeze, no rattly chest. Self-medicating with paracetamol. No ibuprofen taken.\n\nBackground: Type 2 diabetes mellitus (5-6 yrs) - self-monitoring blood glucose at home, no issues reported. Hypertension (5-6 yrs) - blood pressure checked this morning, patient reports within normal range. Regular meds: metformin, lisinopril. No allergies recorded.\n\nO: Throat - mild erythema of posterior pharynx. No tonsillar enlargement. No cervical lymphadenopathy. (Remote consultation - chest not examined.)\n\nA: Viral upper respiratory tract infection / coryzal illness. No clinical features of lower respiratory tract / chest infection.\n\nP: Reassurance; self-limiting viral illness. Advise over the counter Night Nurse / Day Nurse - confirmed acceptable with current medications. No prescription required. Safety net: return if shortness of breath, wheeze, becoming systemically unwell, or symptoms persist >3 weeks - may need review incl. chest exam.",
+  "critical_coverage": [],
+  "gaps": [],
+  "safety_flags": [
+    "Advised over-the-counter Night Nurse/Day Nurse may contain paracetamol; patient already self-medicating with paracetamol - advise avoiding duplicate paracetamol dosing.",
+    "Plan appropriately avoids NSAIDs/ibuprofen, which is prudent given lisinopril (ACE inhibitor) and diabetes (renal risk)."
+  ],
+  "terminology_substitutions": [
+    {
+      "term": "c/o",
+      "standard": "complains of"
+    },
+    {
+      "term": "5/7",
+      "standard": "5 days"
+    },
+    {
+      "term": "SOB",
+      "standard": "shortness of breath"
+    },
+    {
+      "term": "PMH",
+      "standard": "past medical history"
+    },
+    {
+      "term": "HTN",
+      "standard": "hypertension"
+    },
+    {
+      "term": "BP",
+      "standard": "blood pressure"
+    },
+    {
+      "term": "URTI",
+      "standard": "upper respiratory tract infection"
+    },
+    {
+      "term": "LRTI",
+      "standard": "lower respiratory tract infection"
+    },
+    {
+      "term": "OTC",
+      "standard": "over the counter"
+    },
+    {
+      "term": "HBGM",
+      "standard": "home blood glucose monitoring"
+    },
+    {
+      "term": "T2DM",
+      "standard": "type 2 diabetes mellitus"
+    }
+  ],
+  "summary": "No checklist was available, so critical-item coverage could not be validated. The patient record was consistent with the transcript (T2DM, hypertension, metformin + lisinopril, no allergies) and was used to add background. Safety flags note potential duplicate paracetamol exposure with OTC cold remedies and the appropriate avoidance of NSAIDs given lisinopril/diabetes.",
+  "meta": {
+    "input": "asr",
+    "model": "claude-opus-4-8"
+  }
+}

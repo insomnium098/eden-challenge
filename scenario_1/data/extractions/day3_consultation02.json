@@ -1,0 +1,57 @@
+{
+  "cid": "day3_consultation02",
+  "transcript_source": "asr",
+  "model": "claude-sonnet-4-6",
+  "extracted_at": "2026-06-14T05:18:30.579746+00:00",
+  "note": {
+    "presenting_complaint": "Severe headache for 4 days, associated fever and rash",
+    "history_of_presenting_complaint": "4/7 history of severe headache, onset preceding subjective fever. Fever not formally measured but patient feels hot and cold. Recent travel to Thailand approximately 1/52 ago with multiple mosquito bites. A close contact has also been unwell. Analgesia (paracetamol and ibuprofen OTC) taken without significant relief. Blanching erythematous itchy rash noted all over body.",
+    "associated_symptoms": [
+      "Subjective fever \u2014 not formally measured",
+      "Generalised myalgia",
+      "Generalised blanching erythematous itchy rash",
+      "Feeling cold / chills (no frank rigors)",
+      "No photophobia",
+      "No neck stiffness (generalised myalgia only, not localised to neck)",
+      "No nausea or vomiting",
+      "No cough or coryzal symptoms",
+      "No earache",
+      "No pins and needles",
+      "No focal neurological weakness",
+      "No bleeding or petechiae"
+    ],
+    "past_medical_history": [],
+    "medications": [
+      "Paracetamol OTC (current illness)",
+      "Ibuprofen OTC (current illness)"
+    ],
+    "allergies": [],
+    "family_history": [],
+    "social_history": {
+      "smoking": "",
+      "alcohol": "",
+      "occupation": "",
+      "living_situation": "",
+      "other": [
+        "Recent travel to Thailand approximately 1 week prior to consultation",
+        "Multiple mosquito bites during travel",
+        "Close contact who is also unwell"
+      ]
+    },
+    "examination_findings": [],
+    "impression": [
+      "Travel-related febrile illness \u2014 malaria to be excluded",
+      "Dengue fever possible (blanching rash, mosquito exposure, Thailand travel)",
+      "Meningitis to be excluded (headache, fever, rash \u2014 however rash blanches, no photophobia, no neck stiffness)"
+    ],
+    "management_plan": [
+      "Urgent face-to-face review at Babylon hub within a few hours for full examination",
+      "If hub slot unavailable, attend A&E directly",
+      "Blood tests likely required",
+      "Possible hospital referral depending on examination findings",
+      "GP to write urgent notes for in-person review"
+    ],
+    "safety_netting": "Patient advised to attend Babylon hub urgently today (within hours). If unavailable, to go directly to A&E. Advised possible need for hospital admission depending on examination and investigations.",
+    "narrative_note": "DOB 21/12/1986. M presenting remotely with 4/7 severe headache and subjective fever (unmeasured). Headache preceded fever. Paracetamol and ibuprofen OTC \u2014 limited relief. Returned from Thailand ~1/52 ago; multiple mosquito bites; close contact also unwell. Generalised blanching erythematous itchy rash noted (glass test positive). Generalised myalgia. No photophobia, no neck stiffness, no N&V, no cough/URTI, no ear pain, no neurology, no petechiae/bleeding, chills but no rigors. PMH nil. No regular meds. No allergies stated. Remote consultation \u2014 unable to examine. DDx: malaria, dengue, ? early meningitis (low suspicion \u2014 rash blanches, no photophobia/meningism). Plan: urgent f2f review at hub today; if unavailable \u2192 A&E; bloods and full exam required; possible hospital referral."
+  }
+}

@@ -1,0 +1,212 @@
+Doctor: Hi there, good morning.
+Patient: Oh, good morning.
+Doctor: I'm Dr. Dean Mirza from GP At Hand. Nice to see you.
+Patient: Nice to see you.
+Doctor: Okay, before we start your appointment, could you please tell me your first name and your date of birth?
+Patient: Yes, my name is John Smith.
+Patient: And I was born on the 5th of April, 19.
+Doctor: Okay, that's great. Thank you for that.
+Doctor: Are you in a private place where you're okay to speak freely?
+Patient: Yes, so looking.
+Doctor: Okay, great.
+Doctor: Okay, so tell me a bit about what's been happening.
+Doctor: You mentioned in the notes that you've got a problem with your elbow.
+Patient: Yeah, I just noticed this like about a week ago or something like a weird swelling on
+Patient: my elbow.
+Patient: I noticed that when I was in the shower.
+Patient: It's not painful at all.
+Patient: I feel fine, but it's just it's just a bit a bit weird to see that it's slightly warm.
+Doctor: Sure.
+Patient: And I kind of feel like this.
+Patient: It's a bit fluid inside, so I don't know what's going on.
+Doctor: And so, did you say it was the left elbow or the right elbow?
+Patient: It's the left elbow.
+Doctor: Left elbow, okay.
+Doctor: And have you banged that elbow?
+Doctor: Did you have any kind of injury?
+Patient: No, not really.
+Patient: Not that I know of.
+Patient: I haven't noticed anything.
+Patient: I can actually like it normally.
+Patient: It's just I can just see that it feels a bit strange.
+Doctor: Sure, okay.
+Doctor: And in terms of your job, do you do anything physical?
+Patient: Not really, no, I just, you know, sit at the desk.
+Doctor: Right, okay.
+Doctor: And has this happened before?
+Patient: No, no, I haven't noticed that before.
+Patient: I don't have any like history of seeing this.
+Patient: I don't remember at all.
+Doctor: Sure, okay.
+Doctor: And can I just double check?
+Doctor: Has anyone in your family got any kind of rheumatology diseases like rheumatoid arthritis or lupus or anything like that?
+Patient: Well, I do.
+Patient: Well, I think I think I have something like osteoporosis.
+Patient: It sometimes kind of hurts my joints, but in my family, I'm not sure.
+Doctor: Okay, sure.
+Doctor: So you said you think you've got osteoarthritis.
+Doctor: Has anyone ever told you that?
+Doctor: Have you ever seen a doctor who's confirmed that and told you you've got osteoarthritis?
+Patient: Yes, yes, a few years ago, a GP, yeah.
+Doctor: Okay.
+Doctor: Was that a GP or a specialist or is it a physiotherapist?
+Doctor: GP, okay.
+Doctor: All right.
+Doctor: Sorry, can I just double check how old you are, please?
+Patient: I'm 53.
+Doctor: 53, okay.
+Doctor: Fantastic.
+Doctor: All right.
+Doctor: And do you have any other illnesses at all?
+Patient: Well, not really, you know, I'm allergic to peanuts, but that's pretty much all I have
+Doctor: Right, okay.
+Patient: to say about my medical history.
+Doctor: Okay.
+Patient: Yeah.
+Doctor: Are you allergic to any medication?
+Patient: No, not that I know of.
+Doctor: No.
+Doctor: Sure.
+Doctor: And are you on any medication on a regular basis?
+Patient: No.
+Doctor: No, okay.
+Doctor: And are you normally fit and well, mobile, active?
+Patient: I do.
+Patient: I do do some sports.
+Patient: I run regularly like two or three times a week.
+Patient: Yeah, no, I think I'm healthy.
+Doctor: Okay, good.
+Doctor: Glad to hear.
+Doctor: Well done.
+Doctor: That's good that you're doing that on a regular basis.
+Doctor: And can I, is it possible for me to have a look at your elbow now?
+Patient: Yes, sure.
+Doctor: Okay, bear with me one second.
+Doctor: Right, okay.
+Doctor: And if you can just raise your elbow up a little bit like that, a bit higher so I can
+Doctor: just see the underside.
+Doctor: Okay, fantastic.
+Doctor: All right.
+Doctor: And then just bring it around to this side.
+Doctor: I can see the other side.
+Doctor: Okay, fantastic.
+Doctor: All right.
+Doctor: And if you can just touch the tip of the elbow with your fingers, is it hot compared to the
+Patient: Yeah.
+Doctor: surrounding skin, the adjacent skin?
+Patient: It's a bit warm, yes.
+Doctor: It's a bit warmer.
+Doctor: Okay.
+Doctor: And is it very tender when you're pressing on that now?
+Doctor: If you give it a press, does it hurt you at all?
+Patient: On the tip of the elbow, it's OK, just like next to it, like where the swelling is.
+Patient: It's a bit, yeah, it feels a bit fluid.
+Doctor: Okay.
+Doctor: All right.
+Doctor: I noticed the skin was a bit dry on the tip of the elbow.
+Doctor: Do you have dry skin anywhere else in the body?
+Patient: No, not really.
+Patient: I have more skin, pretty dry now.
+Doctor: Do you suffer from eczema at all?
+Patient: No, not at all.
+Doctor: No.
+Doctor: All right.
+Doctor: Okay, so what I think we should do with regards to your elbow problem, okay, is I think it
+Doctor: would be worthwhile, this seems like what we call the bursitis, okay, so that's an inflammation
+Doctor: of one of the fluid sacs around the joint.
+Doctor: What I think we should do is I think you should be on some anti-inflammatory medication in
+Patient: OK.
+Doctor: the first instance, and as well as that, what I would like to do is to get some blood tests
+Doctor: done to check for other types of causes of joint swelling, okay?
+Doctor: So what we're going to do is we're going to arrange some blood test forms to be sent out
+Patient: OK.
+Doctor: to your house, and there'll be instructions within that pack about where to go to get
+Doctor: those blood tests done, and that will involve you having some tests done to check for inflammatory
+Doctor: markers, infection, rheumatological antibodies, so we'll do a full screen and also check for
+Doctor: things like gout as well, okay?
+Patient: OK.
+Doctor: The timeframe for that will be, the results will come back to us after about five, six
+Doctor: days from now, so it will take time for the forms to come out to you, and if you get the
+Patient: OK.
+Doctor: tests done straight away, by the time that we're expecting a result back, you know, one
+Doctor: or two days after that, we're looking at maybe six days, and what I would suggest is we can
+Patient: OK.
+Doctor: arrange a follow-up appointment for you in one of our clinics where we can have a look
+Doctor: at your joint, feel it, we can review the blood tests, and we can get a gauge as to
+Doctor: what's going on.
+Doctor: Now in terms of your joint right now, it doesn't look like, to me, like something called septic
+Doctor: arthritis, so we are worried sometimes that someone might have an acutely infected joint,
+Patient: Yeah.
+Doctor: and your joint doesn't look like that.
+Doctor: However, if the elbow was to become very red, very painful, and the redness was to spread
+Doctor: or become, you know, more intense, then you need to get on the phone or have a video appointment
+Doctor: with one of us as soon as possible, because that would be an emergency that would require
+Patient: OK.
+Doctor: more immediate assessment, more immediate treatment.
+Patient: Do you think it's something dangerous, like something, like, could I die from that or
+Patient: is it?
+Doctor: No, I don't think this is anything dangerous.
+Doctor: Don't need to worry.
+Doctor: Okay?
+Doctor: What I'm doing is I'm just outlining the worst-case scenario if things were to develop.
+Doctor: Okay?
+Doctor: So if things were to worsen, this is not the case right now.
+Doctor: Right now, it looks quite straightforward.
+Patient: OK.
+Doctor: There's nothing sinister or life-threatening.
+Doctor: What I'm doing is I'm just saying, in case things worsen, these are the things that we'd
+Doctor: be looking out for, and this is what we have to do.
+Patient: OK.
+Doctor: But you don't have that now, thankfully.
+Doctor: And I don't think you're going to have it.
+Doctor: But I'm just saying the what-if scenario.
+Patient: OK.
+Doctor: Is that okay?
+Patient: Yeah, that sounds good.
+Patient: Thank you.
+Doctor: All right.
+Doctor: Did you have any questions that you wanted to ask me?
+Patient: Well, just, yeah, I just wanted to know about this.
+Patient: Yeah, it feels a bit better now to know that.
+Doctor: Okay, all right.
+Patient: Yeah, no, that's it.
+Patient: Thank you.
+Doctor: Okay, so I would take ibuprofen regularly.
+Doctor: Okay?
+Doctor: You can get that over-the-counter.
+Doctor: That's 400 milligrams two times a day.
+Doctor: And you should take that after food, not on an empty stomach.
+Doctor: If you get any heartburn, stop taking it.
+Doctor: Okay?
+Patient: Sure.
+Doctor: All right.
+Doctor: So what I want to do is I'll get the form sent out to you, and we are going to arrange
+Doctor: a follow-up appointment, maybe within a...
+Doctor: Actually, you know, the follow-up appointment doesn't have to be face-to-face.
+Doctor: It'd be more convenient if you do it over the phone.
+Doctor: We can do that over video.
+Patient: OK.
+Doctor: We can do that as well.
+Doctor: That's your call.
+Doctor: But you contact us after you've had the blood test done, and we can review things then.
+Doctor: Okay?
+Patient: OK, yeah, that sounds good.
+Patient: I'll do that.
+Patient: And if I see that it's getting worse, I'll probably ask for a physical appointment, but.
+Doctor: Sure.
+Doctor: Sure, that's a good idea.
+Doctor: All right, then.
+Doctor: Okay.
+Doctor: Take care, then.
+Doctor: So just leave that with me.
+Doctor: I'll sort all those bits and pieces out, and then we'll get them sent out to you.
+Patient: Thank you.
+Doctor: And then we'll review you after the test, if things go well.
+Doctor: Okay?
+Patient: All right.
+Doctor: All right, then.
+Doctor: Take care, then.
+Patient: Sounds good.
+Doctor: All the best.
+Doctor: Bye-bye.
+Patient: Bye.
