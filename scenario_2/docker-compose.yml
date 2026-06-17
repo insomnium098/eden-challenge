@@ -1,0 +1,101 @@
+# Run the scenario_2 tool-augmented note agent in Docker.
+#
+#   cp .env.example .env            # add your ANTHROPIC_API_KEY
+#   docker compose run --rm ingest  # checklists + mock patient records into Postgres (stage 0)
+#   docker compose run --rm agent   # draft + validate + enrich notes              (stage 1)
+#   docker compose run --rm eval    # score notes vs scenario_1 -> note_evaluations (stage 2)
+#   docker compose run --rm all     # ingest, then agent
+#
+# `agent`/`all` start Postgres and wait for the one-shot `ingest` to finish first.
+# `ingest` now LLM-extracts a mock patient record per consultation, so it also needs
+# ANTHROPIC_API_KEY (already supplied via .env); results are cached to data/patient_records.json
+# so re-runs are free. The agent drafts from scenario_1's ASR transcripts (mounted read-only);
+# set INPUT_SOURCE=ground_truth in .env to draft from the TextGrid reference instead.
+#
+# Web UI (Plotly Dash + Mantine): after `ingest`, run
+#   docker compose up frontend     # then open http://localhost:8050
+# to chat with the agent, view its enriched notes, and browse the Postgres tables.
+
+x-app: &app
+  build: .
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    PRIMOCK_ROOT: /data/primock57
+    SCENARIO1_DATA: /data/scenario1
+    DATABASE_URL: ${DATABASE_URL:-postgresql://primock:primock@db:5432/primock}
+  volumes:
+    - ../../primock57:/data/primock57:ro          # read-only dataset (sibling repo)
+    - ../scenario_1/data:/data/scenario1:ro        # scenario_1 ASR transcripts (read-only)
+    - ./data:/app/data                             # writable agent outputs
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-primock}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-primock}
+      POSTGRES_DB: ${POSTGRES_DB:-primock}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ingest:
+    <<: *app
+    command: ["scripts/run_ingest.py"]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  agent:
+    <<: *app
+    command: ["scripts/run_agent.py"]
+    depends_on:
+      db:
+        condition: service_healthy
+      ingest:
+        condition: service_completed_successfully
+
+  # Web UI: a single Dash app that imports scenario_2's agent + stores and queries Postgres.
+  # Built from the scenario_2 root (frontend/Dockerfile) so the image carries the full codebase.
+  frontend:
+    <<: *app
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    command: ["frontend/app.py"]
+    ports:
+      - "8050:8050"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Stage 2: evaluate the enriched notes against scenario_1's results and store the
+  # comparison in the note_evaluations table (ROUGE always; LLM judge + fact metrics when
+  # ANTHROPIC_API_KEY is set). Also (re)derives scenario_1's ASR WER against the PriMock57
+  # ground truth into data/reports/wer_report.json. Both visualised in the Evaluation tab.
+  eval:
+    <<: *app
+    command: ["scripts/run_eval.py"]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Convenience alias: ingest (via dependency) then run the agent.
+  all:
+    <<: *app
+    command: ["scripts/run_agent.py"]
+    depends_on:
+      db:
+        condition: service_healthy
+      ingest:
+        condition: service_completed_successfully
+
+volumes:
+  pgdata:

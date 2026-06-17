@@ -1,0 +1,21 @@
+# --- Agent orchestration (LangGraph + Claude) ---
+langgraph==1.2.5
+langchain-anthropic==1.4.6      # pulls a compatible anthropic SDK
+langchain-core==1.4.7
+
+# --- Checklist tool: Postgres + xlsx ingestion ---
+psycopg[binary]>=3.2,<4
+openpyxl==3.1.5
+
+# --- Dataset I/O (ground-truth transcript needs TextGrid) ---
+TextGrid==1.5
+
+# --- Evaluation vs scenario_1 (ROUGE; matches scenario_1's lexical config) ---
+rouge-score==0.1.2
+
+# --- ASR WER report (re-derives scenario_1's Word Error Rate; matches its pin) ---
+jiwer==3.0.4
+
+# --- Schema + plumbing ---
+pydantic==2.9.2
+pyyaml==6.0.2

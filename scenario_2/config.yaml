@@ -1,0 +1,35 @@
+# scenario_2 configuration.
+# Any value can be overridden with an S2_ environment variable (upper-cased, nested
+# keys joined by "__", e.g. S2_AGENT__INPUT=ground_truth). A few friendly shortcuts are
+# also honoured: PRIMOCK_ROOT, SCENARIO1_DATA, DATABASE_URL, ANTHROPIC_MODEL,
+# ANTHROPIC_THINKING, INPUT_SOURCE. See src/config.py.
+
+# Read-only PriMock57 dataset (mount point in Docker; ../../primock57 locally).
+primock_root: /data/primock57
+
+# Read-only scenario_1 output dir — source of the ASR transcripts the agent drafts from.
+scenario1_data: /data/scenario1
+
+# Where scenario_2 writes its outputs (created if missing).
+output_dir: data
+
+# Postgres holding the ingested checklist. Override with DATABASE_URL.
+database_url: postgresql://primock:primock@db:5432/primock
+
+agent:
+  input: asr                 # asr | ground_truth  (which transcript the agent drafts from)
+  annotator: clinician_1     # which checklist annotator the tool returns (clinician_1 is the canonical superset)
+
+llm:
+  # Override from .env with ANTHROPIC_MODEL (e.g. claude-sonnet-4-6).
+  model: claude-opus-4-8
+  max_tokens: 4000
+  # The finalize step emits the whole structured EnrichedNote (per-critical-item coverage can be
+  # long); give it a bigger budget than the draft so it isn't truncated mid-JSON. Raise further
+  # for consultations with very large checklists.
+  finalize_max_tokens: 8000
+  # temperature is opt-in and OFF by default: the Opus 4.x family deprecates it (sending it
+  # 400s). Uncomment only for an older model that still accepts it (e.g. Haiku 4.5).
+  # temperature: 0
+  thinking: disabled         # disabled | adaptive — kept off so tool-calling + structured output stay simple
+  max_tool_iterations: 8     # safety cap on the agent<->tool loop (3 tools may each take a round)

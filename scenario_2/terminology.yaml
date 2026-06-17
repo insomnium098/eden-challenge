@@ -1,0 +1,113 @@
+# Terminology standardization map (the "reasonable mapping file" for scenario_2's third tool).
+#
+# Three kinds of entry, all ingested into the `terminology_map` table and applied by the
+# matching engine in src/terminology/standardize.py:
+#
+#   terms     — static term -> standard equivalent. `case_sensitive` matters:
+#               clinical ABBREVIATIONS are case-sensitive (SOB = shortness of breath, not the
+#               word "sob"); lay terms are case-insensitive ("Tummy"/"tummy").
+#   patterns  — regex rules with a capture group, e.g. (\d+)/7 -> "\1 days". `standard` is a
+#               replacement template (\1 = first group). Always treated case-insensitively.
+#
+# Standard spellings are UK primary-care (PriMock57 is UK). Seeded from the abbreviations that
+# actually occur in the PriMock57 notes plus common patient-facing colloquialisms.
+
+# --- numeric duration / frequency patterns (X/7 = days, X/52 = weeks, X/12 = months) ------- #
+patterns:
+  - { pattern: '(\d+)/7',      standard: '\1 days',          category: duration }
+  - { pattern: '(\d+)/52',     standard: '\1 weeks',         category: duration }
+  - { pattern: '(\d+)/12',     standard: '\1 months',        category: duration }
+  - { pattern: '(\d+)/24',     standard: '\1 hours',         category: duration }
+  - { pattern: 'x(\d+)/day',   standard: '\1 times per day', category: frequency }
+
+# --- clinical abbreviations (case-sensitive unless noted) ---------------------------------- #
+terms:
+  # note-structure shorthand
+  - { term: "PC",    standard: "presenting complaint",                 category: abbreviation, case_sensitive: true }
+  - { term: "HPC",   standard: "history of presenting complaint",      category: abbreviation, case_sensitive: true }
+  - { term: "PMH",   standard: "past medical history",                 category: abbreviation, case_sensitive: true }
+  - { term: "DH",    standard: "drug history",                         category: abbreviation, case_sensitive: true }
+  - { term: "SH",    standard: "social history",                       category: abbreviation, case_sensitive: true }
+  - { term: "FH",    standard: "family history",                       category: abbreviation, case_sensitive: true }
+  - { term: "FMH",   standard: "family medical history",               category: abbreviation, case_sensitive: true }
+  - { term: "ICE",   standard: "ideas, concerns and expectations",     category: abbreviation, case_sensitive: true }
+  - { term: "O/E",   standard: "on examination",                       category: abbreviation, case_sensitive: true }
+  - { term: "Imp",   standard: "impression",                           category: abbreviation, case_sensitive: true }
+  - { term: "NAD",   standard: "no abnormality detected",              category: abbreviation, case_sensitive: true }
+  # history/exam shorthand that also appears lower-case in the notes -> case-insensitive
+  - { term: "Hx",    standard: "history",                              category: abbreviation, case_sensitive: false }
+  - { term: "Dx",    standard: "diagnosis",                            category: abbreviation, case_sensitive: false }
+  - { term: "Rx",    standard: "treatment",                            category: abbreviation, case_sensitive: false }
+  - { term: "Ix",    standard: "investigations",                       category: abbreviation, case_sensitive: false }
+  - { term: "c/o",   standard: "complains of",                         category: abbreviation, case_sensitive: false }
+  # symptoms / signs
+  - { term: "SOB",   standard: "shortness of breath",                  category: symptom,      case_sensitive: true }
+  - { term: "SOBOE", standard: "shortness of breath on exertion",      category: symptom,      case_sensitive: true }
+  - { term: "N&V",   standard: "nausea and vomiting",                  category: symptom,      case_sensitive: true }
+  - { term: "BO",    standard: "bowels open",                          category: symptom,      case_sensitive: true }
+  - { term: "TATT",  standard: "tired all the time",                   category: symptom,      case_sensitive: true }
+  # conditions / diagnoses
+  - { term: "HTN",   standard: "hypertension",                         category: condition,    case_sensitive: true }
+  - { term: "MI",    standard: "myocardial infarction",                category: condition,    case_sensitive: true }
+  - { term: "IBS",   standard: "irritable bowel syndrome",             category: condition,    case_sensitive: true }
+  - { term: "UTI",   standard: "urinary tract infection",              category: condition,    case_sensitive: true }
+  - { term: "URTI",  standard: "upper respiratory tract infection",    category: condition,    case_sensitive: true }
+  - { term: "LRTI",  standard: "lower respiratory tract infection",    category: condition,    case_sensitive: true }
+  - { term: "CVA",   standard: "cerebrovascular accident",             category: condition,    case_sensitive: true }
+  - { term: "TIA",   standard: "transient ischaemic attack",           category: condition,    case_sensitive: true }
+  - { term: "PE",    standard: "pulmonary embolism",                   category: condition,    case_sensitive: true }
+  - { term: "STD",   standard: "sexually transmitted disease",         category: condition,    case_sensitive: true }
+  # anatomy / location
+  - { term: "LLQ",   standard: "left lower quadrant",                  category: anatomy,      case_sensitive: true }
+  - { term: "RLQ",   standard: "right lower quadrant",                 category: anatomy,      case_sensitive: true }
+  - { term: "LUQ",   standard: "left upper quadrant",                  category: anatomy,      case_sensitive: true }
+  - { term: "RUQ",   standard: "right upper quadrant",                 category: anatomy,      case_sensitive: true }
+  - { term: "GI",    standard: "gastrointestinal",                     category: anatomy,      case_sensitive: true }
+  - { term: "PV",    standard: "per vagina",                           category: anatomy,      case_sensitive: true }
+  # investigations / services / misc
+  - { term: "A&E",   standard: "accident and emergency",              category: abbreviation, case_sensitive: true }
+  - { term: "GP",    standard: "general practitioner",                 category: abbreviation, case_sensitive: true }
+  - { term: "OTC",   standard: "over the counter",                     category: abbreviation, case_sensitive: true }
+  - { term: "FBC",   standard: "full blood count",                     category: abbreviation, case_sensitive: true }
+  - { term: "MSU",   standard: "midstream urine",                      category: abbreviation, case_sensitive: true }
+  - { term: "LMP",   standard: "last menstrual period",                category: abbreviation, case_sensitive: true }
+  - { term: "DOB",   standard: "date of birth",                        category: abbreviation, case_sensitive: true }
+  - { term: "BP",    standard: "blood pressure",                       category: abbreviation, case_sensitive: true }
+  - { term: "COCP",  standard: "combined oral contraceptive pill",     category: medication,   case_sensitive: true }
+  - { term: "NKDA",  standard: "no known drug allergies",              category: allergy,      case_sensitive: true }
+  - { term: "ADLs",  standard: "activities of daily living",           category: abbreviation, case_sensitive: true }
+  - { term: "etOH",  standard: "alcohol",                              category: substance,    case_sensitive: false }
+  # dosing frequency abbreviations
+  - { term: "OD",    standard: "once daily",                           category: frequency,    case_sensitive: true }
+  - { term: "BD",    standard: "twice daily",                          category: frequency,    case_sensitive: true }
+  - { term: "TDS",   standard: "three times daily",                    category: frequency,    case_sensitive: true }
+  - { term: "QDS",   standard: "four times daily",                     category: frequency,    case_sensitive: true }
+  - { term: "PRN",   standard: "as required",                          category: frequency,    case_sensitive: true }
+
+  # --- lay / colloquial terms (case-insensitive; multi-word handled by the matcher) -------- #
+  - { term: "tummy",            standard: "abdomen",              category: lay, case_sensitive: false }
+  - { term: "belly",            standard: "abdomen",              category: lay, case_sensitive: false }
+  - { term: "belly button",     standard: "umbilicus",            category: lay, case_sensitive: false }
+  - { term: "tummy ache",       standard: "abdominal pain",       category: lay, case_sensitive: false }
+  - { term: "throwing up",      standard: "vomiting",             category: lay, case_sensitive: false }
+  - { term: "threw up",         standard: "vomited",              category: lay, case_sensitive: false }
+  - { term: "being sick",       standard: "vomiting",             category: lay, case_sensitive: false }
+  - { term: "the runs",         standard: "diarrhoea",            category: lay, case_sensitive: false }
+  - { term: "runny tummy",      standard: "diarrhoea",            category: lay, case_sensitive: false }
+  - { term: "poo",              standard: "stool",                category: lay, case_sensitive: false }
+  - { term: "poop",             standard: "stool",                category: lay, case_sensitive: false }
+  - { term: "pee",              standard: "urine",                category: lay, case_sensitive: false }
+  - { term: "wee",              standard: "urine",                category: lay, case_sensitive: false }
+  - { term: "waterworks",       standard: "urinary symptoms",     category: lay, case_sensitive: false }
+  - { term: "dizzy",            standard: "lightheaded",          category: lay, case_sensitive: false }
+  - { term: "dizziness",        standard: "lightheadedness",      category: lay, case_sensitive: false }
+  - { term: "woozy",            standard: "lightheaded",          category: lay, case_sensitive: false }
+  - { term: "out of breath",    standard: "shortness of breath",  category: lay, case_sensitive: false }
+  - { term: "short of breath",  standard: "shortness of breath",  category: lay, case_sensitive: false }
+  - { term: "heart racing",     standard: "palpitations",         category: lay, case_sensitive: false }
+  - { term: "pins and needles", standard: "paraesthesia",         category: lay, case_sensitive: false }
+  - { term: "bunged up",        standard: "congested",            category: lay, case_sensitive: false }
+  - { term: "high temperature", standard: "fever",                category: lay, case_sensitive: false }
+  - { term: "back passage",     standard: "rectum",               category: lay, case_sensitive: false }
+  - { term: "off my food",      standard: "reduced appetite",     category: lay, case_sensitive: false }
+  - { term: "can't keep food down", standard: "vomiting",         category: lay, case_sensitive: false }

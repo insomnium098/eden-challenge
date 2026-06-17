@@ -1,0 +1,6 @@
+dash==3.2.0
+dash-mantine-components==2.3.0
+dash-iconify==0.1.2
+plotly==5.18.0
+pandas
+rouge-score    # lexical metric for the Evaluation tab (matches scenario_1's ROUGE config)
