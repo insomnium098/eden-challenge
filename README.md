@@ -8,6 +8,11 @@ transcription & extraction → a tool-augmented agent → a real-time deployment
 📄 **Start with the [project report](Report.md)** — a concise summary of all three
 scenarios: problems, methodology, results, limitations, and trade-offs.
 
+## Deployment
+
+This app has been deployed here: http://ec2-13-58-254-85.us-east-2.compute.amazonaws.com:8050/
+
+
 ## Scenarios
 
 | # | Scenario | What it does | Docs |
